@@ -1,6 +1,5 @@
-
 from django.contrib import admin
-from .models import Plant, PlantImage, Comment
+from .models import Plant, PlantImage, Comment, Country
 
 
 class PlantImageInline(admin.TabularInline):
@@ -21,6 +20,7 @@ class PlantAdmin(admin.ModelAdmin):
     list_filter = (
         "category",
         "is_edible",
+        "countries",
         "created_at",
     )
 
@@ -28,6 +28,8 @@ class PlantAdmin(admin.ModelAdmin):
         "name",
         "about",
     )
+
+    filter_horizontal = ("countries",)
 
     inlines = [PlantImageInline]
 
@@ -53,3 +55,10 @@ class CommentAdmin(admin.ModelAdmin):
         "plant__name",
         "content",
     )
+
+
+@admin.register(Country)
+class CountryAdmin(admin.ModelAdmin):
+    list_display = ("name", "code")
+
+    search_fields = ("name", "code")

@@ -1,0 +1,2710 @@
+{
+  "total_plants": 120,
+  "verified_plants": 64,
+  "verified_plants_with_coverage_notes": 38,
+  "uncertain_plants": 56,
+  "unmatched_plants": 0,
+  "proposed_relationships": 742,
+  "missing_country_codes": [],
+  "dataset_ids_absent_from_database": [],
+  "plants": [
+    {
+      "plant_id": 2,
+      "plant_name": "Oak",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/325819-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Oak covers many Quercus species; the record lacks species evidence.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 3,
+      "plant_name": "Pine",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/328247-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Pine covers many Pinus species; the record lacks species evidence.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 4,
+      "plant_name": "Maple",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/328248-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Maple covers many Acer species; the record lacks species evidence.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 5,
+      "plant_name": "Birch",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/328387-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Birch covers many Betula species; the record lacks species evidence.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 6,
+      "plant_name": "Willow",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/325916-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Willow covers many Salix species; the record lacks species evidence.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 7,
+      "plant_name": "Cedar",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/331120-2",
+        "https://powo.science.kew.org/taxon/676701-1",
+        "https://powo.science.kew.org/taxon/676705-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The image credits illustrate both Cedrus deodara and Cedrus libani.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 8,
+      "plant_name": "Cypress",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30002843-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The record illustrates several cypresses and does not specify a species.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 9,
+      "plant_name": "Redwood",
+      "scientific_name": "Sequoia sempervirens",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/263741-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr-090521-9235-Sequoia_sempervirens-large_tree-Polipoli-Maui_(24326056324).jpg",
+        "https://commons.wikimedia.org/wiki/File:Sequoia_sempervirens_001_(Gabriela)_-_IES_Perdouro_(PISTA_DEREITA).jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "US"
+      ]
+    },
+    {
+      "plant_id": 10,
+      "plant_name": "Eucalyptus",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/27534-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The image credits illustrate Eucalyptus tereticornis and Eucalyptus grandis.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 11,
+      "plant_name": "Palm Tree",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30000211-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Palm Tree is a family-level label, Arecaceae.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 12,
+      "plant_name": "Olive Tree",
+      "scientific_name": "Olea europaea",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/610675-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Olea_europaea_subsp._guanchica.jpg"
+      ],
+      "coverage_note": "Composite regions in the Balkans, Levant, Sudan and Himalaya need finer-grained evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "AL",
+        "AO",
+        "BI",
+        "BW",
+        "CD",
+        "CN",
+        "CY",
+        "DJ",
+        "DZ",
+        "ER",
+        "ES",
+        "ET",
+        "GR",
+        "IN",
+        "IR",
+        "IT",
+        "KE",
+        "LS",
+        "LY",
+        "MA",
+        "MU",
+        "MW",
+        "MZ",
+        "NA",
+        "NE",
+        "NP",
+        "OM",
+        "PK",
+        "PT",
+        "RE",
+        "SA",
+        "SO",
+        "SZ",
+        "TN",
+        "TR",
+        "TZ",
+        "UG",
+        "YE",
+        "ZA",
+        "ZM",
+        "ZW"
+      ]
+    },
+    {
+      "plant_id": 13,
+      "plant_name": "Acacia",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/325783-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Acacia is a genus label with insufficient species evidence.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 14,
+      "plant_name": "Baobab",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/60470489-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The images illustrate multiple Adansonia species.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 15,
+      "plant_name": "Banyan",
+      "scientific_name": "Ficus benghalensis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/852482-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Banyan_tree_(Ficus_benghalensis)_spotted_near_Garida.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ficus_benghalensis_255505300.jpg"
+      ],
+      "coverage_note": "East Himalaya does not resolve any additional country at this scale.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "BD",
+        "IN",
+        "LK",
+        "MV",
+        "NP",
+        "PK"
+      ]
+    },
+    {
+      "plant_id": 16,
+      "plant_name": "Elm",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30004945-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Elm is a broad Ulmus label and multiple taxa are plausible.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 17,
+      "plant_name": "Ash Tree",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/328119-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The image credits illustrate both Fraxinus excelsior and Fraxinus ornus.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 18,
+      "plant_name": "Beech",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30048723-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The image credits illustrate Fagus sylvatica and Fagus orientalis.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 19,
+      "plant_name": "Fir Tree",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/325655-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The image credits illustrate Abies alba and Abies koreana.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 20,
+      "plant_name": "Jacaranda",
+      "scientific_name": "Jacaranda mimosifolia",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130936-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_010423-0004_Jacaranda_mimosifolia.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_010419-0080_Jacaranda_mimosifolia.jpg"
+      ],
+      "coverage_note": "Paraguay appears in the detailed native distribution even though the summary range is shorter.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AR",
+        "BO",
+        "PY"
+      ]
+    },
+    {
+      "plant_id": 21,
+      "plant_name": "Magnolia Tree",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30000709-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The image credits illustrate multiple species and a garden hybrid.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 22,
+      "plant_name": "Apple",
+      "scientific_name": "Malus domestica",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/726282-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Rosales_-_Malus_domestica_-_14.jpg",
+        "https://commons.wikimedia.org/wiki/File:Malus_domestica_13007.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "CN",
+        "KG",
+        "KZ",
+        "PK",
+        "TJ",
+        "UZ"
+      ]
+    },
+    {
+      "plant_id": 23,
+      "plant_name": "Banana",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/327926-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Banana covers species and cultivars, including interspecific hybrids.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 24,
+      "plant_name": "Orange",
+      "scientific_name": "Citrus × sinensis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/772052-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Sweet orange is a cultivated hybrid; do not use its cultivation origin as a wild native range.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 25,
+      "plant_name": "Mango",
+      "scientific_name": "Mangifera indica",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/69913-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mangifera_indica_var._Jos%C3%A9.JPG",
+        "https://commons.wikimedia.org/wiki/File:Mangifera_indica_old.JPG"
+      ],
+      "coverage_note": "East Himalaya does not resolve any additional country at this scale.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "CN",
+        "IN",
+        "MM",
+        "TH"
+      ]
+    },
+    {
+      "plant_id": 26,
+      "plant_name": "Strawberry",
+      "scientific_name": "Fragaria × ananassa",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30117681-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Kew treats the garden strawberry as an artificial hybrid. Naturalised records do not establish a wild native range.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 27,
+      "plant_name": "Watermelon",
+      "scientific_name": "Citrullus lanatus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/291938-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_070906-8912_Citrullus_lanatus.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080610-8345_Citrullus_lanatus.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Kew groups Sudan and South Sudan together. The exact indigenous distribution of the edible crop in this complex needs review.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 28,
+      "plant_name": "Pineapple",
+      "scientific_name": "Ananas comosus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/12322-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Ananas_comosus_MS_4035.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AR",
+        "BO",
+        "BR",
+        "CO",
+        "CR",
+        "EC",
+        "GF",
+        "GY",
+        "PA",
+        "PE",
+        "PY",
+        "SR",
+        "VE"
+      ]
+    },
+    {
+      "plant_id": 29,
+      "plant_name": "Grape",
+      "scientific_name": "Vitis vinifera",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30478388-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Edle_Weinrebe,_%27Vitis_vinifera%27_subsp._%27vinifera.jpg"
+      ],
+      "coverage_note": "Central European, Balkan, Levantine and Caucasian composite regions need finer evidence where countries are not already individually recorded.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AL",
+        "AT",
+        "BG",
+        "CH",
+        "CY",
+        "DE",
+        "FR",
+        "GR",
+        "HU",
+        "IQ",
+        "IR",
+        "IT",
+        "KG",
+        "RO",
+        "TJ",
+        "TM",
+        "TR",
+        "UA",
+        "UZ"
+      ]
+    },
+    {
+      "plant_id": 30,
+      "plant_name": "Peach",
+      "scientific_name": "Prunus persica",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/1212858-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Prunus_persica%EF%BC%88%E8%8A%B1%E6%A1%83%EF%BC%894035837.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Kew describes peach as a cultigen from China; the cultivation origin is not assigned as wild native range.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 31,
+      "plant_name": "Pear",
+      "scientific_name": "Pyrus communis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30065762-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "The existing images indicate European pear. Baltic, Central European, Balkan and Caucasian groupings are unresolved.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AL",
+        "AT",
+        "BE",
+        "BG",
+        "BY",
+        "CH",
+        "CY",
+        "DE",
+        "ES",
+        "FR",
+        "GR",
+        "HU",
+        "IQ",
+        "IT",
+        "NL",
+        "PL",
+        "RO",
+        "RU",
+        "TR",
+        "UA"
+      ]
+    },
+    {
+      "plant_id": 32,
+      "plant_name": "Cherry",
+      "scientific_name": "Prunus avium",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30093848-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Prunus_avium_fruit.jpg",
+        "https://commons.wikimedia.org/wiki/File:Prunus_avium_subsp._duracina_Bl%C3%BCten_20150423_01.JPG"
+      ],
+      "coverage_note": "The existing images indicate sweet cherry. Unresolved groupings are Czechia-Slovakia, NW Balkan Peninsula and Transcaucasus.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "AL",
+        "AT",
+        "BE",
+        "BG",
+        "BY",
+        "CH",
+        "CY",
+        "DE",
+        "DK",
+        "DZ",
+        "ES",
+        "FR",
+        "GB",
+        "GR",
+        "HU",
+        "IE",
+        "IR",
+        "IT",
+        "LY",
+        "MA",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "RU",
+        "SE",
+        "TN",
+        "TR",
+        "UA"
+      ]
+    },
+    {
+      "plant_id": 33,
+      "plant_name": "Blueberry",
+      "scientific_name": "Vaccinium corymbosum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/261823-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vaccinium_corymbosum_Beeren.jpg",
+        "https://commons.wikimedia.org/wiki/File:Vaccinium_corymbosum_-_Highbush_Blueberry.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "plant_id": 34,
+      "plant_name": "Raspberry",
+      "scientific_name": "Rubus idaeus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/298089-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:2018-06-18_(102)_Rubus_idaeus_(raspberry)_at_Bichlh%C3%A4usl_in_Frankenfels,_Austria.jpg",
+        "https://commons.wikimedia.org/wiki/File:Raspberry_-_whole_(Rubus_idaeus).jpg"
+      ],
+      "coverage_note": "Korea and the Baltic, Central European, Balkan and Caucasian composite regions are unresolved at country level.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AL",
+        "AT",
+        "BE",
+        "BG",
+        "BY",
+        "CA",
+        "CH",
+        "CN",
+        "DE",
+        "DK",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "JP",
+        "KG",
+        "KZ",
+        "MN",
+        "MX",
+        "NL",
+        "NO",
+        "PL",
+        "RO",
+        "RU",
+        "SE",
+        "TM",
+        "TR",
+        "UA",
+        "US"
+      ]
+    },
+    {
+      "plant_id": 35,
+      "plant_name": "Kiwi",
+      "scientific_name": "Actinidia chinensis var. deliciosa",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/60458895-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kiwifruit-Actinidia_deliciosa_half.jpg",
+        "https://commons.wikimedia.org/wiki/File:Actinidia_deliciosa_01_ies.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "CN"
+      ]
+    },
+    {
+      "plant_id": 36,
+      "plant_name": "Papaya",
+      "scientific_name": "Carica papaya",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30011248-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Carica_papaya_-_papaya_-_var-tropical_dwarf_papaya_-_desc-fruit.jpg",
+        "https://commons.wikimedia.org/wiki/File:Carica_papaya_002.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "BZ",
+        "CO",
+        "CR",
+        "GT",
+        "HN",
+        "MX",
+        "NI",
+        "PA",
+        "SV",
+        "VE"
+      ]
+    },
+    {
+      "plant_id": 37,
+      "plant_name": "Pomegranate",
+      "scientific_name": "Punica granatum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/554129-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Punica_granatum_RJB1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Punica_granatum_(Jardin_des_plantes).jpg"
+      ],
+      "coverage_note": "Transcaucasus needs country-level evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "IQ",
+        "IR",
+        "PK",
+        "RU",
+        "TJ",
+        "TM",
+        "TR"
+      ]
+    },
+    {
+      "plant_id": 38,
+      "plant_name": "Guava",
+      "scientific_name": "Psidium guajava",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/600841-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_020803-0117_Psidium_guajava.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080103-1441_Psidium_guajava.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Kew describes this species as a cultigen from Peru. A wild native range needs independent evidence.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 39,
+      "plant_name": "Fig",
+      "scientific_name": "Ficus carica",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/852556-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Botany_Bay_-_Ficus_carica_3.jpg"
+      ],
+      "coverage_note": "The combined Levantine, Caucasian and Himalayan regions need country-level evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "CY",
+        "EG",
+        "GR",
+        "IQ",
+        "IR",
+        "PK",
+        "RU",
+        "TJ",
+        "TM",
+        "TR"
+      ]
+    },
+    {
+      "plant_id": 40,
+      "plant_name": "Lemon",
+      "scientific_name": "Citrus × limon",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/60454758-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Lemon is a cultivated hybrid. A garden origin is not a wild native range.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 41,
+      "plant_name": "Dragon Fruit",
+      "scientific_name": "Selenicereus undatus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/77163184-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_030702-0002_Hylocereus_undatus.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_060416-7728_Hylocereus_undatus.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "GT",
+        "HN",
+        "MX",
+        "SV"
+      ]
+    },
+    {
+      "plant_id": 42,
+      "plant_name": "Carrot",
+      "scientific_name": "Daucus carota subsp. sativus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/77249925-1",
+        "https://powo.science.kew.org/taxon/841063-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr-090519-8067-Daucus_carota_subsp_sativus-habit-Native_Nursery_Kula-Maui_(24927684216).jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The row describes cultivated carrot and the image credits identify the cultivated subspecies. Verify wild native status before assignment.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 43,
+      "plant_name": "Potato",
+      "scientific_name": "Solanum tuberosum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/821337-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_080914-9946_Solanum_tuberosum.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AR",
+        "BO",
+        "CL",
+        "CO",
+        "EC",
+        "PE",
+        "VE"
+      ]
+    },
+    {
+      "plant_id": 44,
+      "plant_name": "Tomato",
+      "scientific_name": "Solanum lycopersicum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/316947-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_080103-1266_Solanum_lycopersicum_var._lycopersicum.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Kew describes the tomato as a cultigen from Peru. Wild relatives are separate taxa.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 45,
+      "plant_name": "Cucumber",
+      "scientific_name": "Cucumis sativus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/292296-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cucumis_sativus_0001.JPG",
+        "https://commons.wikimedia.org/wiki/File:Cucumis_sativus_in_Kaunas.jpg"
+      ],
+      "coverage_note": "Himalayan botanical regions need finer evidence for any additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "BD",
+        "CN",
+        "IN",
+        "MM",
+        "NP",
+        "TH"
+      ]
+    },
+    {
+      "plant_id": 46,
+      "plant_name": "Broccoli",
+      "scientific_name": "Brassica oleracea",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/279435-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var.italica-5-yercaud-salem-India.jpg",
+        "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_italica,_Sault_Ste_Marie_1.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Broccoli is a cultivated group. The linked taxon's range is the wild species range.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 47,
+      "plant_name": "Cauliflower",
+      "scientific_name": "Brassica oleracea",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/279435-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_080103-1275_Brassica_oleracea_var._botrytis.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Cauliflower is a cultivated group. The linked taxon's range is the wild species range.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 48,
+      "plant_name": "Spinach",
+      "scientific_name": "Spinacia oleracea",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/167384-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Spinazie_vrouwelijke_plant_(Spinacia_oleracea_female_plant).jpg",
+        "https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_Breedblad_scherpzaad.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "IR",
+        "KG",
+        "KZ",
+        "PK",
+        "TJ",
+        "TM",
+        "UZ"
+      ]
+    },
+    {
+      "plant_id": 49,
+      "plant_name": "Lettuce",
+      "scientific_name": "Lactuca sativa",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/228239-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Kew describes lettuce as a cultigen from western Asia.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 50,
+      "plant_name": "Cabbage",
+      "scientific_name": "Brassica oleracea",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/279435-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_070618-7337_Brassica_oleracea_var._capitata.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_070730-7852_Brassica_oleracea_var._capitata.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Cabbage is a cultivated group. The linked taxon's range is the wild species range.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 51,
+      "plant_name": "Eggplant",
+      "scientific_name": "Solanum melongena",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/820053-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_081031-0411_Solanum_melongena.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_070906-8918_Solanum_melongena.jpg"
+      ],
+      "coverage_note": "Borneo, the East Himalaya and the South China Sea need finer evidence for additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "BD",
+        "CN",
+        "ID",
+        "IN",
+        "LA",
+        "LK",
+        "MG",
+        "MM",
+        "MU",
+        "MY",
+        "PH",
+        "PK",
+        "RE",
+        "TH",
+        "VN"
+      ]
+    },
+    {
+      "plant_id": 52,
+      "plant_name": "Bell Pepper",
+      "scientific_name": "Capsicum annuum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/316944-2",
+        "https://powo.science.kew.org/taxon/152116-3"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_fruits_IMGP0049.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Bell pepper names cultivated selections. Kew's species distribution includes wild peppers and its cultivated variety needs separate interpretation.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 53,
+      "plant_name": "Onion",
+      "scientific_name": "Allium cepa",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/527795-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Allium_cepa.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080103-1278_Allium_cepa.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Kew describes the bulb onion as a cultigen from Central Asia.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 54,
+      "plant_name": "Garlic",
+      "scientific_name": "Allium sativum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/528796-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Allium_sativum_garden.jpg",
+        "https://commons.wikimedia.org/wiki/File:Allium_sativum_004.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "IR",
+        "KG",
+        "KZ",
+        "TJ",
+        "TM",
+        "UZ"
+      ]
+    },
+    {
+      "plant_id": 55,
+      "plant_name": "Radish",
+      "scientific_name": "Raphanus raphanistrum subsp. sativus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/288491-1",
+        "https://powo.science.kew.org/taxon/77159305-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Kew treats Raphanus sativus as cultivated radish within Raphanus raphanistrum. The crop's wild native range needs independent evidence.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 56,
+      "plant_name": "Beetroot",
+      "scientific_name": "Beta vulgaris",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/164505-1",
+        "https://powo.science.kew.org/taxon/165550-3"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Beetroot identifies a cultivated group within a species that also includes wild forms. No wild range is assigned to the cultivar group.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 57,
+      "plant_name": "Zucchini",
+      "scientific_name": "Cucurbita pepo",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/292416-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Courgette_plant_begin_augustus_(Cucurbita_pepo_in_August).jpg",
+        "https://commons.wikimedia.org/wiki/File:Cucurbitales_-_Cucurbita_pepo_zucchini_1_-_2011.07.17.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Zucchini is a cultivar group in a species Kew describes as a cultigen from Mexico.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 58,
+      "plant_name": "Pumpkin",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30006538-2",
+        "https://powo.science.kew.org/taxon/292416-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Pumpkin covers several cultivated Cucurbita species, including C. maxima and C. pepo.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 59,
+      "plant_name": "Celery",
+      "scientific_name": "Apium graveolens",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/838067-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_070730-7896_Apium_graveolens_var._dulce.jpg",
+        "https://commons.wikimedia.org/wiki/File:Apium_graveolens_01.jpg"
+      ],
+      "coverage_note": "Gulf, Levantine, Balkan, Caucasian and Himalayan composite regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "AL",
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "DE",
+        "DK",
+        "DZ",
+        "ES",
+        "FR",
+        "GB",
+        "GR",
+        "IE",
+        "IQ",
+        "IR",
+        "IT",
+        "KZ",
+        "LY",
+        "MA",
+        "NL",
+        "OM",
+        "PK",
+        "PL",
+        "PT",
+        "RO",
+        "RU",
+        "SA",
+        "TJ",
+        "TM",
+        "TN",
+        "TR",
+        "UA",
+        "UZ",
+        "YE"
+      ]
+    },
+    {
+      "plant_id": 60,
+      "plant_name": "Asparagus",
+      "scientific_name": "Asparagus officinalis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/531229-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Asparagus_officinalis_dewdrop.JPG"
+      ],
+      "coverage_note": "Central European, Levantine and Caucasian composite regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "AL",
+        "AT",
+        "BG",
+        "BY",
+        "CH",
+        "CN",
+        "DE",
+        "FR",
+        "GR",
+        "HU",
+        "IR",
+        "IT",
+        "KZ",
+        "MN",
+        "PK",
+        "PL",
+        "RU",
+        "TR",
+        "UA"
+      ]
+    },
+    {
+      "plant_id": 61,
+      "plant_name": "Green Beans",
+      "scientific_name": "Phaseolus vulgaris",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/514191-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Snijboon_peulen_Phaseolus_vulgaris.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080914-9907_Phaseolus_vulgaris.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AR",
+        "BO",
+        "CO",
+        "CR",
+        "EC",
+        "GT",
+        "HN",
+        "MX",
+        "NI",
+        "PA",
+        "PE",
+        "SV",
+        "VE"
+      ]
+    },
+    {
+      "plant_id": 62,
+      "plant_name": "Rose",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30002432-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Rose covers many species and garden hybrids. The images include named cultivars.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 63,
+      "plant_name": "Tulip",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/24874-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Tulip images represent different species and cultivars.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 64,
+      "plant_name": "Sunflower",
+      "scientific_name": "Helianthus annuus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/119003-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Helianthus_annuus_00038.jpg",
+        "https://commons.wikimedia.org/wiki/File:Helianthus_annuus_00065.jpg"
+      ],
+      "coverage_note": "Kew's distribution table lists Sumatra under both statuses. The summary and North American records support the proposed US and Mexico links. Sumatra is omitted.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "MX",
+        "US"
+      ]
+    },
+    {
+      "plant_id": 65,
+      "plant_name": "Daisy",
+      "scientific_name": "Bellis perennis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/184409-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Bellis_perennis_-_Gaenseblume1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Daisy_Bellis_perennis_%27Habanero_Red%27_Flower_2013px.jpg"
+      ],
+      "coverage_note": "Mixed Baltic, Central European, Levantine, Balkan and Caucasian regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AL",
+        "AT",
+        "BE",
+        "BG",
+        "BY",
+        "CH",
+        "CY",
+        "DE",
+        "DK",
+        "ES",
+        "FR",
+        "GB",
+        "GR",
+        "HU",
+        "IE",
+        "IQ",
+        "IR",
+        "IT",
+        "KG",
+        "KZ",
+        "MA",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "RU",
+        "SE",
+        "TJ",
+        "TM",
+        "TN",
+        "TR",
+        "UA",
+        "UZ"
+      ]
+    },
+    {
+      "plant_id": 66,
+      "plant_name": "Orchid",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30000046-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Orchid is a family-level record and the images represent multiple genera.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 67,
+      "plant_name": "Lily",
+      "scientific_name": "Lilium candidum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/537512-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Lilium_candidum_1.jpg",
+        "https://commons.wikimedia.org/wiki/File:01-Lilium_candidum_madonna_lily.jpg"
+      ],
+      "coverage_note": "The image credits identify Madonna lily. Levantine and Balkan botanical areas need subdivision before assigning additional ISO codes.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "GR",
+        "TR"
+      ]
+    },
+    {
+      "plant_id": 68,
+      "plant_name": "Lavender Flower",
+      "scientific_name": "Lavandula angustifolia",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/449008-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_050415-0035_Lavandula_angustifolia.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "ES",
+        "FR",
+        "IT"
+      ]
+    },
+    {
+      "plant_id": 69,
+      "plant_name": "Jasmine",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/328128-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The images represent multiple Jasminum species.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 70,
+      "plant_name": "Hibiscus",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/328182-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Hibiscus is a broad genus label and the existing photographs do not establish a single species.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 71,
+      "plant_name": "Marigold",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/325872-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The images show multiple Tagetes species; marigold is also applied to other genera.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 72,
+      "plant_name": "Daffodil",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/1558-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Daffodil spans Narcissus species and named hybrids.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 73,
+      "plant_name": "Carnation",
+      "scientific_name": "Dianthus caryophyllus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/153205-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Dianthus_caryophyllus_Colori_Joy_(p)_2005-12-04.JPG",
+        "https://commons.wikimedia.org/wiki/File:Starr_070730-7932_Dianthus_caryophyllus.jpg"
+      ],
+      "coverage_note": "The NW Balkan Peninsula grouping needs finer evidence for additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AL",
+        "GR"
+      ]
+    },
+    {
+      "plant_id": 74,
+      "plant_name": "Peony",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/329475-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Peony covers multiple Paeonia species and garden hybrids.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 75,
+      "plant_name": "Lotus",
+      "scientific_name": "Nelumbo nucifera",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/605422-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Nelumbo_nucifera_002.JPG"
+      ],
+      "coverage_note": "East Himalaya, Korea, Transcaucasus and New Guinea need finer evidence for additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AU",
+        "BD",
+        "CN",
+        "ID",
+        "IN",
+        "IR",
+        "JP",
+        "KH",
+        "LA",
+        "LK",
+        "MM",
+        "MY",
+        "NP",
+        "PH",
+        "PK",
+        "RU",
+        "TH",
+        "UA",
+        "VN"
+      ]
+    },
+    {
+      "plant_id": 76,
+      "plant_name": "Iris",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/326330-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The images identify multiple Iris species.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 77,
+      "plant_name": "Chrysanthemum",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/331492-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The record does not identify a Chrysanthemum species or distinguish ornamental hybrids.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 78,
+      "plant_name": "Poppy",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30000445-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Poppy refers to multiple taxa; the record does not specify a species.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 79,
+      "plant_name": "Hydrangea",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30010546-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The image credits include distinct hydrangea species.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 80,
+      "plant_name": "Dahlia",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/325940-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The image credits include a horticultural hybrid and a wild Dahlia species.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 81,
+      "plant_name": "Gardenia",
+      "scientific_name": "Gardenia jasminoides",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/751073-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Gardenia_jasminoides-CSI-yercaud-salem-India.JPG",
+        "https://commons.wikimedia.org/wiki/File:Gardenia_jasminoides-csi_church-yercaud-salem-India.JPG"
+      ],
+      "coverage_note": "East Himalaya needs country-level evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "CN",
+        "JP",
+        "KH",
+        "LA",
+        "TH",
+        "TW",
+        "VN"
+      ]
+    },
+    {
+      "plant_id": 82,
+      "plant_name": "Basil",
+      "scientific_name": "Ocimum basilicum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/452874-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_001.JPG",
+        "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_flowers_in_Crimea.jpg"
+      ],
+      "coverage_note": "Borneo, East Himalaya and New Guinea need finer evidence for additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AU",
+        "BD",
+        "CN",
+        "ID",
+        "IN",
+        "KH",
+        "LA",
+        "LK",
+        "MM",
+        "NP",
+        "PG",
+        "PH",
+        "TH",
+        "TW",
+        "VN"
+      ]
+    },
+    {
+      "plant_id": 83,
+      "plant_name": "Mint",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30016176-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The images illustrate multiple Mentha species.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 84,
+      "plant_name": "Rosemary",
+      "scientific_name": "Salvia rosmarinus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/457138-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Rosmarinus_officinalis_0001.JPG",
+        "https://commons.wikimedia.org/wiki/File:Rosmarinus_officinalis_001.jpg"
+      ],
+      "coverage_note": "NW Balkan Peninsula is unresolved at country level.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AL",
+        "CY",
+        "DZ",
+        "EG",
+        "ES",
+        "FR",
+        "GR",
+        "IT",
+        "LY",
+        "MA",
+        "PT",
+        "TN",
+        "TR"
+      ]
+    },
+    {
+      "plant_id": 85,
+      "plant_name": "Thyme",
+      "scientific_name": "Thymus vulgaris",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/461765-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Thymus_vulgaris_001.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "ES",
+        "FR",
+        "IT"
+      ]
+    },
+    {
+      "plant_id": 86,
+      "plant_name": "Oregano",
+      "scientific_name": "Origanum vulgare",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/453395-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Origanum_vulgare_-_harilik_pune.jpg",
+        "https://commons.wikimedia.org/wiki/File:P1000277_Origanum_vulgare_(Wild_Marjoram)_(Labiatae)_Plant.JPG"
+      ],
+      "coverage_note": "Mixed Baltic, Central European, Balkan, Caucasian and Himalayan regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "AL",
+        "AT",
+        "BE",
+        "BG",
+        "BY",
+        "CH",
+        "CN",
+        "CY",
+        "DE",
+        "DK",
+        "DZ",
+        "EG",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HU",
+        "IE",
+        "IN",
+        "IQ",
+        "IR",
+        "IT",
+        "KG",
+        "KZ",
+        "MA",
+        "MM",
+        "NL",
+        "NO",
+        "NP",
+        "PK",
+        "PL",
+        "PT",
+        "RO",
+        "RU",
+        "SE",
+        "SJ",
+        "TJ",
+        "TM",
+        "TN",
+        "TR",
+        "TW",
+        "UA",
+        "UZ"
+      ]
+    },
+    {
+      "plant_id": 87,
+      "plant_name": "Parsley",
+      "scientific_name": "Petroselinum crispum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/60442790-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_070308-5408_Petroselinum_crispum.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080103-1295_Petroselinum_crispum.jpg"
+      ],
+      "coverage_note": "The NW Balkan Peninsula grouping needs finer evidence for additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "DZ",
+        "GR",
+        "MA"
+      ]
+    },
+    {
+      "plant_id": 88,
+      "plant_name": "Cilantro",
+      "scientific_name": "Coriandrum sativum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/840760-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Coriandrum_sativum_003.JPG"
+      ],
+      "coverage_note": "The Levant and Transcaucasus need finer geographic evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "EG",
+        "IR",
+        "PK",
+        "RU",
+        "SA",
+        "TR"
+      ]
+    },
+    {
+      "plant_id": 89,
+      "plant_name": "Dill",
+      "scientific_name": "Anethum graveolens",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/837530-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Anethum_graveolens_Ven.JPG",
+        "https://commons.wikimedia.org/wiki/File:Anethum_graveolens_Ab-05.jpg"
+      ],
+      "coverage_note": "The Gulf States and Lebanon-Syria groupings need finer geographic evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "CY",
+        "DZ",
+        "IR",
+        "LY",
+        "MA",
+        "OM",
+        "SA",
+        "TD",
+        "TN"
+      ]
+    },
+    {
+      "plant_id": 90,
+      "plant_name": "Sage",
+      "scientific_name": "Salvia officinalis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/456833-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Salvia_officinalis_001.JPG",
+        "https://commons.wikimedia.org/wiki/File:Salvia_officinalis_Sza%C5%82wia_lekarska_2007-08-11_04.jpg"
+      ],
+      "coverage_note": "The NW Balkan Peninsula grouping needs finer evidence for additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AL",
+        "CH",
+        "DE",
+        "ES",
+        "FR",
+        "GR",
+        "IT"
+      ]
+    },
+    {
+      "plant_id": 91,
+      "plant_name": "Chives",
+      "scientific_name": "Allium schoenoprasum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/528823-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum_001.JPG",
+        "https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum_J1.JPG"
+      ],
+      "coverage_note": "Only individually supported country codes are retained. Mixed botanical regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "AL",
+        "AT",
+        "BG",
+        "BY",
+        "CA",
+        "CH",
+        "CN",
+        "DE",
+        "DK",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "IQ",
+        "IR",
+        "IT",
+        "JP",
+        "KZ",
+        "MN",
+        "NL",
+        "NO",
+        "PK",
+        "PL",
+        "PT",
+        "RO",
+        "RU",
+        "SE",
+        "TJ",
+        "TR",
+        "UA",
+        "US"
+      ]
+    },
+    {
+      "plant_id": 92,
+      "plant_name": "Lemongrass",
+      "scientific_name": "Cymbopogon citratus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/396896-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_070112-3416_Cymbopogon_citratus.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080531-4967_Cymbopogon_citratus.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "IN",
+        "LK"
+      ]
+    },
+    {
+      "plant_id": 93,
+      "plant_name": "Bay Laurel",
+      "scientific_name": "Laurus nobilis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/465049-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Laurus_nobilis_001.JPG"
+      ],
+      "coverage_note": "Balkan and Levantine groups need finer geographic evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AL",
+        "CY",
+        "DZ",
+        "ES",
+        "FR",
+        "GR",
+        "IT",
+        "LY",
+        "MA",
+        "PT",
+        "TN",
+        "TR"
+      ]
+    },
+    {
+      "plant_id": 94,
+      "plant_name": "Tarragon",
+      "scientific_name": "Artemisia dracunculus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/307848-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Artemisia_dracunculus_Bylica_estragon_2021-04-27_02.jpg",
+        "https://commons.wikimedia.org/wiki/File:Artemisia_dracunculus_15zz.jpg"
+      ],
+      "coverage_note": "Composite areas in the Baltics, Gulf, Levant, Himalayan and Caucasian regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "CA",
+        "CN",
+        "ES",
+        "ID",
+        "IQ",
+        "IR",
+        "JP",
+        "KG",
+        "KW",
+        "KZ",
+        "MM",
+        "MN",
+        "MX",
+        "MY",
+        "NL",
+        "NP",
+        "OM",
+        "PH",
+        "PK",
+        "PT",
+        "RU",
+        "SA",
+        "TJ",
+        "TM",
+        "TR",
+        "TW",
+        "UA",
+        "US",
+        "UZ",
+        "VN",
+        "YE"
+      ]
+    },
+    {
+      "plant_id": 95,
+      "plant_name": "Marjoram",
+      "scientific_name": "Origanum majorana",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/453303-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Origanum_majorana_001.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "CY",
+        "TR"
+      ]
+    },
+    {
+      "plant_id": 96,
+      "plant_name": "Spearmint",
+      "scientific_name": "Mentha spicata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/451162-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mentha_spicata_var._crispa_002.JPG",
+        "https://commons.wikimedia.org/wiki/File:Mentha_spicata_var._crispa_003.JPG"
+      ],
+      "coverage_note": "Central European, Balkan, Levantine, Caucasian and Himalayan regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "AL",
+        "AT",
+        "BE",
+        "BG",
+        "CH",
+        "CN",
+        "CY",
+        "DE",
+        "DK",
+        "EG",
+        "FR",
+        "GR",
+        "HU",
+        "IR",
+        "IT",
+        "NL",
+        "NO",
+        "NP",
+        "PK",
+        "PL",
+        "RO",
+        "RU",
+        "SE",
+        "TM",
+        "TR",
+        "UA"
+      ]
+    },
+    {
+      "plant_id": 97,
+      "plant_name": "Peppermint",
+      "scientific_name": "Mentha × piperita",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/450969-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "Kew treats this as a hybrid with a native range. Mixed Central European, Levantine and Balkan regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AT",
+        "BE",
+        "BG",
+        "CH",
+        "DE",
+        "DK",
+        "FR",
+        "GR",
+        "HU",
+        "IR",
+        "IT",
+        "KG",
+        "NL",
+        "PL",
+        "RO",
+        "RU",
+        "TR",
+        "UA"
+      ]
+    },
+    {
+      "plant_id": 98,
+      "plant_name": "Lemon Balm",
+      "scientific_name": "Melissa officinalis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/450084-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_081031-0415_Melissa_officinalis.jpg",
+        "https://commons.wikimedia.org/wiki/File:Melissa_officinalis_001.JPG"
+      ],
+      "coverage_note": "The Levant, NW Balkans and Transcaucasus need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AL",
+        "BG",
+        "CY",
+        "DZ",
+        "ES",
+        "FR",
+        "GR",
+        "IQ",
+        "IR",
+        "IT",
+        "KG",
+        "MA",
+        "PT",
+        "RU",
+        "TJ",
+        "TM",
+        "TN",
+        "TR",
+        "UZ"
+      ]
+    },
+    {
+      "plant_id": 99,
+      "plant_name": "Fennel",
+      "scientific_name": "Foeniculum vulgare",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/842680-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_070908-9242_Foeniculum_vulgare.jpg",
+        "https://commons.wikimedia.org/wiki/File:Foeniculum_vulgare_sl2.jpg"
+      ],
+      "coverage_note": "Gulf, Levantine, Balkan, Caucasian and Himalayan composite regions are unresolved.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "AL",
+        "BG",
+        "CY",
+        "DZ",
+        "EG",
+        "ER",
+        "ES",
+        "ET",
+        "FR",
+        "GR",
+        "IQ",
+        "IR",
+        "IT",
+        "LY",
+        "MA",
+        "NP",
+        "PK",
+        "PT",
+        "RU",
+        "SA",
+        "TJ",
+        "TM",
+        "TN",
+        "TR",
+        "UZ",
+        "YE"
+      ]
+    },
+    {
+      "plant_id": 100,
+      "plant_name": "Chamomile",
+      "scientific_name": "Matricaria chamomilla",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/154715-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Matricaria_chamomilla_plant_(01).jpg",
+        "https://commons.wikimedia.org/wiki/File:Matricaria_chamomilla_flower_(09).jpg"
+      ],
+      "coverage_note": "The images identify German chamomile. Multi-country areas in Central Europe, the Balkans, Levant, Caucasus, Korea and Himalaya need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "AL",
+        "AT",
+        "BE",
+        "BG",
+        "BY",
+        "CH",
+        "CN",
+        "CY",
+        "DE",
+        "DK",
+        "DZ",
+        "EG",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HU",
+        "IQ",
+        "IR",
+        "IT",
+        "KG",
+        "KZ",
+        "MA",
+        "MM",
+        "MN",
+        "NL",
+        "NO",
+        "PK",
+        "PL",
+        "PT",
+        "RO",
+        "RU",
+        "SE",
+        "TJ",
+        "TR",
+        "UA",
+        "UZ",
+        "VN"
+      ]
+    },
+    {
+      "plant_id": 101,
+      "plant_name": "Culinary Lavender",
+      "scientific_name": "Lavandula angustifolia",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/449008-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Lavandula_angustifolia_in_Sedovo_1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080117-1591_Lavandula_angustifolia.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "ES",
+        "FR",
+        "IT"
+      ]
+    },
+    {
+      "plant_id": 102,
+      "plant_name": "Aloe Vera",
+      "scientific_name": "Aloe vera",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/530017-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_011104-0040_Aloe_vera.jpg",
+        "https://commons.wikimedia.org/wiki/File:Aloe_vera_Lanzarote.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "OM"
+      ]
+    },
+    {
+      "plant_id": 103,
+      "plant_name": "Echeveria",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30004414-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The photos illustrate different Echeveria species and a named hybrid.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 104,
+      "plant_name": "Jade Plant",
+      "scientific_name": "Crassula ovata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/273350-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Crassula_ovata_fleurs_FR_2013.jpg",
+        "https://commons.wikimedia.org/wiki/File:Crassula_ovata_2012.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "MZ",
+        "ZA"
+      ]
+    },
+    {
+      "plant_id": 105,
+      "plant_name": "Zebra Haworthia",
+      "scientific_name": "Haworthiopsis attenuata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/77138002-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Haworthia_attenuata_-_Ab_plant_01.jpg",
+        "https://commons.wikimedia.org/wiki/File:Winterbourne_-_Haworthia_attenuata_(6120983526).jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "ZA"
+      ]
+    },
+    {
+      "plant_id": 106,
+      "plant_name": "Snake Plant",
+      "scientific_name": "Dracaena trifasciata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/77164235-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Dracaena_trifasciata_177940020.jpg",
+        "https://commons.wikimedia.org/wiki/File:Sansevieria_trifasciata_11zz.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "CD",
+        "CF",
+        "CG",
+        "CM",
+        "GA",
+        "GQ",
+        "NG",
+        "TZ"
+      ]
+    },
+    {
+      "plant_id": 107,
+      "plant_name": "Burro's Tail",
+      "scientific_name": "Sedum morganianum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/231789-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sedum_morganianum_OB10.jpg",
+        "https://commons.wikimedia.org/wiki/File:Sedum_morganianum_(2).jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "MX"
+      ]
+    },
+    {
+      "plant_id": 108,
+      "plant_name": "String of Pearls",
+      "scientific_name": "Curio rowleyanus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/1011412-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Senecio_rowleyanus_containers.jpg",
+        "https://commons.wikimedia.org/wiki/File:Senecio_rowleyanus.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "ZA"
+      ]
+    },
+    {
+      "plant_id": 109,
+      "plant_name": "Panda Plant",
+      "scientific_name": "Kalanchoe tomentosa",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274502-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kalanchoe_tomentosa_01.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kalanchoe_tomentosa_Panda_Plant_(fabooj).jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "MG"
+      ]
+    },
+    {
+      "plant_id": 110,
+      "plant_name": "Ponytail Palm",
+      "scientific_name": "Beaucarnea recurvata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/531735-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Beaucarnea_recurvata_-_kew_1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beaucarnea_recurvata_-_kew_3.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "MX"
+      ]
+    },
+    {
+      "plant_id": 111,
+      "plant_name": "Christmas Cactus",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/5529-1",
+        "https://powo.science.kew.org/taxon/229597-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Christmas cactus can refer to multiple Schlumbergera taxa. A stored image names the cultivated S. ? buckleyi hybrid.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 112,
+      "plant_name": "Prickly Pear Cactus",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30002080-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The image credits show different Opuntia species.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 113,
+      "plant_name": "Barrel Cactus",
+      "scientific_name": "Kroenleinia grusonii",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/77164085-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Asiento_de_suegra_(Echinocactus_grusonii),_jard%C3%ADn_bot%C3%A1nico_de_Tallinn,_Estonia,_2012-08-13,_DD_01.JPG",
+        "https://commons.wikimedia.org/wiki/File:Asiento_de_suegra_(Echinocactus_grusonii),_Jard%C3%ADn_Bot%C3%A1nico,_M%C3%BAnich,_Alemania,_2013-09-08,_DD_03.JPG"
+      ],
+      "coverage_note": "The common name is broad. The stored image credits repeatedly identify golden barrel cactus under Echinocactus grusonii.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "MX"
+      ]
+    },
+    {
+      "plant_id": 114,
+      "plant_name": "Moon Cactus",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/115434-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "Moon cactus commonly denotes a grafted ornamental. The stock and scion need to be distinguished before assigning wild ranges.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 115,
+      "plant_name": "Golden Sedum",
+      "scientific_name": "Sedum adolphi",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/231637-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sedum_adolphii-xavier_cottage-yercaud-salem-India.JPG",
+        "https://commons.wikimedia.org/wiki/File:Sedum_adolphii_RBGK.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "MX"
+      ]
+    },
+    {
+      "plant_id": 116,
+      "plant_name": "Lithops",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/16237-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The images represent several Lithops species.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 117,
+      "plant_name": "Aeonium",
+      "scientific_name": "Aeonium arboreum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/272194-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Aeonium_arboreum_on_flowers_exibition.jpg",
+        "https://commons.wikimedia.org/wiki/File:Aeonium_arboreum_01.jpg"
+      ],
+      "coverage_note": "The existing image credits identify this species. The Spanish occurrence refers to the Canary Islands.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "ES",
+        "MA"
+      ]
+    },
+    {
+      "plant_id": 118,
+      "plant_name": "Agave",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/325900-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The images represent several Agave species.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 119,
+      "plant_name": "Kalanchoe",
+      "scientific_name": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30060186-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "low",
+      "review_reason": "The image credits identify Kalanchoe pinnata and Kalanchoe delagoensis.",
+      "current_countries": [],
+      "add": []
+    },
+    {
+      "plant_id": 120,
+      "plant_name": "Hens and Chicks",
+      "scientific_name": "Sempervivum tectorum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/276682-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sempervivum_tectorum_arvernense-1.JPG",
+        "https://commons.wikimedia.org/wiki/File:Sempervivum_tectorum_boutignyanum-2.JPG"
+      ],
+      "coverage_note": "The image credits identify this species. The NW Balkan Peninsula grouping needs finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "AL",
+        "AT",
+        "CH",
+        "DE",
+        "ES",
+        "FR",
+        "HU",
+        "IT"
+      ]
+    },
+    {
+      "plant_id": 121,
+      "plant_name": "String of Hearts",
+      "scientific_name": "Ceropegia woodii",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:95848-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Ceropegia_woodii_IB.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ceropegia_woodii_flower_IB.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [],
+      "add": [
+        "MZ",
+        "SZ",
+        "ZA",
+        "ZW"
+      ]
+    }
+  ],
+  "preview_sha256": "99e2b47ece5b784f16392cd5dd0857e9537f179ce3160b16be0e578298e6b3ca",
+  "assigned_relationships": 742
+}

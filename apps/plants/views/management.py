@@ -1,4 +1,3 @@
-
 from django.contrib.auth.decorators import login_required
 from django.core.exceptions import PermissionDenied
 from django.db import transaction
@@ -29,13 +28,18 @@ def plant_create(request):
         if form.is_valid() and image_formset.is_valid():
             with transaction.atomic():
                 plant = form.save(commit=False)
+
                 plant.created_by = request.user
+
                 plant.save()
+
+                form.save_m2m()
 
                 image_formset.instance = plant
                 image_formset.save()
 
             return redirect("plant_detail", pk=plant.pk)
+
     else:
         form = PlantForm()
 
@@ -112,6 +116,7 @@ def plant_delete(request, pk):
 
     if request.method == "POST":
         plant.delete()
+
         return redirect("plant_list")
 
     return render(request, "plants/delete.html", {

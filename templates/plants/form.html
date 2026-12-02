@@ -1,4 +1,3 @@
-
 {% extends "base.html" %}
 {% load static %}
 
@@ -125,6 +124,36 @@
 
                             {% endfor %}
 
+                            <!-- Native Countries -->
+                            <div class="editor-field">
+
+                                <label>
+                                    Native Countries
+                                </label>
+
+                                <p class="editor-field-hint">
+                                    Select all countries where this
+                                    plant is native.
+                                    Countries can be added through
+                                    Django admin.
+                                </p>
+
+                                <div class="country-options"
+                                     role="group"
+                                     aria-label="Native Countries">
+
+                                    {{ form.countries }}
+
+                                </div>
+
+                                {% for error in form.countries.errors %}
+                                    <p class="field-error">
+                                        {{ error }}
+                                    </p>
+                                {% endfor %}
+
+                            </div>
+
                             {% for field in form %}
 
                                 {% if field.name == "about" %}
@@ -236,6 +265,7 @@
                                             <div class="gallery-upload-placeholder"
                                                  data-gallery-placeholder
                                                  {% if image_form.instance.pk and image_form.instance.image %}hidden{% endif %}>
+
                                                 <span class="gallery-upload-icon">
                                                     +
                                                 </span>
@@ -255,6 +285,7 @@
                                         {% endfor %}
 
                                         <div class="editor-field gallery-description">
+
                                             <label for="{{ image_form.alt_text.id_for_label }}">
                                                 Description
                                             </label>
@@ -264,9 +295,11 @@
                                             {% for error in image_form.alt_text.errors %}
                                                 <p class="field-error">{{ error }}</p>
                                             {% endfor %}
+
                                         </div>
 
                                         <div class="editor-field gallery-position">
+
                                             <label for="{{ image_form.position.id_for_label }}">
                                                 Display Order
                                             </label>
@@ -276,6 +309,7 @@
                                             {% for error in image_form.position.errors %}
                                                 <p class="field-error">{{ error }}</p>
                                             {% endfor %}
+
                                         </div>
 
                                         {% if image_form.instance.pk %}
@@ -397,11 +431,13 @@
                                            for="{{ field.id_for_label }}">
 
                                         <span class="toggle-details">
+
                                             <strong>Edible Plant</strong>
 
                                             <small>
                                                 Can this plant be safely eaten?
                                             </small>
+
                                         </span>
 
                                         <span class="editor-switch">

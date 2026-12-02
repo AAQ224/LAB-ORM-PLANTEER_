@@ -1,0 +1,44 @@
+{% if profile %}
+
+<article class="profile-plant">
+
+    {% if plant.image %}
+        <img src="{{ plant.image.url }}"
+             alt="{{ plant.name }}"
+             loading="lazy">
+    {% endif %}
+
+    <h3>{{ plant.name }}</h3>
+
+    <p>{{ plant.get_category_display }}</p>
+
+    <a href="{% url 'plant_detail' plant.pk %}">
+        View Plant
+    </a>
+
+</article>
+
+{% else %}
+
+<article class="plant-card">
+
+    <a href="{% url 'plant_detail' plant.pk %}">
+
+        {% if plant.image %}
+            <img src="{{ plant.image.url }}"
+                 alt="{{ plant.name }}"
+                 class="plant-card-image"
+                 loading="lazy">
+        {% endif %}
+
+        <h3>{{ plant.name }}</h3>
+
+        <p>{{ plant.about|truncatewords:12 }}</p>
+
+        <span>{{ plant.get_category_display }}</span>
+
+    </a>
+
+</article>
+
+{% endif %}

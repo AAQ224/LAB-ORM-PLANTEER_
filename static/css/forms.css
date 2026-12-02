@@ -757,3 +757,24 @@
         padding: 20px;
     }
 }
+/* Native Countries Selection */
+
+.country-options {
+    max-height: 220px;
+    overflow: auto;
+    padding: 12px;
+    border: 1px solid #cbd5c5;
+    border-radius: 8px;
+}
+
+.country-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 5px 0;
+}
+
+.country-options input[type="checkbox"] {
+    width: auto;
+    height: auto;
+}

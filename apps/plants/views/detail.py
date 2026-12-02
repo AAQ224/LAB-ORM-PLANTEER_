@@ -6,7 +6,9 @@ from ..forms import CommentForm
 
 def plant_detail(request, pk):
     plant = get_object_or_404(
-        Plant.objects.select_related("created_by"),
+        Plant.objects.select_related(
+            "created_by"
+        ).prefetch_related("countries"),
         pk=pk
     )
 

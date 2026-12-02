@@ -1,0 +1,2829 @@
+[
+  {
+    "plant_id": 2,
+    "plant_name": "Oak",
+    "description": "Oak is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Quercus robur",
+    "native_country_codes": [
+      "DE",
+      "FR",
+      "GB",
+      "IT",
+      "PL"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/304293-2",
+      "https://powo.science.kew.org/taxon/325819-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Oak covers many Quercus species; the record lacks species evidence.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 3,
+    "plant_name": "Pine",
+    "description": "Pine is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Pinus sylvestris",
+    "native_country_codes": [
+      "FI",
+      "GB",
+      "NO",
+      "RU",
+      "SE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/263353-1",
+      "https://powo.science.kew.org/taxon/328247-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Pine covers many Pinus species; the record lacks species evidence.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 4,
+    "plant_name": "Maple",
+    "description": "Maple is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Acer saccharum",
+    "native_country_codes": [
+      "CA",
+      "US"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/56795-1",
+      "https://powo.science.kew.org/taxon/328248-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Maple covers many Acer species; the record lacks species evidence.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 5,
+    "plant_name": "Birch",
+    "description": "Birch is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Betula pendula",
+    "native_country_codes": [
+      "DE",
+      "FI",
+      "FR",
+      "GB",
+      "NO",
+      "SE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/295174-1",
+      "https://powo.science.kew.org/taxon/328387-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Birch covers many Betula species; the record lacks species evidence.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 6,
+    "plant_name": "Willow",
+    "description": "Willow is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Salix alba",
+    "native_country_codes": [
+      "DE",
+      "ES",
+      "FR",
+      "IT",
+      "TR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/776974-1",
+      "https://powo.science.kew.org/taxon/325916-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Willow covers many Salix species; the record lacks species evidence.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 7,
+    "plant_name": "Cedar",
+    "description": "Cedar is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Cedrus deodara",
+    "native_country_codes": [
+      "AF",
+      "IN",
+      "NP",
+      "PK"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/676701-1",
+      "https://powo.science.kew.org/taxon/331120-2",
+      "https://powo.science.kew.org/taxon/676705-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The image credits illustrate both Cedrus deodara and Cedrus libani.",
+    "assignment_basis": "The cover and another catalog photo identify Himalayan cedar."
+  },
+  {
+    "plant_id": 8,
+    "plant_name": "Cypress",
+    "description": "Cypress is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Cupressus sempervirens",
+    "native_country_codes": [
+      "CY",
+      "GR",
+      "IR",
+      "LY",
+      "TR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/261974-1",
+      "https://powo.science.kew.org/taxon/30002843-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The record illustrates several cypresses and does not specify a species.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 9,
+    "plant_name": "Redwood",
+    "description": "Redwood is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Sequoia sempervirens",
+    "native_country_codes": [
+      "US"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/263741-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr-090521-9235-Sequoia_sempervirens-large_tree-Polipoli-Maui_(24326056324).jpg",
+      "https://commons.wikimedia.org/wiki/File:Sequoia_sempervirens_001_(Gabriela)_-_IES_Perdouro_(PISTA_DEREITA).jpg"
+    ]
+  },
+  {
+    "plant_id": 10,
+    "plant_name": "Eucalyptus",
+    "description": "Eucalyptus is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Eucalyptus tereticornis",
+    "native_country_codes": [
+      "AU"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/593412-1",
+      "https://powo.science.kew.org/taxon/27534-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The image credits illustrate Eucalyptus tereticornis and Eucalyptus grandis.",
+    "assignment_basis": "The cover depicts forest red gum. Australian states in its native range provide the country link."
+  },
+  {
+    "plant_id": 11,
+    "plant_name": "Palm Tree",
+    "description": "Palm Tree is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Phoenix dactylifera",
+    "native_country_codes": [
+      "IQ",
+      "IR",
+      "OM",
+      "PK",
+      "SA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/668912-1",
+      "https://powo.science.kew.org/taxon/30000211-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Palm Tree is a family-level label, Arecaceae.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 12,
+    "plant_name": "Olive Tree",
+    "description": "Olive Tree is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Olea europaea",
+    "native_country_codes": [
+      "AF",
+      "AL",
+      "AO",
+      "BI",
+      "BW",
+      "CD",
+      "CN",
+      "CY",
+      "DJ",
+      "DZ",
+      "ER",
+      "ES",
+      "ET",
+      "GR",
+      "IN",
+      "IR",
+      "IT",
+      "KE",
+      "LS",
+      "LY",
+      "MA",
+      "MU",
+      "MW",
+      "MZ",
+      "NA",
+      "NE",
+      "NP",
+      "OM",
+      "PK",
+      "PT",
+      "RE",
+      "SA",
+      "SO",
+      "SZ",
+      "TN",
+      "TR",
+      "TZ",
+      "UG",
+      "YE",
+      "ZA",
+      "ZM",
+      "ZW"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/610675-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Composite regions in the Balkans, Levant, Sudan and Himalaya need finer-grained evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Olea_europaea_subsp._guanchica.jpg"
+    ]
+  },
+  {
+    "plant_id": 13,
+    "plant_name": "Acacia",
+    "description": "Acacia is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Acacia heterophylla",
+    "native_country_codes": [
+      "RE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/470519-1",
+      "https://powo.science.kew.org/taxon/325783-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Acacia is a genus label with insufficient species evidence.",
+    "assignment_basis": "The cover depicts this species. The assignment uses Reunion within the Mascarene range."
+  },
+  {
+    "plant_id": 14,
+    "plant_name": "Baobab",
+    "description": "Baobab is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Adansonia digitata",
+    "native_country_codes": [
+      "AO",
+      "BW",
+      "KE",
+      "MZ",
+      "SN",
+      "TZ",
+      "ZW"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/558628-1",
+      "https://powo.science.kew.org/taxon/60470489-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The images illustrate multiple Adansonia species.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 15,
+    "plant_name": "Banyan",
+    "description": "Banyan is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Ficus benghalensis",
+    "native_country_codes": [
+      "BD",
+      "IN",
+      "LK",
+      "MV",
+      "NP",
+      "PK"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/852482-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "East Himalaya does not resolve any additional country at this scale.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Banyan_tree_(Ficus_benghalensis)_spotted_near_Garida.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ficus_benghalensis_255505300.jpg"
+    ]
+  },
+  {
+    "plant_id": 16,
+    "plant_name": "Elm",
+    "description": "Elm is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Ulmus laevis",
+    "native_country_codes": [
+      "DE",
+      "FR",
+      "PL",
+      "SE",
+      "UA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/856879-1",
+      "https://powo.science.kew.org/taxon/30004945-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Elm is a broad Ulmus label and multiple taxa are plausible.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 17,
+    "plant_name": "Ash Tree",
+    "description": "Ash Tree is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Fraxinus excelsior",
+    "native_country_codes": [
+      "DE",
+      "ES",
+      "FR",
+      "GB",
+      "IE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/609009-1",
+      "https://powo.science.kew.org/taxon/328119-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The image credits illustrate both Fraxinus excelsior and Fraxinus ornus.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 18,
+    "plant_name": "Beech",
+    "description": "Beech is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Fagus sylvatica",
+    "native_country_codes": [
+      "DE",
+      "ES",
+      "FR",
+      "GB",
+      "IT"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/305836-2",
+      "https://powo.science.kew.org/taxon/30048723-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The image credits illustrate Fagus sylvatica and Fagus orientalis.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 19,
+    "plant_name": "Fir Tree",
+    "description": "Fir Tree is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Abies alba",
+    "native_country_codes": [
+      "DE",
+      "FR",
+      "IT",
+      "PL",
+      "RO"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/60468511-2",
+      "https://powo.science.kew.org/taxon/325655-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The image credits illustrate Abies alba and Abies koreana.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 20,
+    "plant_name": "Jacaranda",
+    "description": "Jacaranda is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Jacaranda mimosifolia",
+    "native_country_codes": [
+      "AR",
+      "BO",
+      "PY"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/130936-2"
+    ],
+    "confidence": "high",
+    "coverage_note": "Paraguay appears in the detailed native distribution even though the summary range is shorter.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_010423-0004_Jacaranda_mimosifolia.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_010419-0080_Jacaranda_mimosifolia.jpg"
+    ]
+  },
+  {
+    "plant_id": 21,
+    "plant_name": "Magnolia Tree",
+    "description": "Magnolia Tree is a tree belonging to a diverse group of woody perennial plants. Trees contribute to natural landscapes, provide habitat for wildlife, and play an important role in terrestrial ecosystems.",
+    "scientific_name": "Magnolia grandiflora",
+    "native_country_codes": [
+      "US"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/554723-1",
+      "https://powo.science.kew.org/taxon/30000709-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The image credits illustrate multiple species and a garden hybrid.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 22,
+    "plant_name": "Apple",
+    "description": "Apple is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Malus domestica",
+    "native_country_codes": [
+      "AF",
+      "CN",
+      "KG",
+      "KZ",
+      "PK",
+      "TJ",
+      "UZ"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/726282-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Rosales_-_Malus_domestica_-_14.jpg",
+      "https://commons.wikimedia.org/wiki/File:Malus_domestica_13007.JPG"
+    ]
+  },
+  {
+    "plant_id": 23,
+    "plant_name": "Banana",
+    "description": "Banana is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Musa acuminata",
+    "native_country_codes": [
+      "ID",
+      "IN",
+      "MM",
+      "PH",
+      "TH",
+      "VN"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/797527-1",
+      "https://powo.science.kew.org/taxon/327926-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Banana covers species and cultivars, including interspecific hybrids.",
+    "assignment_basis": "One representative wild species of cultivated bananas."
+  },
+  {
+    "plant_id": 24,
+    "plant_name": "Orange",
+    "description": "Orange is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Citrus × sinensis",
+    "native_country_codes": [
+      "CN"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/772038-1",
+      "https://powo.science.kew.org/taxon/772052-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Sweet orange is a cultivated hybrid; do not use its cultivation origin as a wild native range.",
+    "assignment_basis": "Uses the native range of mandarin (Citrus reticulata), a parental reference for sweet orange."
+  },
+  {
+    "plant_id": 25,
+    "plant_name": "Mango",
+    "description": "Mango is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Mangifera indica",
+    "native_country_codes": [
+      "CN",
+      "IN",
+      "MM",
+      "TH"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/69913-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "East Himalaya does not resolve any additional country at this scale.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Mangifera_indica_var._Jos%C3%A9.JPG",
+      "https://commons.wikimedia.org/wiki/File:Mangifera_indica_old.JPG"
+    ]
+  },
+  {
+    "plant_id": 26,
+    "plant_name": "Strawberry",
+    "description": "Strawberry is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Fragaria × ananassa",
+    "native_country_codes": [
+      "CA",
+      "CL",
+      "US"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/724988-1",
+      "https://powo.science.kew.org/taxon/30117681-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Kew treats the garden strawberry as an artificial hybrid. Naturalised records do not establish a wild native range.",
+    "assignment_basis": "Uses part of the range of beach strawberry (Fragaria chiloensis), one parent of garden strawberry."
+  },
+  {
+    "plant_id": 27,
+    "plant_name": "Watermelon",
+    "description": "Watermelon is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Citrullus lanatus",
+    "native_country_codes": [
+      "EG",
+      "ET",
+      "LY"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/291938-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Kew groups Sudan and South Sudan together. The exact indigenous distribution of the edible crop in this complex needs review.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_070906-8912_Citrullus_lanatus.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_080610-8345_Citrullus_lanatus.jpg"
+    ],
+    "assignment_basis": "Uses individually listed countries in the Kew range. The combined Sudan-South Sudan region is omitted."
+  },
+  {
+    "plant_id": 28,
+    "plant_name": "Pineapple",
+    "description": "Pineapple is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Ananas comosus",
+    "native_country_codes": [
+      "AR",
+      "BO",
+      "BR",
+      "CO",
+      "CR",
+      "EC",
+      "GF",
+      "GY",
+      "PA",
+      "PE",
+      "PY",
+      "SR",
+      "VE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/12322-2"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Ananas_comosus_MS_4035.jpg"
+    ]
+  },
+  {
+    "plant_id": 29,
+    "plant_name": "Grape",
+    "description": "Grape is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Vitis vinifera",
+    "native_country_codes": [
+      "AL",
+      "AT",
+      "BG",
+      "CH",
+      "CY",
+      "DE",
+      "FR",
+      "GR",
+      "HU",
+      "IQ",
+      "IR",
+      "IT",
+      "KG",
+      "RO",
+      "TJ",
+      "TM",
+      "TR",
+      "UA",
+      "UZ"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/30478388-2"
+    ],
+    "confidence": "high",
+    "coverage_note": "Central European, Balkan, Levantine and Caucasian composite regions need finer evidence where countries are not already individually recorded.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Edle_Weinrebe,_%27Vitis_vinifera%27_subsp._%27vinifera.jpg"
+    ]
+  },
+  {
+    "plant_id": 30,
+    "plant_name": "Peach",
+    "description": "Peach is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Prunus persica",
+    "native_country_codes": [
+      "CN"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/1212858-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Kew describes peach as a cultigen from China; the cultivation origin is not assigned as wild native range.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Prunus_persica%EF%BC%88%E8%8A%B1%E6%A1%83%EF%BC%894035837.JPG"
+    ],
+    "assignment_basis": "Uses Kew's reported cultivation origin for peach."
+  },
+  {
+    "plant_id": 31,
+    "plant_name": "Pear",
+    "description": "Pear is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Pyrus communis",
+    "native_country_codes": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "BY",
+      "CH",
+      "CY",
+      "DE",
+      "ES",
+      "FR",
+      "GR",
+      "HU",
+      "IQ",
+      "IT",
+      "NL",
+      "PL",
+      "RO",
+      "RU",
+      "TR",
+      "UA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/30065762-2"
+    ],
+    "confidence": "high",
+    "coverage_note": "The existing images indicate European pear. Baltic, Central European, Balkan and Caucasian groupings are unresolved."
+  },
+  {
+    "plant_id": 32,
+    "plant_name": "Cherry",
+    "description": "Cherry is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Prunus avium",
+    "native_country_codes": [
+      "AF",
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "BY",
+      "CH",
+      "CY",
+      "DE",
+      "DK",
+      "DZ",
+      "ES",
+      "FR",
+      "GB",
+      "GR",
+      "HU",
+      "IE",
+      "IR",
+      "IT",
+      "LY",
+      "MA",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RU",
+      "SE",
+      "TN",
+      "TR",
+      "UA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/30093848-2"
+    ],
+    "confidence": "high",
+    "coverage_note": "The existing images indicate sweet cherry. Unresolved groupings are Czechia-Slovakia, NW Balkan Peninsula and Transcaucasus.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Prunus_avium_fruit.jpg",
+      "https://commons.wikimedia.org/wiki/File:Prunus_avium_subsp._duracina_Bl%C3%BCten_20150423_01.JPG"
+    ]
+  },
+  {
+    "plant_id": 33,
+    "plant_name": "Blueberry",
+    "description": "Blueberry is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Vaccinium corymbosum",
+    "native_country_codes": [
+      "CA",
+      "US"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/261823-2"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Vaccinium_corymbosum_Beeren.jpg",
+      "https://commons.wikimedia.org/wiki/File:Vaccinium_corymbosum_-_Highbush_Blueberry.jpg"
+    ]
+  },
+  {
+    "plant_id": 34,
+    "plant_name": "Raspberry",
+    "description": "Raspberry is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Rubus idaeus",
+    "native_country_codes": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "BY",
+      "CA",
+      "CH",
+      "CN",
+      "DE",
+      "DK",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HU",
+      "IE",
+      "IT",
+      "JP",
+      "KG",
+      "KZ",
+      "MN",
+      "MX",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "RU",
+      "SE",
+      "TM",
+      "TR",
+      "UA",
+      "US"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/298089-2"
+    ],
+    "confidence": "high",
+    "coverage_note": "Korea and the Baltic, Central European, Balkan and Caucasian composite regions are unresolved at country level.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:2018-06-18_(102)_Rubus_idaeus_(raspberry)_at_Bichlh%C3%A4usl_in_Frankenfels,_Austria.jpg",
+      "https://commons.wikimedia.org/wiki/File:Raspberry_-_whole_(Rubus_idaeus).jpg"
+    ]
+  },
+  {
+    "plant_id": 35,
+    "plant_name": "Kiwi",
+    "description": "Kiwi is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Actinidia chinensis var. deliciosa",
+    "native_country_codes": [
+      "CN"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/60458895-2"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Kiwifruit-Actinidia_deliciosa_half.jpg",
+      "https://commons.wikimedia.org/wiki/File:Actinidia_deliciosa_01_ies.jpg"
+    ]
+  },
+  {
+    "plant_id": 36,
+    "plant_name": "Papaya",
+    "description": "Papaya is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Carica papaya",
+    "native_country_codes": [
+      "BZ",
+      "CO",
+      "CR",
+      "GT",
+      "HN",
+      "MX",
+      "NI",
+      "PA",
+      "SV",
+      "VE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/30011248-2"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Carica_papaya_-_papaya_-_var-tropical_dwarf_papaya_-_desc-fruit.jpg",
+      "https://commons.wikimedia.org/wiki/File:Carica_papaya_002.JPG"
+    ]
+  },
+  {
+    "plant_id": 37,
+    "plant_name": "Pomegranate",
+    "description": "Pomegranate is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Punica granatum",
+    "native_country_codes": [
+      "AF",
+      "IQ",
+      "IR",
+      "PK",
+      "RU",
+      "TJ",
+      "TM",
+      "TR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/554129-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Transcaucasus needs country-level evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Punica_granatum_RJB1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Punica_granatum_(Jardin_des_plantes).jpg"
+    ]
+  },
+  {
+    "plant_id": 38,
+    "plant_name": "Guava",
+    "description": "Guava is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Psidium guajava",
+    "native_country_codes": [
+      "PE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/600841-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Kew describes this species as a cultigen from Peru. A wild native range needs independent evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_020803-0117_Psidium_guajava.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_080103-1441_Psidium_guajava.jpg"
+    ],
+    "assignment_basis": "Uses Kew's reported cultivation origin for guava."
+  },
+  {
+    "plant_id": 39,
+    "plant_name": "Fig",
+    "description": "Fig is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Ficus carica",
+    "native_country_codes": [
+      "AF",
+      "CY",
+      "EG",
+      "GR",
+      "IQ",
+      "IR",
+      "PK",
+      "RU",
+      "TJ",
+      "TM",
+      "TR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/852556-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "The combined Levantine, Caucasian and Himalayan regions need country-level evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Botany_Bay_-_Ficus_carica_3.jpg"
+    ]
+  },
+  {
+    "plant_id": 40,
+    "plant_name": "Lemon",
+    "description": "Lemon is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Citrus × limon",
+    "native_country_codes": [
+      "BD",
+      "MM",
+      "NP"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/59603-2",
+      "https://powo.science.kew.org/taxon/60454758-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Lemon is a cultivated hybrid. A garden origin is not a wild native range.",
+    "assignment_basis": "Uses the native range of citron (Citrus medica), a parental reference for lemon."
+  },
+  {
+    "plant_id": 41,
+    "plant_name": "Dragon Fruit",
+    "description": "Dragon Fruit is a fruit commonly associated with food cultivation and agriculture. Fruit crops vary in flavor, texture, growing requirements, and seasonal availability.",
+    "scientific_name": "Selenicereus undatus",
+    "native_country_codes": [
+      "GT",
+      "HN",
+      "MX",
+      "SV"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/77163184-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_030702-0002_Hylocereus_undatus.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_060416-7728_Hylocereus_undatus.jpg"
+    ]
+  },
+  {
+    "plant_id": 42,
+    "plant_name": "Carrot",
+    "description": "Carrot is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Daucus carota subsp. sativus",
+    "native_country_codes": [
+      "AF",
+      "UZ"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/77249925-1",
+      "https://powo.science.kew.org/taxon/841063-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The row describes cultivated carrot and the image credits identify the cultivated subspecies. Verify wild native status before assignment.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr-090519-8067-Daucus_carota_subsp_sativus-habit-Native_Nursery_Kula-Maui_(24927684216).jpg"
+    ],
+    "assignment_basis": "Uses geographically explicit Kew entries for the cultivated carrot subspecies as approximate origin."
+  },
+  {
+    "plant_id": 43,
+    "plant_name": "Potato",
+    "description": "Potato is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Solanum tuberosum",
+    "native_country_codes": [
+      "AR",
+      "BO",
+      "CL",
+      "CO",
+      "EC",
+      "PE",
+      "VE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/821337-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_080914-9946_Solanum_tuberosum.jpg"
+    ]
+  },
+  {
+    "plant_id": 44,
+    "plant_name": "Tomato",
+    "description": "Tomato is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Solanum lycopersicum",
+    "native_country_codes": [
+      "PE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/316947-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Kew describes the tomato as a cultigen from Peru. Wild relatives are separate taxa.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_080103-1266_Solanum_lycopersicum_var._lycopersicum.jpg"
+    ],
+    "assignment_basis": "Uses Kew's reported cultivation origin for tomato."
+  },
+  {
+    "plant_id": 45,
+    "plant_name": "Cucumber",
+    "description": "Cucumber is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Cucumis sativus",
+    "native_country_codes": [
+      "BD",
+      "CN",
+      "IN",
+      "MM",
+      "NP",
+      "TH"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/292296-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Himalayan botanical regions need finer evidence for any additional countries.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Cucumis_sativus_0001.JPG",
+      "https://commons.wikimedia.org/wiki/File:Cucumis_sativus_in_Kaunas.jpg"
+    ]
+  },
+  {
+    "plant_id": 46,
+    "plant_name": "Broccoli",
+    "description": "Broccoli is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Brassica oleracea",
+    "native_country_codes": [
+      "ES",
+      "FR",
+      "GB"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/279435-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Broccoli is a cultivated group. The linked taxon's range is the wild species range.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var.italica-5-yercaud-salem-India.jpg",
+      "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_italica,_Sault_Ste_Marie_1.JPG"
+    ],
+    "assignment_basis": "Uses the documented range of wild Brassica oleracea for the broccoli cultivar group."
+  },
+  {
+    "plant_id": 47,
+    "plant_name": "Cauliflower",
+    "description": "Cauliflower is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Brassica oleracea",
+    "native_country_codes": [
+      "ES",
+      "FR",
+      "GB"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/279435-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Cauliflower is a cultivated group. The linked taxon's range is the wild species range.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_080103-1275_Brassica_oleracea_var._botrytis.jpg"
+    ],
+    "assignment_basis": "Uses the documented range of wild Brassica oleracea for the cauliflower cultivar group."
+  },
+  {
+    "plant_id": 48,
+    "plant_name": "Spinach",
+    "description": "Spinach is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Spinacia oleracea",
+    "native_country_codes": [
+      "AF",
+      "IR",
+      "KG",
+      "KZ",
+      "PK",
+      "TJ",
+      "TM",
+      "UZ"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/167384-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Spinazie_vrouwelijke_plant_(Spinacia_oleracea_female_plant).jpg",
+      "https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_Breedblad_scherpzaad.jpg"
+    ]
+  },
+  {
+    "plant_id": 49,
+    "plant_name": "Lettuce",
+    "description": "Lettuce is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Lactuca sativa",
+    "native_country_codes": [
+      "IQ"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/228239-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Kew describes lettuce as a cultigen from western Asia.",
+    "assignment_basis": "Uses Iraq as a representative country from Kew's western Asian cultivation origin for lettuce."
+  },
+  {
+    "plant_id": 50,
+    "plant_name": "Cabbage",
+    "description": "Cabbage is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Brassica oleracea",
+    "native_country_codes": [
+      "ES",
+      "FR",
+      "GB"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/279435-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Cabbage is a cultivated group. The linked taxon's range is the wild species range.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_070618-7337_Brassica_oleracea_var._capitata.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_070730-7852_Brassica_oleracea_var._capitata.jpg"
+    ],
+    "assignment_basis": "Uses the documented range of wild Brassica oleracea for the cabbage cultivar group."
+  },
+  {
+    "plant_id": 51,
+    "plant_name": "Eggplant",
+    "description": "Eggplant is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Solanum melongena",
+    "native_country_codes": [
+      "BD",
+      "CN",
+      "ID",
+      "IN",
+      "LA",
+      "LK",
+      "MG",
+      "MM",
+      "MU",
+      "MY",
+      "PH",
+      "PK",
+      "RE",
+      "TH",
+      "VN"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/820053-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Borneo, the East Himalaya and the South China Sea need finer evidence for additional countries.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_081031-0411_Solanum_melongena.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_070906-8918_Solanum_melongena.jpg"
+    ]
+  },
+  {
+    "plant_id": 52,
+    "plant_name": "Bell Pepper",
+    "description": "Bell Pepper is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Capsicum annuum",
+    "native_country_codes": [
+      "MX"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/152116-3",
+      "https://powo.science.kew.org/taxon/316944-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Bell pepper names cultivated selections. Kew's species distribution includes wild peppers and its cultivated variety needs separate interpretation.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_fruits_IMGP0049.jpg"
+    ],
+    "assignment_basis": "Uses Kew's central Mexico record for Capsicum annuum var. annuum as an approximate origin for bell pepper."
+  },
+  {
+    "plant_id": 53,
+    "plant_name": "Onion",
+    "description": "Onion is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Allium cepa",
+    "native_country_codes": [
+      "TM"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/527795-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Kew describes the bulb onion as a cultigen from Central Asia.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Allium_cepa.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_080103-1278_Allium_cepa.jpg"
+    ],
+    "assignment_basis": "Uses Kew's reported cultivation origin for bulb onion."
+  },
+  {
+    "plant_id": 54,
+    "plant_name": "Garlic",
+    "description": "Garlic is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Allium sativum",
+    "native_country_codes": [
+      "IR",
+      "KG",
+      "KZ",
+      "TJ",
+      "TM",
+      "UZ"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/528796-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Allium_sativum_garden.jpg",
+      "https://commons.wikimedia.org/wiki/File:Allium_sativum_004.JPG"
+    ]
+  },
+  {
+    "plant_id": 55,
+    "plant_name": "Radish",
+    "description": "Radish is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Raphanus raphanistrum subsp. sativus",
+    "native_country_codes": [
+      "DE",
+      "FR",
+      "IT"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/217826-2",
+      "https://powo.science.kew.org/taxon/288491-1",
+      "https://powo.science.kew.org/taxon/77159305-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Kew treats Raphanus sativus as cultivated radish within Raphanus raphanistrum. The crop's wild native range needs independent evidence.",
+    "assignment_basis": "Uses part of the species-level wild radish range as a proxy for cultivated radish."
+  },
+  {
+    "plant_id": 56,
+    "plant_name": "Beetroot",
+    "description": "Beetroot is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Beta vulgaris",
+    "native_country_codes": [
+      "ES",
+      "FR",
+      "GB",
+      "IT"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/165550-3",
+      "https://powo.science.kew.org/taxon/164505-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Beetroot identifies a cultivated group within a species that also includes wild forms. No wild range is assigned to the cultivar group.",
+    "assignment_basis": "Uses part of the range of Beta vulgaris subsp. vulgaris as a proxy for beetroot cultivars."
+  },
+  {
+    "plant_id": 57,
+    "plant_name": "Zucchini",
+    "description": "Zucchini is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Cucurbita pepo",
+    "native_country_codes": [
+      "MX"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/292416-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Zucchini is a cultivar group in a species Kew describes as a cultigen from Mexico.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Courgette_plant_begin_augustus_(Cucurbita_pepo_in_August).jpg",
+      "https://commons.wikimedia.org/wiki/File:Cucurbitales_-_Cucurbita_pepo_zucchini_1_-_2011.07.17.jpg"
+    ],
+    "assignment_basis": "Uses Kew's reported cultivation origin for the species that includes zucchini."
+  },
+  {
+    "plant_id": 58,
+    "plant_name": "Pumpkin",
+    "description": "Pumpkin is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Cucurbita maxima",
+    "native_country_codes": [
+      "AR",
+      "BO"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/30006538-2",
+      "https://powo.science.kew.org/taxon/292416-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Pumpkin covers several cultivated Cucurbita species, including C. maxima and C. pepo.",
+    "assignment_basis": "One pumpkin species shown in the catalog. Uses Kew's reported cultivation origin."
+  },
+  {
+    "plant_id": 59,
+    "plant_name": "Celery",
+    "description": "Celery is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Apium graveolens",
+    "native_country_codes": [
+      "AF",
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "DE",
+      "DK",
+      "DZ",
+      "ES",
+      "FR",
+      "GB",
+      "GR",
+      "IE",
+      "IQ",
+      "IR",
+      "IT",
+      "KZ",
+      "LY",
+      "MA",
+      "NL",
+      "OM",
+      "PK",
+      "PL",
+      "PT",
+      "RO",
+      "RU",
+      "SA",
+      "TJ",
+      "TM",
+      "TN",
+      "TR",
+      "UA",
+      "UZ",
+      "YE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/838067-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Gulf, Levantine, Balkan, Caucasian and Himalayan composite regions need finer evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_070730-7896_Apium_graveolens_var._dulce.jpg",
+      "https://commons.wikimedia.org/wiki/File:Apium_graveolens_01.jpg"
+    ]
+  },
+  {
+    "plant_id": 60,
+    "plant_name": "Asparagus",
+    "description": "Asparagus is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Asparagus officinalis",
+    "native_country_codes": [
+      "AF",
+      "AL",
+      "AT",
+      "BG",
+      "BY",
+      "CH",
+      "CN",
+      "DE",
+      "FR",
+      "GR",
+      "HU",
+      "IR",
+      "IT",
+      "KZ",
+      "MN",
+      "PK",
+      "PL",
+      "RU",
+      "TR",
+      "UA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/531229-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Central European, Levantine and Caucasian composite regions need finer evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Asparagus_officinalis_dewdrop.JPG"
+    ]
+  },
+  {
+    "plant_id": 61,
+    "plant_name": "Green Beans",
+    "description": "Green Beans is a vegetable crop used in food preparation. Vegetable crops are cultivated in home gardens and farms, with growing conditions differing by species.",
+    "scientific_name": "Phaseolus vulgaris",
+    "native_country_codes": [
+      "AR",
+      "BO",
+      "CO",
+      "CR",
+      "EC",
+      "GT",
+      "HN",
+      "MX",
+      "NI",
+      "PA",
+      "PE",
+      "SV",
+      "VE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/514191-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Snijboon_peulen_Phaseolus_vulgaris.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_080914-9907_Phaseolus_vulgaris.jpg"
+    ]
+  },
+  {
+    "plant_id": 62,
+    "plant_name": "Rose",
+    "description": "Rose is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Rosa gallica",
+    "native_country_codes": [
+      "DE",
+      "FR",
+      "GR",
+      "IT"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/732569-1",
+      "https://powo.science.kew.org/taxon/30002432-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Rose covers many species and garden hybrids. The images include named cultivars.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 63,
+    "plant_name": "Tulip",
+    "description": "Tulip is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Tulipa suaveolens",
+    "native_country_codes": [
+      "KZ",
+      "UA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/543099-1",
+      "https://powo.science.kew.org/taxon/24874-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Tulip images represent different species and cultivars.",
+    "assignment_basis": "The catalog depicts this species. Crimea is represented under Ukraine's ISO code."
+  },
+  {
+    "plant_id": 64,
+    "plant_name": "Sunflower",
+    "description": "Sunflower is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Helianthus annuus",
+    "native_country_codes": [
+      "MX",
+      "US"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/119003-2"
+    ],
+    "confidence": "high",
+    "coverage_note": "Kew's distribution table lists Sumatra under both statuses. The summary and North American records support the proposed US and Mexico links. Sumatra is omitted.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Helianthus_annuus_00038.jpg",
+      "https://commons.wikimedia.org/wiki/File:Helianthus_annuus_00065.jpg"
+    ]
+  },
+  {
+    "plant_id": 65,
+    "plant_name": "Daisy",
+    "description": "Daisy is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Bellis perennis",
+    "native_country_codes": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "BY",
+      "CH",
+      "CY",
+      "DE",
+      "DK",
+      "ES",
+      "FR",
+      "GB",
+      "GR",
+      "HU",
+      "IE",
+      "IQ",
+      "IR",
+      "IT",
+      "KG",
+      "KZ",
+      "MA",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "RU",
+      "SE",
+      "TJ",
+      "TM",
+      "TN",
+      "TR",
+      "UA",
+      "UZ"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/184409-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Mixed Baltic, Central European, Levantine, Balkan and Caucasian regions need finer evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Bellis_perennis_-_Gaenseblume1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Daisy_Bellis_perennis_%27Habanero_Red%27_Flower_2013px.jpg"
+    ]
+  },
+  {
+    "plant_id": 66,
+    "plant_name": "Orchid",
+    "description": "Orchid is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Dactylorhiza maculata",
+    "native_country_codes": [
+      "DZ",
+      "FR",
+      "GB",
+      "IE",
+      "NO",
+      "SE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/626641-1",
+      "https://powo.science.kew.org/taxon/30000046-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Orchid is a family-level record and the images represent multiple genera.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 67,
+    "plant_name": "Lily",
+    "description": "Lily is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Lilium candidum",
+    "native_country_codes": [
+      "GR",
+      "TR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/537512-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "The image credits identify Madonna lily. Levantine and Balkan botanical areas need subdivision before assigning additional ISO codes.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Lilium_candidum_1.jpg",
+      "https://commons.wikimedia.org/wiki/File:01-Lilium_candidum_madonna_lily.jpg"
+    ]
+  },
+  {
+    "plant_id": 68,
+    "plant_name": "Lavender Flower",
+    "description": "Lavender Flower is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Lavandula angustifolia",
+    "native_country_codes": [
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/449008-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_050415-0035_Lavandula_angustifolia.jpg"
+    ]
+  },
+  {
+    "plant_id": 69,
+    "plant_name": "Jasmine",
+    "description": "Jasmine is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Jasminum officinale",
+    "native_country_codes": [
+      "AF",
+      "CN",
+      "IR",
+      "NP",
+      "PK",
+      "TJ",
+      "TR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/609672-1",
+      "https://powo.science.kew.org/taxon/328128-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The images represent multiple Jasminum species.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 70,
+    "plant_name": "Hibiscus",
+    "description": "Hibiscus is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Hibiscus syriacus",
+    "native_country_codes": [
+      "CN",
+      "TW"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/560890-1",
+      "https://powo.science.kew.org/taxon/328182-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Hibiscus is a broad genus label and the existing photographs do not establish a single species.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 71,
+    "plant_name": "Marigold",
+    "description": "Marigold is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Tagetes erecta",
+    "native_country_codes": [
+      "GT",
+      "MX"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/252092-1",
+      "https://powo.science.kew.org/taxon/325872-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The images show multiple Tagetes species; marigold is also applied to other genera.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 72,
+    "plant_name": "Daffodil",
+    "description": "Daffodil is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Narcissus pseudonarcissus",
+    "native_country_codes": [
+      "BE",
+      "ES",
+      "FR",
+      "GB",
+      "NL"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/66177-1",
+      "https://powo.science.kew.org/taxon/1558-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Daffodil spans Narcissus species and named hybrids.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 73,
+    "plant_name": "Carnation",
+    "description": "Carnation is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Dianthus caryophyllus",
+    "native_country_codes": [
+      "AL",
+      "GR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/153205-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "The NW Balkan Peninsula grouping needs finer evidence for additional countries.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Dianthus_caryophyllus_Colori_Joy_(p)_2005-12-04.JPG",
+      "https://commons.wikimedia.org/wiki/File:Starr_070730-7932_Dianthus_caryophyllus.jpg"
+    ]
+  },
+  {
+    "plant_id": 74,
+    "plant_name": "Peony",
+    "description": "Peony is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Paeonia lactiflora",
+    "native_country_codes": [
+      "CN",
+      "MN",
+      "RU"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/711802-1",
+      "https://powo.science.kew.org/taxon/329475-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Peony covers multiple Paeonia species and garden hybrids.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 75,
+    "plant_name": "Lotus",
+    "description": "Lotus is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Nelumbo nucifera",
+    "native_country_codes": [
+      "AU",
+      "BD",
+      "CN",
+      "ID",
+      "IN",
+      "IR",
+      "JP",
+      "KH",
+      "LA",
+      "LK",
+      "MM",
+      "MY",
+      "NP",
+      "PH",
+      "PK",
+      "RU",
+      "TH",
+      "UA",
+      "VN"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/605422-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "East Himalaya, Korea, Transcaucasus and New Guinea need finer evidence for additional countries.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Nelumbo_nucifera_002.JPG"
+    ]
+  },
+  {
+    "plant_id": 76,
+    "plant_name": "Iris",
+    "description": "Iris is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Iris versicolor",
+    "native_country_codes": [
+      "CA",
+      "US"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/439235-1",
+      "https://powo.science.kew.org/taxon/326330-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The images identify multiple Iris species.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 77,
+    "plant_name": "Chrysanthemum",
+    "description": "Chrysanthemum is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Chrysanthemum indicum",
+    "native_country_codes": [
+      "CN",
+      "JP",
+      "NP",
+      "TW",
+      "VN"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/193510-1",
+      "https://powo.science.kew.org/taxon/331492-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The record does not identify a Chrysanthemum species or distinguish ornamental hybrids.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 78,
+    "plant_name": "Poppy",
+    "description": "Poppy is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Papaver rhoeas",
+    "native_country_codes": [
+      "DE",
+      "EG",
+      "ES",
+      "FR",
+      "IT",
+      "TR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/306058-2",
+      "https://powo.science.kew.org/taxon/30000445-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Poppy refers to multiple taxa; the record does not specify a species.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 79,
+    "plant_name": "Hydrangea",
+    "description": "Hydrangea is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Hydrangea macrophylla",
+    "native_country_codes": [
+      "JP"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/791637-1",
+      "https://powo.science.kew.org/taxon/30010546-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The image credits include distinct hydrangea species.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 80,
+    "plant_name": "Dahlia",
+    "description": "Dahlia is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Dahlia coccinea",
+    "native_country_codes": [
+      "BZ",
+      "GT",
+      "MX",
+      "SV"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/75821-2",
+      "https://powo.science.kew.org/taxon/325940-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The image credits include a horticultural hybrid and a wild Dahlia species.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 81,
+    "plant_name": "Gardenia",
+    "description": "Gardenia is a flowering plant admired for its ornamental qualities. Flowering plants vary widely in their shape, color, fragrance, and growing requirements.",
+    "scientific_name": "Gardenia jasminoides",
+    "native_country_codes": [
+      "CN",
+      "JP",
+      "KH",
+      "LA",
+      "TH",
+      "TW",
+      "VN"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/751073-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "East Himalaya needs country-level evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Gardenia_jasminoides-CSI-yercaud-salem-India.JPG",
+      "https://commons.wikimedia.org/wiki/File:Gardenia_jasminoides-csi_church-yercaud-salem-India.JPG"
+    ]
+  },
+  {
+    "plant_id": 82,
+    "plant_name": "Basil",
+    "description": "Basil is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Ocimum basilicum",
+    "native_country_codes": [
+      "AU",
+      "BD",
+      "CN",
+      "ID",
+      "IN",
+      "KH",
+      "LA",
+      "LK",
+      "MM",
+      "NP",
+      "PG",
+      "PH",
+      "TH",
+      "TW",
+      "VN"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/452874-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Borneo, East Himalaya and New Guinea need finer evidence for additional countries.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_001.JPG",
+      "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_flowers_in_Crimea.jpg"
+    ]
+  },
+  {
+    "plant_id": 83,
+    "plant_name": "Mint",
+    "description": "Mint is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Mentha arvensis",
+    "native_country_codes": [
+      "DE",
+      "FR",
+      "GB",
+      "IN",
+      "NP"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/30026217-2",
+      "https://powo.science.kew.org/taxon/30016176-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The images illustrate multiple Mentha species.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 84,
+    "plant_name": "Rosemary",
+    "description": "Rosemary is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Salvia rosmarinus",
+    "native_country_codes": [
+      "AL",
+      "CY",
+      "DZ",
+      "EG",
+      "ES",
+      "FR",
+      "GR",
+      "IT",
+      "LY",
+      "MA",
+      "PT",
+      "TN",
+      "TR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/457138-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "NW Balkan Peninsula is unresolved at country level.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Rosmarinus_officinalis_0001.JPG",
+      "https://commons.wikimedia.org/wiki/File:Rosmarinus_officinalis_001.jpg"
+    ]
+  },
+  {
+    "plant_id": 85,
+    "plant_name": "Thyme",
+    "description": "Thyme is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Thymus vulgaris",
+    "native_country_codes": [
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/461765-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Thymus_vulgaris_001.JPG"
+    ]
+  },
+  {
+    "plant_id": 86,
+    "plant_name": "Oregano",
+    "description": "Oregano is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Origanum vulgare",
+    "native_country_codes": [
+      "AF",
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "BY",
+      "CH",
+      "CN",
+      "CY",
+      "DE",
+      "DK",
+      "DZ",
+      "EG",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HU",
+      "IE",
+      "IN",
+      "IQ",
+      "IR",
+      "IT",
+      "KG",
+      "KZ",
+      "MA",
+      "MM",
+      "NL",
+      "NO",
+      "NP",
+      "PK",
+      "PL",
+      "PT",
+      "RO",
+      "RU",
+      "SE",
+      "SJ",
+      "TJ",
+      "TM",
+      "TN",
+      "TR",
+      "TW",
+      "UA",
+      "UZ"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/453395-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Mixed Baltic, Central European, Balkan, Caucasian and Himalayan regions need finer evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Origanum_vulgare_-_harilik_pune.jpg",
+      "https://commons.wikimedia.org/wiki/File:P1000277_Origanum_vulgare_(Wild_Marjoram)_(Labiatae)_Plant.JPG"
+    ]
+  },
+  {
+    "plant_id": 87,
+    "plant_name": "Parsley",
+    "description": "Parsley is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Petroselinum crispum",
+    "native_country_codes": [
+      "DZ",
+      "GR",
+      "MA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/60442790-2"
+    ],
+    "confidence": "high",
+    "coverage_note": "The NW Balkan Peninsula grouping needs finer evidence for additional countries.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_070308-5408_Petroselinum_crispum.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_080103-1295_Petroselinum_crispum.jpg"
+    ]
+  },
+  {
+    "plant_id": 88,
+    "plant_name": "Cilantro",
+    "description": "Cilantro is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Coriandrum sativum",
+    "native_country_codes": [
+      "AF",
+      "EG",
+      "IR",
+      "PK",
+      "RU",
+      "SA",
+      "TR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/840760-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "The Levant and Transcaucasus need finer geographic evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Coriandrum_sativum_003.JPG"
+    ]
+  },
+  {
+    "plant_id": 89,
+    "plant_name": "Dill",
+    "description": "Dill is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Anethum graveolens",
+    "native_country_codes": [
+      "CY",
+      "DZ",
+      "IR",
+      "LY",
+      "MA",
+      "OM",
+      "SA",
+      "TD",
+      "TN"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/837530-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "The Gulf States and Lebanon-Syria groupings need finer geographic evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Anethum_graveolens_Ven.JPG",
+      "https://commons.wikimedia.org/wiki/File:Anethum_graveolens_Ab-05.jpg"
+    ]
+  },
+  {
+    "plant_id": 90,
+    "plant_name": "Sage",
+    "description": "Sage is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Salvia officinalis",
+    "native_country_codes": [
+      "AL",
+      "CH",
+      "DE",
+      "ES",
+      "FR",
+      "GR",
+      "IT"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/456833-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "The NW Balkan Peninsula grouping needs finer evidence for additional countries.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Salvia_officinalis_001.JPG",
+      "https://commons.wikimedia.org/wiki/File:Salvia_officinalis_Sza%C5%82wia_lekarska_2007-08-11_04.jpg"
+    ]
+  },
+  {
+    "plant_id": 91,
+    "plant_name": "Chives",
+    "description": "Chives is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Allium schoenoprasum",
+    "native_country_codes": [
+      "AF",
+      "AL",
+      "AT",
+      "BG",
+      "BY",
+      "CA",
+      "CH",
+      "CN",
+      "DE",
+      "DK",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "IQ",
+      "IR",
+      "IT",
+      "JP",
+      "KZ",
+      "MN",
+      "NL",
+      "NO",
+      "PK",
+      "PL",
+      "PT",
+      "RO",
+      "RU",
+      "SE",
+      "TJ",
+      "TR",
+      "UA",
+      "US"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/528823-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Only individually supported country codes are retained. Mixed botanical regions need finer evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum_001.JPG",
+      "https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum_J1.JPG"
+    ]
+  },
+  {
+    "plant_id": 92,
+    "plant_name": "Lemongrass",
+    "description": "Lemongrass is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Cymbopogon citratus",
+    "native_country_codes": [
+      "IN",
+      "LK"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/396896-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_070112-3416_Cymbopogon_citratus.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_080531-4967_Cymbopogon_citratus.jpg"
+    ]
+  },
+  {
+    "plant_id": 93,
+    "plant_name": "Bay Laurel",
+    "description": "Bay Laurel is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Laurus nobilis",
+    "native_country_codes": [
+      "AL",
+      "CY",
+      "DZ",
+      "ES",
+      "FR",
+      "GR",
+      "IT",
+      "LY",
+      "MA",
+      "PT",
+      "TN",
+      "TR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/465049-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Balkan and Levantine groups need finer geographic evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Laurus_nobilis_001.JPG"
+    ]
+  },
+  {
+    "plant_id": 94,
+    "plant_name": "Tarragon",
+    "description": "Tarragon is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Artemisia dracunculus",
+    "native_country_codes": [
+      "AF",
+      "CA",
+      "CN",
+      "ES",
+      "ID",
+      "IQ",
+      "IR",
+      "JP",
+      "KG",
+      "KW",
+      "KZ",
+      "MM",
+      "MN",
+      "MX",
+      "MY",
+      "NL",
+      "NP",
+      "OM",
+      "PH",
+      "PK",
+      "PT",
+      "RU",
+      "SA",
+      "TJ",
+      "TM",
+      "TR",
+      "TW",
+      "UA",
+      "US",
+      "UZ",
+      "VN",
+      "YE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/307848-2"
+    ],
+    "confidence": "high",
+    "coverage_note": "Composite areas in the Baltics, Gulf, Levant, Himalayan and Caucasian regions need finer evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Artemisia_dracunculus_Bylica_estragon_2021-04-27_02.jpg",
+      "https://commons.wikimedia.org/wiki/File:Artemisia_dracunculus_15zz.jpg"
+    ]
+  },
+  {
+    "plant_id": 95,
+    "plant_name": "Marjoram",
+    "description": "Marjoram is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Origanum majorana",
+    "native_country_codes": [
+      "CY",
+      "TR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/453303-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Origanum_majorana_001.JPG"
+    ]
+  },
+  {
+    "plant_id": 96,
+    "plant_name": "Spearmint",
+    "description": "Spearmint is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Mentha spicata",
+    "native_country_codes": [
+      "AF",
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CN",
+      "CY",
+      "DE",
+      "DK",
+      "EG",
+      "FR",
+      "GR",
+      "HU",
+      "IR",
+      "IT",
+      "NL",
+      "NO",
+      "NP",
+      "PK",
+      "PL",
+      "RO",
+      "RU",
+      "SE",
+      "TM",
+      "TR",
+      "UA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/451162-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Central European, Balkan, Levantine, Caucasian and Himalayan regions need finer evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Mentha_spicata_var._crispa_002.JPG",
+      "https://commons.wikimedia.org/wiki/File:Mentha_spicata_var._crispa_003.JPG"
+    ]
+  },
+  {
+    "plant_id": 97,
+    "plant_name": "Peppermint",
+    "description": "Peppermint is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Mentha × piperita",
+    "native_country_codes": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "DE",
+      "DK",
+      "FR",
+      "GR",
+      "HU",
+      "IR",
+      "IT",
+      "KG",
+      "NL",
+      "PL",
+      "RO",
+      "RU",
+      "TR",
+      "UA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/450969-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Kew treats this as a hybrid with a native range. Mixed Central European, Levantine and Balkan regions need finer evidence."
+  },
+  {
+    "plant_id": 98,
+    "plant_name": "Lemon Balm",
+    "description": "Lemon Balm is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Melissa officinalis",
+    "native_country_codes": [
+      "AL",
+      "BG",
+      "CY",
+      "DZ",
+      "ES",
+      "FR",
+      "GR",
+      "IQ",
+      "IR",
+      "IT",
+      "KG",
+      "MA",
+      "PT",
+      "RU",
+      "TJ",
+      "TM",
+      "TN",
+      "TR",
+      "UZ"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/450084-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "The Levant, NW Balkans and Transcaucasus need finer evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_081031-0415_Melissa_officinalis.jpg",
+      "https://commons.wikimedia.org/wiki/File:Melissa_officinalis_001.JPG"
+    ]
+  },
+  {
+    "plant_id": 99,
+    "plant_name": "Fennel",
+    "description": "Fennel is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Foeniculum vulgare",
+    "native_country_codes": [
+      "AF",
+      "AL",
+      "BG",
+      "CY",
+      "DZ",
+      "EG",
+      "ER",
+      "ES",
+      "ET",
+      "FR",
+      "GR",
+      "IQ",
+      "IR",
+      "IT",
+      "LY",
+      "MA",
+      "NP",
+      "PK",
+      "PT",
+      "RU",
+      "SA",
+      "TJ",
+      "TM",
+      "TN",
+      "TR",
+      "UZ",
+      "YE"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/842680-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "Gulf, Levantine, Balkan, Caucasian and Himalayan composite regions are unresolved.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_070908-9242_Foeniculum_vulgare.jpg",
+      "https://commons.wikimedia.org/wiki/File:Foeniculum_vulgare_sl2.jpg"
+    ]
+  },
+  {
+    "plant_id": 100,
+    "plant_name": "Chamomile",
+    "description": "Chamomile is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Matricaria chamomilla",
+    "native_country_codes": [
+      "AF",
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "BY",
+      "CH",
+      "CN",
+      "CY",
+      "DE",
+      "DK",
+      "DZ",
+      "EG",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HU",
+      "IQ",
+      "IR",
+      "IT",
+      "KG",
+      "KZ",
+      "MA",
+      "MM",
+      "MN",
+      "NL",
+      "NO",
+      "PK",
+      "PL",
+      "PT",
+      "RO",
+      "RU",
+      "SE",
+      "TJ",
+      "TR",
+      "UA",
+      "UZ",
+      "VN"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/154715-2"
+    ],
+    "confidence": "high",
+    "coverage_note": "The images identify German chamomile. Multi-country areas in Central Europe, the Balkans, Levant, Caucasus, Korea and Himalaya need finer evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Matricaria_chamomilla_plant_(01).jpg",
+      "https://commons.wikimedia.org/wiki/File:Matricaria_chamomilla_flower_(09).jpg"
+    ]
+  },
+  {
+    "plant_id": 101,
+    "plant_name": "Culinary Lavender",
+    "description": "Culinary Lavender is an herb associated with culinary or aromatic applications. Herbs are grown in gardens and containers, and their growing needs vary by variety.",
+    "scientific_name": "Lavandula angustifolia",
+    "native_country_codes": [
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/449008-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Lavandula_angustifolia_in_Sedovo_1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr_080117-1591_Lavandula_angustifolia.jpg"
+    ]
+  },
+  {
+    "plant_id": 102,
+    "plant_name": "Aloe Vera",
+    "description": "Aloe Vera belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Aloe vera",
+    "native_country_codes": [
+      "OM"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/530017-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr_011104-0040_Aloe_vera.jpg",
+      "https://commons.wikimedia.org/wiki/File:Aloe_vera_Lanzarote.jpg"
+    ]
+  },
+  {
+    "plant_id": 103,
+    "plant_name": "Echeveria",
+    "description": "Echeveria belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Echeveria elegans",
+    "native_country_codes": [
+      "MX"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/86934-2",
+      "https://powo.science.kew.org/taxon/30004414-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The photos illustrate different Echeveria species and a named hybrid.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 104,
+    "plant_name": "Jade Plant",
+    "description": "Jade Plant belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Crassula ovata",
+    "native_country_codes": [
+      "MZ",
+      "ZA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/273350-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Crassula_ovata_fleurs_FR_2013.jpg",
+      "https://commons.wikimedia.org/wiki/File:Crassula_ovata_2012.jpg"
+    ]
+  },
+  {
+    "plant_id": 105,
+    "plant_name": "Zebra Haworthia",
+    "description": "Zebra Haworthia belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Haworthiopsis attenuata",
+    "native_country_codes": [
+      "ZA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/77138002-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Haworthia_attenuata_-_Ab_plant_01.jpg",
+      "https://commons.wikimedia.org/wiki/File:Winterbourne_-_Haworthia_attenuata_(6120983526).jpg"
+    ]
+  },
+  {
+    "plant_id": 106,
+    "plant_name": "Snake Plant",
+    "description": "Snake Plant belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Dracaena trifasciata",
+    "native_country_codes": [
+      "CD",
+      "CF",
+      "CG",
+      "CM",
+      "GA",
+      "GQ",
+      "NG",
+      "TZ"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/77164235-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Dracaena_trifasciata_177940020.jpg",
+      "https://commons.wikimedia.org/wiki/File:Sansevieria_trifasciata_11zz.jpg"
+    ]
+  },
+  {
+    "plant_id": 107,
+    "plant_name": "Burro's Tail",
+    "description": "Burro's Tail belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Sedum morganianum",
+    "native_country_codes": [
+      "MX"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/231789-2"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Sedum_morganianum_OB10.jpg",
+      "https://commons.wikimedia.org/wiki/File:Sedum_morganianum_(2).jpg"
+    ]
+  },
+  {
+    "plant_id": 108,
+    "plant_name": "String of Pearls",
+    "description": "String of Pearls belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Curio rowleyanus",
+    "native_country_codes": [
+      "ZA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/1011412-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Senecio_rowleyanus_containers.jpg",
+      "https://commons.wikimedia.org/wiki/File:Senecio_rowleyanus.jpg"
+    ]
+  },
+  {
+    "plant_id": 109,
+    "plant_name": "Panda Plant",
+    "description": "Panda Plant belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Kalanchoe tomentosa",
+    "native_country_codes": [
+      "MG"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274502-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Kalanchoe_tomentosa_01.jpg",
+      "https://commons.wikimedia.org/wiki/File:Kalanchoe_tomentosa_Panda_Plant_(fabooj).jpg"
+    ]
+  },
+  {
+    "plant_id": 110,
+    "plant_name": "Ponytail Palm",
+    "description": "Ponytail Palm belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Beaucarnea recurvata",
+    "native_country_codes": [
+      "MX"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/531735-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Beaucarnea_recurvata_-_kew_1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Beaucarnea_recurvata_-_kew_3.jpg"
+    ]
+  },
+  {
+    "plant_id": 111,
+    "plant_name": "Christmas Cactus",
+    "description": "Christmas Cactus belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Schlumbergera truncata",
+    "native_country_codes": [
+      "BR"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/229597-2",
+      "https://powo.science.kew.org/taxon/5529-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Christmas cactus can refer to multiple Schlumbergera taxa. A stored image names the cultivated S. ? buckleyi hybrid.",
+    "assignment_basis": "Uses the Brazilian range of a wild relative sold as Christmas cactus."
+  },
+  {
+    "plant_id": 112,
+    "plant_name": "Prickly Pear Cactus",
+    "description": "Prickly Pear Cactus belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Opuntia ficus-indica",
+    "native_country_codes": [
+      "MX"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/1151735-2",
+      "https://powo.science.kew.org/taxon/30002080-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The image credits show different Opuntia species.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 113,
+    "plant_name": "Barrel Cactus",
+    "description": "Barrel Cactus belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Kroenleinia grusonii",
+    "native_country_codes": [
+      "MX"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/77164085-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "The common name is broad. The stored image credits repeatedly identify golden barrel cactus under Echinocactus grusonii.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Asiento_de_suegra_(Echinocactus_grusonii),_jard%C3%ADn_bot%C3%A1nico_de_Tallinn,_Estonia,_2012-08-13,_DD_01.JPG",
+      "https://commons.wikimedia.org/wiki/File:Asiento_de_suegra_(Echinocactus_grusonii),_Jard%C3%ADn_Bot%C3%A1nico,_M%C3%BAnich,_Alemania,_2013-09-08,_DD_03.JPG"
+    ]
+  },
+  {
+    "plant_id": 114,
+    "plant_name": "Moon Cactus",
+    "description": "Moon Cactus belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Gymnocalycium mihanovichii",
+    "native_country_codes": [
+      "AR",
+      "PY"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/115434-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "Moon cactus commonly denotes a grafted ornamental. The stock and scion need to be distinguished before assigning wild ranges.",
+    "assignment_basis": "Uses the wild scion species as the reference for the grafted ornamental."
+  },
+  {
+    "plant_id": 115,
+    "plant_name": "Golden Sedum",
+    "description": "Golden Sedum belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Sedum adolphi",
+    "native_country_codes": [
+      "MX"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/231637-2"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Sedum_adolphii-xavier_cottage-yercaud-salem-India.JPG",
+      "https://commons.wikimedia.org/wiki/File:Sedum_adolphii_RBGK.JPG"
+    ]
+  },
+  {
+    "plant_id": 116,
+    "plant_name": "Lithops",
+    "description": "Lithops belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Lithops bromfieldii",
+    "native_country_codes": [
+      "ZA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/362415-1",
+      "https://powo.science.kew.org/taxon/16237-1"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The images represent several Lithops species.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 117,
+    "plant_name": "Aeonium",
+    "description": "Aeonium belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Aeonium arboreum",
+    "native_country_codes": [
+      "ES",
+      "MA"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/272194-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "The existing image credits identify this species. The Spanish occurrence refers to the Canary Islands.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Aeonium_arboreum_on_flowers_exibition.jpg",
+      "https://commons.wikimedia.org/wiki/File:Aeonium_arboreum_01.jpg"
+    ]
+  },
+  {
+    "plant_id": 118,
+    "plant_name": "Agave",
+    "description": "Agave belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Agave americana",
+    "native_country_codes": [
+      "MX",
+      "US"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/319063-2",
+      "https://powo.science.kew.org/taxon/325900-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The images represent several Agave species.",
+    "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range."
+  },
+  {
+    "plant_id": 119,
+    "plant_name": "Kalanchoe",
+    "description": "Kalanchoe belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Kalanchoe pinnata",
+    "native_country_codes": [
+      "MG"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/274438-1",
+      "https://powo.science.kew.org/taxon/30060186-2"
+    ],
+    "confidence": "approximate",
+    "review_reason": "The image credits identify Kalanchoe pinnata and Kalanchoe delagoensis.",
+    "assignment_basis": "The cover depicts this species. Uses Madagascar, the range given in the Kew summary."
+  },
+  {
+    "plant_id": 120,
+    "plant_name": "Hens and Chicks",
+    "description": "Hens and Chicks belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Sempervivum tectorum",
+    "native_country_codes": [
+      "AL",
+      "AT",
+      "CH",
+      "DE",
+      "ES",
+      "FR",
+      "HU",
+      "IT"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/276682-1"
+    ],
+    "confidence": "high",
+    "coverage_note": "The image credits identify this species. The NW Balkan Peninsula grouping needs finer evidence.",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Sempervivum_tectorum_arvernense-1.JPG",
+      "https://commons.wikimedia.org/wiki/File:Sempervivum_tectorum_boutignyanum-2.JPG"
+    ]
+  },
+  {
+    "plant_id": 121,
+    "plant_name": "String of Hearts",
+    "description": "String of Hearts belongs to a group of plants known for their distinctive appearance and, in many cases, water-storing tissues. Succulents are popular in plant collections and ornamental gardening.",
+    "scientific_name": "Ceropegia woodii",
+    "native_country_codes": [
+      "MZ",
+      "SZ",
+      "ZA",
+      "ZW"
+    ],
+    "source_urls": [
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:95848-1"
+    ],
+    "confidence": "high",
+    "identification_urls": [
+      "https://commons.wikimedia.org/wiki/File:Ceropegia_woodii_IB.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ceropegia_woodii_flower_IB.jpg"
+    ]
+  }
+]

@@ -1,12 +1,13 @@
-
 {% extends "base.html" %}
 {% load static %}
 
 {% block title %}Home | Planteer{% endblock %}
 
 {% block extra_css %}
+
 <link rel="stylesheet" href="{% static 'css/home.css' %}">
 <link rel="stylesheet" href="{% static 'css/plants.css' %}">
+
 {% endblock %}
 
 {% block content %}
@@ -14,8 +15,11 @@
 <section class="container home-page">
 
     <div class="home-hero">
+
         <div class="hero-content">
+
             <h1>Planteer</h1>
+
             <h2>Plant Database For Plants Lovers</h2>
 
             <form action="{% url 'plant_search' %}"
@@ -28,14 +32,20 @@
                        aria-label="Search for a plant"
                        required>
 
-                <button type="submit">Search</button>
+                <button type="submit">
+                    Search
+                </button>
+
             </form>
+
         </div>
+
     </div>
 
     <section class="home-plants">
 
         <div class="home-section-heading">
+
             <div>
                 <h2>Plants</h2>
                 <p>Learn more about plants</p>
@@ -44,30 +54,21 @@
             <a href="{% url 'plant_list' %}">
                 More →
             </a>
+
         </div>
 
         <div class="plants-grid">
+
             {% for plant in plants %}
-                <article class="plant-card">
-                    <a href="{% url 'plant_detail' plant.pk %}">
 
-                        {% if plant.image %}
-                            <img src="{{ plant.image.url }}"
-                                 alt="{{ plant.name }}"
-                                 class="plant-card-image"
-                                 loading="lazy">
-                        {% endif %}
+                {% include "components/plant_card.html" with plant=plant only %}
 
-                        <h3>{{ plant.name }}</h3>
-
-                        <p>{{ plant.about|truncatewords:12 }}</p>
-
-                        <span>{{ plant.get_category_display }}</span>
-                    </a>
-                </article>
             {% empty %}
+
                 <p>No plants added yet.</p>
+
             {% endfor %}
+
         </div>
 
     </section>

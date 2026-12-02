@@ -1,108 +1,130 @@
-
 {% extends "base.html" %}
 {% load static %}
 
 {% block title %}My Profile | Planteer{% endblock %}
 
 {% block extra_css %}
+
 <link rel="stylesheet" href="{% static 'css/auth.css' %}">
 <link rel="stylesheet" href="{% static 'css/plants.css' %}">
+
 {% endblock %}
 
 {% block content %}
+
 <section class="profile-section container">
 
     <div class="profile-header">
+
         <h1>My Profile</h1>
+
         <p>{{ user.get_full_name|default:user.username }}</p>
+
         <span>@{{ user.username }}</span>
+
     </div>
 
     <div class="profile-content">
 
         <div class="profile-heading">
+
             <h2>My Plants</h2>
 
             <a href="{% url 'plant_create' %}"
                class="primary-button">
                 Add Plant
             </a>
+
         </div>
 
         <div class="profile-grid">
+
             {% for plant in plants %}
-                <article class="profile-plant">
 
-                    {% if plant.image %}
-                        <img src="{{ plant.image.url }}"
-                             alt="{{ plant.name }}"
-                             loading="lazy">
-                    {% endif %}
+                {% include "components/plant_card.html" with plant=plant profile=True only %}
 
-                    <h3>{{ plant.name }}</h3>
-                    <p>{{ plant.get_category_display }}</p>
-
-                    <a href="{% url 'plant_detail' plant.pk %}">
-                        View Plant
-                    </a>
-
-                </article>
             {% empty %}
+
                 <p>You haven't added any plants yet.</p>
+
             {% endfor %}
+
         </div>
 
         <!-- My Plants Pagination -->
+
         {% if page_obj.has_other_pages %}
+
             <nav class="pagination"
                  aria-label="My Plants pages">
 
                 {% if page_obj.has_previous %}
+
                     <a href="?page={{ page_obj.previous_page_number }}">
                         Previous
                     </a>
+
                 {% endif %}
 
                 {% for number in page_obj.paginator.page_range %}
+
                     {% if page_obj.number == number %}
+
                         <span class="current-page"
                               aria-current="page">
                             {{ number }}
                         </span>
+
                     {% else %}
+
                         <a href="?page={{ number }}">
                             {{ number }}
                         </a>
+
                     {% endif %}
+
                 {% endfor %}
 
                 {% if page_obj.has_next %}
+
                     <a href="?page={{ page_obj.next_page_number }}">
                         Next
                     </a>
+
                 {% endif %}
 
             </nav>
+
         {% endif %}
 
         <!-- My Comments -->
+
         <div class="profile-comments">
+
             <h2>My Comments</h2>
 
             {% for comment in comments %}
+
                 <div class="profile-comment">
+
                     <p>{{ comment.content }}</p>
 
                     <a href="{% url 'plant_detail' comment.plant.pk %}">
                         {{ comment.plant.name }}
                     </a>
+
                 </div>
+
             {% empty %}
+
                 <p>No comments yet.</p>
+
             {% endfor %}
+
         </div>
 
     </div>
 
 </section>
+
 {% endblock %}

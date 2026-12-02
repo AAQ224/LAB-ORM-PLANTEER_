@@ -1,0 +1,6003 @@
+{
+  "total_plants": 120,
+  "verified_plants": 64,
+  "verified_plants_with_coverage_notes": 38,
+  "uncertain_plants": 0,
+  "approximate_plants": 56,
+  "unmatched_plants": 0,
+  "proposed_relationships": 173,
+  "missing_country_codes": [],
+  "dataset_ids_absent_from_database": [],
+  "plants": [
+    {
+      "plant_id": 2,
+      "plant_name": "Oak",
+      "scientific_name": "Quercus robur",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/304293-2",
+        "https://powo.science.kew.org/taxon/325819-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Oak covers many Quercus species; the record lacks species evidence.",
+      "current_countries": [],
+      "add": [
+        "DE",
+        "FR",
+        "GB",
+        "IT",
+        "PL"
+      ]
+    },
+    {
+      "plant_id": 3,
+      "plant_name": "Pine",
+      "scientific_name": "Pinus sylvestris",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/263353-1",
+        "https://powo.science.kew.org/taxon/328247-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Pine covers many Pinus species; the record lacks species evidence.",
+      "current_countries": [],
+      "add": [
+        "FI",
+        "GB",
+        "NO",
+        "RU",
+        "SE"
+      ]
+    },
+    {
+      "plant_id": 4,
+      "plant_name": "Maple",
+      "scientific_name": "Acer saccharum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/56795-1",
+        "https://powo.science.kew.org/taxon/328248-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Maple covers many Acer species; the record lacks species evidence.",
+      "current_countries": [],
+      "add": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "plant_id": 5,
+      "plant_name": "Birch",
+      "scientific_name": "Betula pendula",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/295174-1",
+        "https://powo.science.kew.org/taxon/328387-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Birch covers many Betula species; the record lacks species evidence.",
+      "current_countries": [],
+      "add": [
+        "DE",
+        "FI",
+        "FR",
+        "GB",
+        "NO",
+        "SE"
+      ]
+    },
+    {
+      "plant_id": 6,
+      "plant_name": "Willow",
+      "scientific_name": "Salix alba",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/776974-1",
+        "https://powo.science.kew.org/taxon/325916-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Willow covers many Salix species; the record lacks species evidence.",
+      "current_countries": [],
+      "add": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "TR"
+      ]
+    },
+    {
+      "plant_id": 7,
+      "plant_name": "Cedar",
+      "scientific_name": "Cedrus deodara",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/676701-1",
+        "https://powo.science.kew.org/taxon/331120-2",
+        "https://powo.science.kew.org/taxon/676705-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "The cover and another catalog photo identify Himalayan cedar.",
+      "review_reason": "The image credits illustrate both Cedrus deodara and Cedrus libani.",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "IN",
+        "NP",
+        "PK"
+      ]
+    },
+    {
+      "plant_id": 8,
+      "plant_name": "Cypress",
+      "scientific_name": "Cupressus sempervirens",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/261974-1",
+        "https://powo.science.kew.org/taxon/30002843-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The record illustrates several cypresses and does not specify a species.",
+      "current_countries": [],
+      "add": [
+        "CY",
+        "GR",
+        "IR",
+        "LY",
+        "TR"
+      ]
+    },
+    {
+      "plant_id": 9,
+      "plant_name": "Redwood",
+      "scientific_name": "Sequoia sempervirens",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/263741-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr-090521-9235-Sequoia_sempervirens-large_tree-Polipoli-Maui_(24326056324).jpg",
+        "https://commons.wikimedia.org/wiki/File:Sequoia_sempervirens_001_(Gabriela)_-_IES_Perdouro_(PISTA_DEREITA).jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 233,
+          "code": "US",
+          "name": "United States"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 10,
+      "plant_name": "Eucalyptus",
+      "scientific_name": "Eucalyptus tereticornis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/593412-1",
+        "https://powo.science.kew.org/taxon/27534-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "The cover depicts forest red gum. Australian states in its native range provide the country link.",
+      "review_reason": "The image credits illustrate Eucalyptus tereticornis and Eucalyptus grandis.",
+      "current_countries": [],
+      "add": [
+        "AU"
+      ]
+    },
+    {
+      "plant_id": 11,
+      "plant_name": "Palm Tree",
+      "scientific_name": "Phoenix dactylifera",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/668912-1",
+        "https://powo.science.kew.org/taxon/30000211-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Palm Tree is a family-level label, Arecaceae.",
+      "current_countries": [],
+      "add": [
+        "IQ",
+        "IR",
+        "OM",
+        "PK",
+        "SA"
+      ]
+    },
+    {
+      "plant_id": 12,
+      "plant_name": "Olive Tree",
+      "scientific_name": "Olea europaea",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/610675-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Olea_europaea_subsp._guanchica.jpg"
+      ],
+      "coverage_note": "Composite regions in the Balkans, Levant, Sudan and Himalaya need finer-grained evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 8,
+          "code": "AO",
+          "name": "Angola"
+        },
+        {
+          "id": 24,
+          "code": "BI",
+          "name": "Burundi"
+        },
+        {
+          "id": 35,
+          "code": "BW",
+          "name": "Botswana"
+        },
+        {
+          "id": 40,
+          "code": "CD",
+          "name": "Congo, The Democratic Republic of the"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 58,
+          "code": "DJ",
+          "name": "Djibouti"
+        },
+        {
+          "id": 62,
+          "code": "DZ",
+          "name": "Algeria"
+        },
+        {
+          "id": 67,
+          "code": "ER",
+          "name": "Eritrea"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 69,
+          "code": "ET",
+          "name": "Ethiopia"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 105,
+          "code": "IN",
+          "name": "India"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 115,
+          "code": "KE",
+          "name": "Kenya"
+        },
+        {
+          "id": 132,
+          "code": "LS",
+          "name": "Lesotho"
+        },
+        {
+          "id": 136,
+          "code": "LY",
+          "name": "Libya"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        },
+        {
+          "id": 154,
+          "code": "MU",
+          "name": "Mauritius"
+        },
+        {
+          "id": 156,
+          "code": "MW",
+          "name": "Malawi"
+        },
+        {
+          "id": 159,
+          "code": "MZ",
+          "name": "Mozambique"
+        },
+        {
+          "id": 160,
+          "code": "NA",
+          "name": "Namibia"
+        },
+        {
+          "id": 162,
+          "code": "NE",
+          "name": "Niger"
+        },
+        {
+          "id": 168,
+          "code": "NP",
+          "name": "Nepal"
+        },
+        {
+          "id": 172,
+          "code": "OM",
+          "name": "Oman"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 184,
+          "code": "PT",
+          "name": "Portugal"
+        },
+        {
+          "id": 188,
+          "code": "RE",
+          "name": "Réunion"
+        },
+        {
+          "id": 193,
+          "code": "SA",
+          "name": "Saudi Arabia"
+        },
+        {
+          "id": 206,
+          "code": "SO",
+          "name": "Somalia"
+        },
+        {
+          "id": 213,
+          "code": "SZ",
+          "name": "Eswatini"
+        },
+        {
+          "id": 223,
+          "code": "TN",
+          "name": "Tunisia"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 229,
+          "code": "TZ",
+          "name": "Tanzania, United Republic of"
+        },
+        {
+          "id": 231,
+          "code": "UG",
+          "name": "Uganda"
+        },
+        {
+          "id": 245,
+          "code": "YE",
+          "name": "Yemen"
+        },
+        {
+          "id": 247,
+          "code": "ZA",
+          "name": "South Africa"
+        },
+        {
+          "id": 248,
+          "code": "ZM",
+          "name": "Zambia"
+        },
+        {
+          "id": 249,
+          "code": "ZW",
+          "name": "Zimbabwe"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 13,
+      "plant_name": "Acacia",
+      "scientific_name": "Acacia heterophylla",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/470519-1",
+        "https://powo.science.kew.org/taxon/325783-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "The cover depicts this species. The assignment uses Reunion within the Mascarene range.",
+      "review_reason": "Acacia is a genus label with insufficient species evidence.",
+      "current_countries": [],
+      "add": [
+        "RE"
+      ]
+    },
+    {
+      "plant_id": 14,
+      "plant_name": "Baobab",
+      "scientific_name": "Adansonia digitata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/558628-1",
+        "https://powo.science.kew.org/taxon/60470489-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The images illustrate multiple Adansonia species.",
+      "current_countries": [],
+      "add": [
+        "AO",
+        "BW",
+        "KE",
+        "MZ",
+        "SN",
+        "TZ",
+        "ZW"
+      ]
+    },
+    {
+      "plant_id": 15,
+      "plant_name": "Banyan",
+      "scientific_name": "Ficus benghalensis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/852482-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Banyan_tree_(Ficus_benghalensis)_spotted_near_Garida.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ficus_benghalensis_255505300.jpg"
+      ],
+      "coverage_note": "East Himalaya does not resolve any additional country at this scale.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 19,
+          "code": "BD",
+          "name": "Bangladesh"
+        },
+        {
+          "id": 105,
+          "code": "IN",
+          "name": "India"
+        },
+        {
+          "id": 130,
+          "code": "LK",
+          "name": "Sri Lanka"
+        },
+        {
+          "id": 155,
+          "code": "MV",
+          "name": "Maldives"
+        },
+        {
+          "id": 168,
+          "code": "NP",
+          "name": "Nepal"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 16,
+      "plant_name": "Elm",
+      "scientific_name": "Ulmus laevis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/856879-1",
+        "https://powo.science.kew.org/taxon/30004945-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Elm is a broad Ulmus label and multiple taxa are plausible.",
+      "current_countries": [],
+      "add": [
+        "DE",
+        "FR",
+        "PL",
+        "SE",
+        "UA"
+      ]
+    },
+    {
+      "plant_id": 17,
+      "plant_name": "Ash Tree",
+      "scientific_name": "Fraxinus excelsior",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/609009-1",
+        "https://powo.science.kew.org/taxon/328119-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The image credits illustrate both Fraxinus excelsior and Fraxinus ornus.",
+      "current_countries": [],
+      "add": [
+        "DE",
+        "ES",
+        "FR",
+        "GB",
+        "IE"
+      ]
+    },
+    {
+      "plant_id": 18,
+      "plant_name": "Beech",
+      "scientific_name": "Fagus sylvatica",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/305836-2",
+        "https://powo.science.kew.org/taxon/30048723-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The image credits illustrate Fagus sylvatica and Fagus orientalis.",
+      "current_countries": [],
+      "add": [
+        "DE",
+        "ES",
+        "FR",
+        "GB",
+        "IT"
+      ]
+    },
+    {
+      "plant_id": 19,
+      "plant_name": "Fir Tree",
+      "scientific_name": "Abies alba",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/60468511-2",
+        "https://powo.science.kew.org/taxon/325655-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The image credits illustrate Abies alba and Abies koreana.",
+      "current_countries": [],
+      "add": [
+        "DE",
+        "FR",
+        "IT",
+        "PL",
+        "RO"
+      ]
+    },
+    {
+      "plant_id": 20,
+      "plant_name": "Jacaranda",
+      "scientific_name": "Jacaranda mimosifolia",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130936-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_010423-0004_Jacaranda_mimosifolia.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_010419-0080_Jacaranda_mimosifolia.jpg"
+      ],
+      "coverage_note": "Paraguay appears in the detailed native distribution even though the summary range is shorter.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 10,
+          "code": "AR",
+          "name": "Argentina"
+        },
+        {
+          "id": 29,
+          "code": "BO",
+          "name": "Bolivia, Plurinational State of"
+        },
+        {
+          "id": 186,
+          "code": "PY",
+          "name": "Paraguay"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 21,
+      "plant_name": "Magnolia Tree",
+      "scientific_name": "Magnolia grandiflora",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/554723-1",
+        "https://powo.science.kew.org/taxon/30000709-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The image credits illustrate multiple species and a garden hybrid.",
+      "current_countries": [],
+      "add": [
+        "US"
+      ]
+    },
+    {
+      "plant_id": 22,
+      "plant_name": "Apple",
+      "scientific_name": "Malus domestica",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/726282-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Rosales_-_Malus_domestica_-_14.jpg",
+        "https://commons.wikimedia.org/wiki/File:Malus_domestica_13007.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 116,
+          "code": "KG",
+          "name": "Kyrgyzstan"
+        },
+        {
+          "id": 125,
+          "code": "KZ",
+          "name": "Kazakhstan"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 235,
+          "code": "UZ",
+          "name": "Uzbekistan"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 23,
+      "plant_name": "Banana",
+      "scientific_name": "Musa acuminata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/797527-1",
+        "https://powo.science.kew.org/taxon/327926-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "One representative wild species of cultivated bananas.",
+      "review_reason": "Banana covers species and cultivars, including interspecific hybrids.",
+      "current_countries": [],
+      "add": [
+        "ID",
+        "IN",
+        "MM",
+        "PH",
+        "TH",
+        "VN"
+      ]
+    },
+    {
+      "plant_id": 24,
+      "plant_name": "Orange",
+      "scientific_name": "Citrus × sinensis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/772038-1",
+        "https://powo.science.kew.org/taxon/772052-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses the native range of mandarin (Citrus reticulata), a parental reference for sweet orange.",
+      "review_reason": "Sweet orange is a cultivated hybrid; do not use its cultivation origin as a wild native range.",
+      "current_countries": [],
+      "add": [
+        "CN"
+      ]
+    },
+    {
+      "plant_id": 25,
+      "plant_name": "Mango",
+      "scientific_name": "Mangifera indica",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/69913-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mangifera_indica_var._Jos%C3%A9.JPG",
+        "https://commons.wikimedia.org/wiki/File:Mangifera_indica_old.JPG"
+      ],
+      "coverage_note": "East Himalaya does not resolve any additional country at this scale.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 105,
+          "code": "IN",
+          "name": "India"
+        },
+        {
+          "id": 146,
+          "code": "MM",
+          "name": "Myanmar"
+        },
+        {
+          "id": 218,
+          "code": "TH",
+          "name": "Thailand"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 26,
+      "plant_name": "Strawberry",
+      "scientific_name": "Fragaria × ananassa",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/724988-1",
+        "https://powo.science.kew.org/taxon/30117681-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses part of the range of beach strawberry (Fragaria chiloensis), one parent of garden strawberry.",
+      "review_reason": "Kew treats the garden strawberry as an artificial hybrid. Naturalised records do not establish a wild native range.",
+      "current_countries": [],
+      "add": [
+        "CA",
+        "CL",
+        "US"
+      ]
+    },
+    {
+      "plant_id": 27,
+      "plant_name": "Watermelon",
+      "scientific_name": "Citrullus lanatus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/291938-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_070906-8912_Citrullus_lanatus.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080610-8345_Citrullus_lanatus.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses individually listed countries in the Kew range. The combined Sudan-South Sudan region is omitted.",
+      "review_reason": "Kew groups Sudan and South Sudan together. The exact indigenous distribution of the edible crop in this complex needs review.",
+      "current_countries": [],
+      "add": [
+        "EG",
+        "ET",
+        "LY"
+      ]
+    },
+    {
+      "plant_id": 28,
+      "plant_name": "Pineapple",
+      "scientific_name": "Ananas comosus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/12322-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Ananas_comosus_MS_4035.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 10,
+          "code": "AR",
+          "name": "Argentina"
+        },
+        {
+          "id": 29,
+          "code": "BO",
+          "name": "Bolivia, Plurinational State of"
+        },
+        {
+          "id": 31,
+          "code": "BR",
+          "name": "Brazil"
+        },
+        {
+          "id": 49,
+          "code": "CO",
+          "name": "Colombia"
+        },
+        {
+          "id": 50,
+          "code": "CR",
+          "name": "Costa Rica"
+        },
+        {
+          "id": 63,
+          "code": "EC",
+          "name": "Ecuador"
+        },
+        {
+          "id": 80,
+          "code": "GF",
+          "name": "French Guiana"
+        },
+        {
+          "id": 94,
+          "code": "GY",
+          "name": "Guyana"
+        },
+        {
+          "id": 173,
+          "code": "PA",
+          "name": "Panama"
+        },
+        {
+          "id": 174,
+          "code": "PE",
+          "name": "Peru"
+        },
+        {
+          "id": 186,
+          "code": "PY",
+          "name": "Paraguay"
+        },
+        {
+          "id": 207,
+          "code": "SR",
+          "name": "Suriname"
+        },
+        {
+          "id": 238,
+          "code": "VE",
+          "name": "Venezuela, Bolivarian Republic of"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 29,
+      "plant_name": "Grape",
+      "scientific_name": "Vitis vinifera",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30478388-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Edle_Weinrebe,_%27Vitis_vinifera%27_subsp._%27vinifera.jpg"
+      ],
+      "coverage_note": "Central European, Balkan, Levantine and Caucasian composite regions need finer evidence where countries are not already individually recorded.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 100,
+          "code": "HU",
+          "name": "Hungary"
+        },
+        {
+          "id": 107,
+          "code": "IQ",
+          "name": "Iraq"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 116,
+          "code": "KG",
+          "name": "Kyrgyzstan"
+        },
+        {
+          "id": 189,
+          "code": "RO",
+          "name": "Romania"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        },
+        {
+          "id": 235,
+          "code": "UZ",
+          "name": "Uzbekistan"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 30,
+      "plant_name": "Peach",
+      "scientific_name": "Prunus persica",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/1212858-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Prunus_persica%EF%BC%88%E8%8A%B1%E6%A1%83%EF%BC%894035837.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses Kew's reported cultivation origin for peach.",
+      "review_reason": "Kew describes peach as a cultigen from China; the cultivation origin is not assigned as wild native range.",
+      "current_countries": [],
+      "add": [
+        "CN"
+      ]
+    },
+    {
+      "plant_id": 31,
+      "plant_name": "Pear",
+      "scientific_name": "Pyrus communis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30065762-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "The existing images indicate European pear. Baltic, Central European, Balkan and Caucasian groupings are unresolved.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 20,
+          "code": "BE",
+          "name": "Belgium"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 36,
+          "code": "BY",
+          "name": "Belarus"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 100,
+          "code": "HU",
+          "name": "Hungary"
+        },
+        {
+          "id": 107,
+          "code": "IQ",
+          "name": "Iraq"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 166,
+          "code": "NL",
+          "name": "Netherlands"
+        },
+        {
+          "id": 179,
+          "code": "PL",
+          "name": "Poland"
+        },
+        {
+          "id": 189,
+          "code": "RO",
+          "name": "Romania"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 32,
+      "plant_name": "Cherry",
+      "scientific_name": "Prunus avium",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30093848-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Prunus_avium_fruit.jpg",
+        "https://commons.wikimedia.org/wiki/File:Prunus_avium_subsp._duracina_Bl%C3%BCten_20150423_01.JPG"
+      ],
+      "coverage_note": "The existing images indicate sweet cherry. Unresolved groupings are Czechia-Slovakia, NW Balkan Peninsula and Transcaucasus.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 20,
+          "code": "BE",
+          "name": "Belgium"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 36,
+          "code": "BY",
+          "name": "Belarus"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 59,
+          "code": "DK",
+          "name": "Denmark"
+        },
+        {
+          "id": 62,
+          "code": "DZ",
+          "name": "Algeria"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 77,
+          "code": "GB",
+          "name": "United Kingdom"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 100,
+          "code": "HU",
+          "name": "Hungary"
+        },
+        {
+          "id": 102,
+          "code": "IE",
+          "name": "Ireland"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 136,
+          "code": "LY",
+          "name": "Libya"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        },
+        {
+          "id": 166,
+          "code": "NL",
+          "name": "Netherlands"
+        },
+        {
+          "id": 167,
+          "code": "NO",
+          "name": "Norway"
+        },
+        {
+          "id": 179,
+          "code": "PL",
+          "name": "Poland"
+        },
+        {
+          "id": 184,
+          "code": "PT",
+          "name": "Portugal"
+        },
+        {
+          "id": 189,
+          "code": "RO",
+          "name": "Romania"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 197,
+          "code": "SE",
+          "name": "Sweden"
+        },
+        {
+          "id": 223,
+          "code": "TN",
+          "name": "Tunisia"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 33,
+      "plant_name": "Blueberry",
+      "scientific_name": "Vaccinium corymbosum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/261823-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Vaccinium_corymbosum_Beeren.jpg",
+        "https://commons.wikimedia.org/wiki/File:Vaccinium_corymbosum_-_Highbush_Blueberry.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 38,
+          "code": "CA",
+          "name": "Canada"
+        },
+        {
+          "id": 233,
+          "code": "US",
+          "name": "United States"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 34,
+      "plant_name": "Raspberry",
+      "scientific_name": "Rubus idaeus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/298089-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:2018-06-18_(102)_Rubus_idaeus_(raspberry)_at_Bichlh%C3%A4usl_in_Frankenfels,_Austria.jpg",
+        "https://commons.wikimedia.org/wiki/File:Raspberry_-_whole_(Rubus_idaeus).jpg"
+      ],
+      "coverage_note": "Korea and the Baltic, Central European, Balkan and Caucasian composite regions are unresolved at country level.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 20,
+          "code": "BE",
+          "name": "Belgium"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 36,
+          "code": "BY",
+          "name": "Belarus"
+        },
+        {
+          "id": 38,
+          "code": "CA",
+          "name": "Canada"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 59,
+          "code": "DK",
+          "name": "Denmark"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 70,
+          "code": "FI",
+          "name": "Finland"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 77,
+          "code": "GB",
+          "name": "United Kingdom"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 100,
+          "code": "HU",
+          "name": "Hungary"
+        },
+        {
+          "id": 102,
+          "code": "IE",
+          "name": "Ireland"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 114,
+          "code": "JP",
+          "name": "Japan"
+        },
+        {
+          "id": 116,
+          "code": "KG",
+          "name": "Kyrgyzstan"
+        },
+        {
+          "id": 125,
+          "code": "KZ",
+          "name": "Kazakhstan"
+        },
+        {
+          "id": 147,
+          "code": "MN",
+          "name": "Mongolia"
+        },
+        {
+          "id": 157,
+          "code": "MX",
+          "name": "Mexico"
+        },
+        {
+          "id": 166,
+          "code": "NL",
+          "name": "Netherlands"
+        },
+        {
+          "id": 167,
+          "code": "NO",
+          "name": "Norway"
+        },
+        {
+          "id": 179,
+          "code": "PL",
+          "name": "Poland"
+        },
+        {
+          "id": 189,
+          "code": "RO",
+          "name": "Romania"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 197,
+          "code": "SE",
+          "name": "Sweden"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        },
+        {
+          "id": 233,
+          "code": "US",
+          "name": "United States"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 35,
+      "plant_name": "Kiwi",
+      "scientific_name": "Actinidia chinensis var. deliciosa",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/60458895-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kiwifruit-Actinidia_deliciosa_half.jpg",
+        "https://commons.wikimedia.org/wiki/File:Actinidia_deliciosa_01_ies.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 36,
+      "plant_name": "Papaya",
+      "scientific_name": "Carica papaya",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30011248-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Carica_papaya_-_papaya_-_var-tropical_dwarf_papaya_-_desc-fruit.jpg",
+        "https://commons.wikimedia.org/wiki/File:Carica_papaya_002.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 37,
+          "code": "BZ",
+          "name": "Belize"
+        },
+        {
+          "id": 49,
+          "code": "CO",
+          "name": "Colombia"
+        },
+        {
+          "id": 50,
+          "code": "CR",
+          "name": "Costa Rica"
+        },
+        {
+          "id": 91,
+          "code": "GT",
+          "name": "Guatemala"
+        },
+        {
+          "id": 97,
+          "code": "HN",
+          "name": "Honduras"
+        },
+        {
+          "id": 157,
+          "code": "MX",
+          "name": "Mexico"
+        },
+        {
+          "id": 165,
+          "code": "NI",
+          "name": "Nicaragua"
+        },
+        {
+          "id": 173,
+          "code": "PA",
+          "name": "Panama"
+        },
+        {
+          "id": 210,
+          "code": "SV",
+          "name": "El Salvador"
+        },
+        {
+          "id": 238,
+          "code": "VE",
+          "name": "Venezuela, Bolivarian Republic of"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 37,
+      "plant_name": "Pomegranate",
+      "scientific_name": "Punica granatum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/554129-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Punica_granatum_RJB1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Punica_granatum_(Jardin_des_plantes).jpg"
+      ],
+      "coverage_note": "Transcaucasus needs country-level evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 107,
+          "code": "IQ",
+          "name": "Iraq"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 38,
+      "plant_name": "Guava",
+      "scientific_name": "Psidium guajava",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/600841-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_020803-0117_Psidium_guajava.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080103-1441_Psidium_guajava.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses Kew's reported cultivation origin for guava.",
+      "review_reason": "Kew describes this species as a cultigen from Peru. A wild native range needs independent evidence.",
+      "current_countries": [],
+      "add": [
+        "PE"
+      ]
+    },
+    {
+      "plant_id": 39,
+      "plant_name": "Fig",
+      "scientific_name": "Ficus carica",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/852556-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Botany_Bay_-_Ficus_carica_3.jpg"
+      ],
+      "coverage_note": "The combined Levantine, Caucasian and Himalayan regions need country-level evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 65,
+          "code": "EG",
+          "name": "Egypt"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 107,
+          "code": "IQ",
+          "name": "Iraq"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 40,
+      "plant_name": "Lemon",
+      "scientific_name": "Citrus × limon",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/59603-2",
+        "https://powo.science.kew.org/taxon/60454758-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses the native range of citron (Citrus medica), a parental reference for lemon.",
+      "review_reason": "Lemon is a cultivated hybrid. A garden origin is not a wild native range.",
+      "current_countries": [],
+      "add": [
+        "BD",
+        "MM",
+        "NP"
+      ]
+    },
+    {
+      "plant_id": 41,
+      "plant_name": "Dragon Fruit",
+      "scientific_name": "Selenicereus undatus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/77163184-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_030702-0002_Hylocereus_undatus.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_060416-7728_Hylocereus_undatus.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 91,
+          "code": "GT",
+          "name": "Guatemala"
+        },
+        {
+          "id": 97,
+          "code": "HN",
+          "name": "Honduras"
+        },
+        {
+          "id": 157,
+          "code": "MX",
+          "name": "Mexico"
+        },
+        {
+          "id": 210,
+          "code": "SV",
+          "name": "El Salvador"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 42,
+      "plant_name": "Carrot",
+      "scientific_name": "Daucus carota subsp. sativus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/77249925-1",
+        "https://powo.science.kew.org/taxon/841063-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr-090519-8067-Daucus_carota_subsp_sativus-habit-Native_Nursery_Kula-Maui_(24927684216).jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses geographically explicit Kew entries for the cultivated carrot subspecies as approximate origin.",
+      "review_reason": "The row describes cultivated carrot and the image credits identify the cultivated subspecies. Verify wild native status before assignment.",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "UZ"
+      ]
+    },
+    {
+      "plant_id": 43,
+      "plant_name": "Potato",
+      "scientific_name": "Solanum tuberosum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/821337-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_080914-9946_Solanum_tuberosum.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 10,
+          "code": "AR",
+          "name": "Argentina"
+        },
+        {
+          "id": 29,
+          "code": "BO",
+          "name": "Bolivia, Plurinational State of"
+        },
+        {
+          "id": 46,
+          "code": "CL",
+          "name": "Chile"
+        },
+        {
+          "id": 49,
+          "code": "CO",
+          "name": "Colombia"
+        },
+        {
+          "id": 63,
+          "code": "EC",
+          "name": "Ecuador"
+        },
+        {
+          "id": 174,
+          "code": "PE",
+          "name": "Peru"
+        },
+        {
+          "id": 238,
+          "code": "VE",
+          "name": "Venezuela, Bolivarian Republic of"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 44,
+      "plant_name": "Tomato",
+      "scientific_name": "Solanum lycopersicum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/316947-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_080103-1266_Solanum_lycopersicum_var._lycopersicum.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses Kew's reported cultivation origin for tomato.",
+      "review_reason": "Kew describes the tomato as a cultigen from Peru. Wild relatives are separate taxa.",
+      "current_countries": [],
+      "add": [
+        "PE"
+      ]
+    },
+    {
+      "plant_id": 45,
+      "plant_name": "Cucumber",
+      "scientific_name": "Cucumis sativus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/292296-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Cucumis_sativus_0001.JPG",
+        "https://commons.wikimedia.org/wiki/File:Cucumis_sativus_in_Kaunas.jpg"
+      ],
+      "coverage_note": "Himalayan botanical regions need finer evidence for any additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 19,
+          "code": "BD",
+          "name": "Bangladesh"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 105,
+          "code": "IN",
+          "name": "India"
+        },
+        {
+          "id": 146,
+          "code": "MM",
+          "name": "Myanmar"
+        },
+        {
+          "id": 168,
+          "code": "NP",
+          "name": "Nepal"
+        },
+        {
+          "id": 218,
+          "code": "TH",
+          "name": "Thailand"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 46,
+      "plant_name": "Broccoli",
+      "scientific_name": "Brassica oleracea",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/279435-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var.italica-5-yercaud-salem-India.jpg",
+        "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_italica,_Sault_Ste_Marie_1.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses the documented range of wild Brassica oleracea for the broccoli cultivar group.",
+      "review_reason": "Broccoli is a cultivated group. The linked taxon's range is the wild species range.",
+      "current_countries": [],
+      "add": [
+        "ES",
+        "FR",
+        "GB"
+      ]
+    },
+    {
+      "plant_id": 47,
+      "plant_name": "Cauliflower",
+      "scientific_name": "Brassica oleracea",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/279435-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_080103-1275_Brassica_oleracea_var._botrytis.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses the documented range of wild Brassica oleracea for the cauliflower cultivar group.",
+      "review_reason": "Cauliflower is a cultivated group. The linked taxon's range is the wild species range.",
+      "current_countries": [],
+      "add": [
+        "ES",
+        "FR",
+        "GB"
+      ]
+    },
+    {
+      "plant_id": 48,
+      "plant_name": "Spinach",
+      "scientific_name": "Spinacia oleracea",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/167384-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Spinazie_vrouwelijke_plant_(Spinacia_oleracea_female_plant).jpg",
+        "https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_Breedblad_scherpzaad.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 116,
+          "code": "KG",
+          "name": "Kyrgyzstan"
+        },
+        {
+          "id": 125,
+          "code": "KZ",
+          "name": "Kazakhstan"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 235,
+          "code": "UZ",
+          "name": "Uzbekistan"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 49,
+      "plant_name": "Lettuce",
+      "scientific_name": "Lactuca sativa",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/228239-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses Iraq as a representative country from Kew's western Asian cultivation origin for lettuce.",
+      "review_reason": "Kew describes lettuce as a cultigen from western Asia.",
+      "current_countries": [],
+      "add": [
+        "IQ"
+      ]
+    },
+    {
+      "plant_id": 50,
+      "plant_name": "Cabbage",
+      "scientific_name": "Brassica oleracea",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/279435-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_070618-7337_Brassica_oleracea_var._capitata.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_070730-7852_Brassica_oleracea_var._capitata.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses the documented range of wild Brassica oleracea for the cabbage cultivar group.",
+      "review_reason": "Cabbage is a cultivated group. The linked taxon's range is the wild species range.",
+      "current_countries": [],
+      "add": [
+        "ES",
+        "FR",
+        "GB"
+      ]
+    },
+    {
+      "plant_id": 51,
+      "plant_name": "Eggplant",
+      "scientific_name": "Solanum melongena",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/820053-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_081031-0411_Solanum_melongena.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_070906-8918_Solanum_melongena.jpg"
+      ],
+      "coverage_note": "Borneo, the East Himalaya and the South China Sea need finer evidence for additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 19,
+          "code": "BD",
+          "name": "Bangladesh"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 101,
+          "code": "ID",
+          "name": "Indonesia"
+        },
+        {
+          "id": 105,
+          "code": "IN",
+          "name": "India"
+        },
+        {
+          "id": 126,
+          "code": "LA",
+          "name": "Lao People's Democratic Republic"
+        },
+        {
+          "id": 130,
+          "code": "LK",
+          "name": "Sri Lanka"
+        },
+        {
+          "id": 142,
+          "code": "MG",
+          "name": "Madagascar"
+        },
+        {
+          "id": 146,
+          "code": "MM",
+          "name": "Myanmar"
+        },
+        {
+          "id": 154,
+          "code": "MU",
+          "name": "Mauritius"
+        },
+        {
+          "id": 158,
+          "code": "MY",
+          "name": "Malaysia"
+        },
+        {
+          "id": 177,
+          "code": "PH",
+          "name": "Philippines"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 188,
+          "code": "RE",
+          "name": "Réunion"
+        },
+        {
+          "id": 218,
+          "code": "TH",
+          "name": "Thailand"
+        },
+        {
+          "id": 241,
+          "code": "VN",
+          "name": "Viet Nam"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 52,
+      "plant_name": "Bell Pepper",
+      "scientific_name": "Capsicum annuum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/152116-3",
+        "https://powo.science.kew.org/taxon/316944-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_fruits_IMGP0049.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses Kew's central Mexico record for Capsicum annuum var. annuum as an approximate origin for bell pepper.",
+      "review_reason": "Bell pepper names cultivated selections. Kew's species distribution includes wild peppers and its cultivated variety needs separate interpretation.",
+      "current_countries": [],
+      "add": [
+        "MX"
+      ]
+    },
+    {
+      "plant_id": 53,
+      "plant_name": "Onion",
+      "scientific_name": "Allium cepa",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/527795-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Allium_cepa.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080103-1278_Allium_cepa.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses Kew's reported cultivation origin for bulb onion.",
+      "review_reason": "Kew describes the bulb onion as a cultigen from Central Asia.",
+      "current_countries": [],
+      "add": [
+        "TM"
+      ]
+    },
+    {
+      "plant_id": 54,
+      "plant_name": "Garlic",
+      "scientific_name": "Allium sativum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/528796-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Allium_sativum_garden.jpg",
+        "https://commons.wikimedia.org/wiki/File:Allium_sativum_004.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 116,
+          "code": "KG",
+          "name": "Kyrgyzstan"
+        },
+        {
+          "id": 125,
+          "code": "KZ",
+          "name": "Kazakhstan"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 235,
+          "code": "UZ",
+          "name": "Uzbekistan"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 55,
+      "plant_name": "Radish",
+      "scientific_name": "Raphanus raphanistrum subsp. sativus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/217826-2",
+        "https://powo.science.kew.org/taxon/288491-1",
+        "https://powo.science.kew.org/taxon/77159305-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses part of the species-level wild radish range as a proxy for cultivated radish.",
+      "review_reason": "Kew treats Raphanus sativus as cultivated radish within Raphanus raphanistrum. The crop's wild native range needs independent evidence.",
+      "current_countries": [],
+      "add": [
+        "DE",
+        "FR",
+        "IT"
+      ]
+    },
+    {
+      "plant_id": 56,
+      "plant_name": "Beetroot",
+      "scientific_name": "Beta vulgaris",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/165550-3",
+        "https://powo.science.kew.org/taxon/164505-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses part of the range of Beta vulgaris subsp. vulgaris as a proxy for beetroot cultivars.",
+      "review_reason": "Beetroot identifies a cultivated group within a species that also includes wild forms. No wild range is assigned to the cultivar group.",
+      "current_countries": [],
+      "add": [
+        "ES",
+        "FR",
+        "GB",
+        "IT"
+      ]
+    },
+    {
+      "plant_id": 57,
+      "plant_name": "Zucchini",
+      "scientific_name": "Cucurbita pepo",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/292416-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Courgette_plant_begin_augustus_(Cucurbita_pepo_in_August).jpg",
+        "https://commons.wikimedia.org/wiki/File:Cucurbitales_-_Cucurbita_pepo_zucchini_1_-_2011.07.17.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses Kew's reported cultivation origin for the species that includes zucchini.",
+      "review_reason": "Zucchini is a cultivar group in a species Kew describes as a cultigen from Mexico.",
+      "current_countries": [],
+      "add": [
+        "MX"
+      ]
+    },
+    {
+      "plant_id": 58,
+      "plant_name": "Pumpkin",
+      "scientific_name": "Cucurbita maxima",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30006538-2",
+        "https://powo.science.kew.org/taxon/292416-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "One pumpkin species shown in the catalog. Uses Kew's reported cultivation origin.",
+      "review_reason": "Pumpkin covers several cultivated Cucurbita species, including C. maxima and C. pepo.",
+      "current_countries": [],
+      "add": [
+        "AR",
+        "BO"
+      ]
+    },
+    {
+      "plant_id": 59,
+      "plant_name": "Celery",
+      "scientific_name": "Apium graveolens",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/838067-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_070730-7896_Apium_graveolens_var._dulce.jpg",
+        "https://commons.wikimedia.org/wiki/File:Apium_graveolens_01.jpg"
+      ],
+      "coverage_note": "Gulf, Levantine, Balkan, Caucasian and Himalayan composite regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 20,
+          "code": "BE",
+          "name": "Belgium"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 59,
+          "code": "DK",
+          "name": "Denmark"
+        },
+        {
+          "id": 62,
+          "code": "DZ",
+          "name": "Algeria"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 77,
+          "code": "GB",
+          "name": "United Kingdom"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 102,
+          "code": "IE",
+          "name": "Ireland"
+        },
+        {
+          "id": 107,
+          "code": "IQ",
+          "name": "Iraq"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 125,
+          "code": "KZ",
+          "name": "Kazakhstan"
+        },
+        {
+          "id": 136,
+          "code": "LY",
+          "name": "Libya"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        },
+        {
+          "id": 166,
+          "code": "NL",
+          "name": "Netherlands"
+        },
+        {
+          "id": 172,
+          "code": "OM",
+          "name": "Oman"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 179,
+          "code": "PL",
+          "name": "Poland"
+        },
+        {
+          "id": 184,
+          "code": "PT",
+          "name": "Portugal"
+        },
+        {
+          "id": 189,
+          "code": "RO",
+          "name": "Romania"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 193,
+          "code": "SA",
+          "name": "Saudi Arabia"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 223,
+          "code": "TN",
+          "name": "Tunisia"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        },
+        {
+          "id": 235,
+          "code": "UZ",
+          "name": "Uzbekistan"
+        },
+        {
+          "id": 245,
+          "code": "YE",
+          "name": "Yemen"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 60,
+      "plant_name": "Asparagus",
+      "scientific_name": "Asparagus officinalis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/531229-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Asparagus_officinalis_dewdrop.JPG"
+      ],
+      "coverage_note": "Central European, Levantine and Caucasian composite regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 36,
+          "code": "BY",
+          "name": "Belarus"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 100,
+          "code": "HU",
+          "name": "Hungary"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 125,
+          "code": "KZ",
+          "name": "Kazakhstan"
+        },
+        {
+          "id": 147,
+          "code": "MN",
+          "name": "Mongolia"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 179,
+          "code": "PL",
+          "name": "Poland"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 61,
+      "plant_name": "Green Beans",
+      "scientific_name": "Phaseolus vulgaris",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/514191-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Snijboon_peulen_Phaseolus_vulgaris.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080914-9907_Phaseolus_vulgaris.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 10,
+          "code": "AR",
+          "name": "Argentina"
+        },
+        {
+          "id": 29,
+          "code": "BO",
+          "name": "Bolivia, Plurinational State of"
+        },
+        {
+          "id": 49,
+          "code": "CO",
+          "name": "Colombia"
+        },
+        {
+          "id": 50,
+          "code": "CR",
+          "name": "Costa Rica"
+        },
+        {
+          "id": 63,
+          "code": "EC",
+          "name": "Ecuador"
+        },
+        {
+          "id": 91,
+          "code": "GT",
+          "name": "Guatemala"
+        },
+        {
+          "id": 97,
+          "code": "HN",
+          "name": "Honduras"
+        },
+        {
+          "id": 157,
+          "code": "MX",
+          "name": "Mexico"
+        },
+        {
+          "id": 165,
+          "code": "NI",
+          "name": "Nicaragua"
+        },
+        {
+          "id": 173,
+          "code": "PA",
+          "name": "Panama"
+        },
+        {
+          "id": 174,
+          "code": "PE",
+          "name": "Peru"
+        },
+        {
+          "id": 210,
+          "code": "SV",
+          "name": "El Salvador"
+        },
+        {
+          "id": 238,
+          "code": "VE",
+          "name": "Venezuela, Bolivarian Republic of"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 62,
+      "plant_name": "Rose",
+      "scientific_name": "Rosa gallica",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/732569-1",
+        "https://powo.science.kew.org/taxon/30002432-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Rose covers many species and garden hybrids. The images include named cultivars.",
+      "current_countries": [],
+      "add": [
+        "DE",
+        "FR",
+        "GR",
+        "IT"
+      ]
+    },
+    {
+      "plant_id": 63,
+      "plant_name": "Tulip",
+      "scientific_name": "Tulipa suaveolens",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/543099-1",
+        "https://powo.science.kew.org/taxon/24874-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "The catalog depicts this species. Crimea is represented under Ukraine's ISO code.",
+      "review_reason": "Tulip images represent different species and cultivars.",
+      "current_countries": [],
+      "add": [
+        "KZ",
+        "UA"
+      ]
+    },
+    {
+      "plant_id": 64,
+      "plant_name": "Sunflower",
+      "scientific_name": "Helianthus annuus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/119003-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Helianthus_annuus_00038.jpg",
+        "https://commons.wikimedia.org/wiki/File:Helianthus_annuus_00065.jpg"
+      ],
+      "coverage_note": "Kew's distribution table lists Sumatra under both statuses. The summary and North American records support the proposed US and Mexico links. Sumatra is omitted.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 157,
+          "code": "MX",
+          "name": "Mexico"
+        },
+        {
+          "id": 233,
+          "code": "US",
+          "name": "United States"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 65,
+      "plant_name": "Daisy",
+      "scientific_name": "Bellis perennis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/184409-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Bellis_perennis_-_Gaenseblume1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Daisy_Bellis_perennis_%27Habanero_Red%27_Flower_2013px.jpg"
+      ],
+      "coverage_note": "Mixed Baltic, Central European, Levantine, Balkan and Caucasian regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 20,
+          "code": "BE",
+          "name": "Belgium"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 36,
+          "code": "BY",
+          "name": "Belarus"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 59,
+          "code": "DK",
+          "name": "Denmark"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 77,
+          "code": "GB",
+          "name": "United Kingdom"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 100,
+          "code": "HU",
+          "name": "Hungary"
+        },
+        {
+          "id": 102,
+          "code": "IE",
+          "name": "Ireland"
+        },
+        {
+          "id": 107,
+          "code": "IQ",
+          "name": "Iraq"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 116,
+          "code": "KG",
+          "name": "Kyrgyzstan"
+        },
+        {
+          "id": 125,
+          "code": "KZ",
+          "name": "Kazakhstan"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        },
+        {
+          "id": 166,
+          "code": "NL",
+          "name": "Netherlands"
+        },
+        {
+          "id": 167,
+          "code": "NO",
+          "name": "Norway"
+        },
+        {
+          "id": 179,
+          "code": "PL",
+          "name": "Poland"
+        },
+        {
+          "id": 184,
+          "code": "PT",
+          "name": "Portugal"
+        },
+        {
+          "id": 189,
+          "code": "RO",
+          "name": "Romania"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 197,
+          "code": "SE",
+          "name": "Sweden"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 223,
+          "code": "TN",
+          "name": "Tunisia"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        },
+        {
+          "id": 235,
+          "code": "UZ",
+          "name": "Uzbekistan"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 66,
+      "plant_name": "Orchid",
+      "scientific_name": "Dactylorhiza maculata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/626641-1",
+        "https://powo.science.kew.org/taxon/30000046-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Orchid is a family-level record and the images represent multiple genera.",
+      "current_countries": [],
+      "add": [
+        "DZ",
+        "FR",
+        "GB",
+        "IE",
+        "NO",
+        "SE"
+      ]
+    },
+    {
+      "plant_id": 67,
+      "plant_name": "Lily",
+      "scientific_name": "Lilium candidum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/537512-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Lilium_candidum_1.jpg",
+        "https://commons.wikimedia.org/wiki/File:01-Lilium_candidum_madonna_lily.jpg"
+      ],
+      "coverage_note": "The image credits identify Madonna lily. Levantine and Balkan botanical areas need subdivision before assigning additional ISO codes.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 68,
+      "plant_name": "Lavender Flower",
+      "scientific_name": "Lavandula angustifolia",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/449008-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_050415-0035_Lavandula_angustifolia.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 69,
+      "plant_name": "Jasmine",
+      "scientific_name": "Jasminum officinale",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/609672-1",
+        "https://powo.science.kew.org/taxon/328128-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The images represent multiple Jasminum species.",
+      "current_countries": [],
+      "add": [
+        "AF",
+        "CN",
+        "IR",
+        "NP",
+        "PK",
+        "TJ",
+        "TR"
+      ]
+    },
+    {
+      "plant_id": 70,
+      "plant_name": "Hibiscus",
+      "scientific_name": "Hibiscus syriacus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/560890-1",
+        "https://powo.science.kew.org/taxon/328182-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Hibiscus is a broad genus label and the existing photographs do not establish a single species.",
+      "current_countries": [],
+      "add": [
+        "CN",
+        "TW"
+      ]
+    },
+    {
+      "plant_id": 71,
+      "plant_name": "Marigold",
+      "scientific_name": "Tagetes erecta",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/252092-1",
+        "https://powo.science.kew.org/taxon/325872-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The images show multiple Tagetes species; marigold is also applied to other genera.",
+      "current_countries": [],
+      "add": [
+        "GT",
+        "MX"
+      ]
+    },
+    {
+      "plant_id": 72,
+      "plant_name": "Daffodil",
+      "scientific_name": "Narcissus pseudonarcissus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/66177-1",
+        "https://powo.science.kew.org/taxon/1558-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Daffodil spans Narcissus species and named hybrids.",
+      "current_countries": [],
+      "add": [
+        "BE",
+        "ES",
+        "FR",
+        "GB",
+        "NL"
+      ]
+    },
+    {
+      "plant_id": 73,
+      "plant_name": "Carnation",
+      "scientific_name": "Dianthus caryophyllus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/153205-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Dianthus_caryophyllus_Colori_Joy_(p)_2005-12-04.JPG",
+        "https://commons.wikimedia.org/wiki/File:Starr_070730-7932_Dianthus_caryophyllus.jpg"
+      ],
+      "coverage_note": "The NW Balkan Peninsula grouping needs finer evidence for additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 74,
+      "plant_name": "Peony",
+      "scientific_name": "Paeonia lactiflora",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/711802-1",
+        "https://powo.science.kew.org/taxon/329475-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Peony covers multiple Paeonia species and garden hybrids.",
+      "current_countries": [],
+      "add": [
+        "CN",
+        "MN",
+        "RU"
+      ]
+    },
+    {
+      "plant_id": 75,
+      "plant_name": "Lotus",
+      "scientific_name": "Nelumbo nucifera",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/605422-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Nelumbo_nucifera_002.JPG"
+      ],
+      "coverage_note": "East Himalaya, Korea, Transcaucasus and New Guinea need finer evidence for additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 13,
+          "code": "AU",
+          "name": "Australia"
+        },
+        {
+          "id": 19,
+          "code": "BD",
+          "name": "Bangladesh"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 101,
+          "code": "ID",
+          "name": "Indonesia"
+        },
+        {
+          "id": 105,
+          "code": "IN",
+          "name": "India"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 114,
+          "code": "JP",
+          "name": "Japan"
+        },
+        {
+          "id": 117,
+          "code": "KH",
+          "name": "Cambodia"
+        },
+        {
+          "id": 126,
+          "code": "LA",
+          "name": "Lao People's Democratic Republic"
+        },
+        {
+          "id": 130,
+          "code": "LK",
+          "name": "Sri Lanka"
+        },
+        {
+          "id": 146,
+          "code": "MM",
+          "name": "Myanmar"
+        },
+        {
+          "id": 158,
+          "code": "MY",
+          "name": "Malaysia"
+        },
+        {
+          "id": 168,
+          "code": "NP",
+          "name": "Nepal"
+        },
+        {
+          "id": 177,
+          "code": "PH",
+          "name": "Philippines"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 218,
+          "code": "TH",
+          "name": "Thailand"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        },
+        {
+          "id": 241,
+          "code": "VN",
+          "name": "Viet Nam"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 76,
+      "plant_name": "Iris",
+      "scientific_name": "Iris versicolor",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/439235-1",
+        "https://powo.science.kew.org/taxon/326330-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The images identify multiple Iris species.",
+      "current_countries": [],
+      "add": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "plant_id": 77,
+      "plant_name": "Chrysanthemum",
+      "scientific_name": "Chrysanthemum indicum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/193510-1",
+        "https://powo.science.kew.org/taxon/331492-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The record does not identify a Chrysanthemum species or distinguish ornamental hybrids.",
+      "current_countries": [],
+      "add": [
+        "CN",
+        "JP",
+        "NP",
+        "TW",
+        "VN"
+      ]
+    },
+    {
+      "plant_id": 78,
+      "plant_name": "Poppy",
+      "scientific_name": "Papaver rhoeas",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/306058-2",
+        "https://powo.science.kew.org/taxon/30000445-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "Poppy refers to multiple taxa; the record does not specify a species.",
+      "current_countries": [],
+      "add": [
+        "DE",
+        "EG",
+        "ES",
+        "FR",
+        "IT",
+        "TR"
+      ]
+    },
+    {
+      "plant_id": 79,
+      "plant_name": "Hydrangea",
+      "scientific_name": "Hydrangea macrophylla",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/791637-1",
+        "https://powo.science.kew.org/taxon/30010546-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The image credits include distinct hydrangea species.",
+      "current_countries": [],
+      "add": [
+        "JP"
+      ]
+    },
+    {
+      "plant_id": 80,
+      "plant_name": "Dahlia",
+      "scientific_name": "Dahlia coccinea",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/75821-2",
+        "https://powo.science.kew.org/taxon/325940-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The image credits include a horticultural hybrid and a wild Dahlia species.",
+      "current_countries": [],
+      "add": [
+        "BZ",
+        "GT",
+        "MX",
+        "SV"
+      ]
+    },
+    {
+      "plant_id": 81,
+      "plant_name": "Gardenia",
+      "scientific_name": "Gardenia jasminoides",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/751073-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Gardenia_jasminoides-CSI-yercaud-salem-India.JPG",
+        "https://commons.wikimedia.org/wiki/File:Gardenia_jasminoides-csi_church-yercaud-salem-India.JPG"
+      ],
+      "coverage_note": "East Himalaya needs country-level evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 114,
+          "code": "JP",
+          "name": "Japan"
+        },
+        {
+          "id": 117,
+          "code": "KH",
+          "name": "Cambodia"
+        },
+        {
+          "id": 126,
+          "code": "LA",
+          "name": "Lao People's Democratic Republic"
+        },
+        {
+          "id": 218,
+          "code": "TH",
+          "name": "Thailand"
+        },
+        {
+          "id": 228,
+          "code": "TW",
+          "name": "Taiwan, Province of China"
+        },
+        {
+          "id": 241,
+          "code": "VN",
+          "name": "Viet Nam"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 82,
+      "plant_name": "Basil",
+      "scientific_name": "Ocimum basilicum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/452874-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_001.JPG",
+        "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_flowers_in_Crimea.jpg"
+      ],
+      "coverage_note": "Borneo, East Himalaya and New Guinea need finer evidence for additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 13,
+          "code": "AU",
+          "name": "Australia"
+        },
+        {
+          "id": 19,
+          "code": "BD",
+          "name": "Bangladesh"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 101,
+          "code": "ID",
+          "name": "Indonesia"
+        },
+        {
+          "id": 105,
+          "code": "IN",
+          "name": "India"
+        },
+        {
+          "id": 117,
+          "code": "KH",
+          "name": "Cambodia"
+        },
+        {
+          "id": 126,
+          "code": "LA",
+          "name": "Lao People's Democratic Republic"
+        },
+        {
+          "id": 130,
+          "code": "LK",
+          "name": "Sri Lanka"
+        },
+        {
+          "id": 146,
+          "code": "MM",
+          "name": "Myanmar"
+        },
+        {
+          "id": 168,
+          "code": "NP",
+          "name": "Nepal"
+        },
+        {
+          "id": 176,
+          "code": "PG",
+          "name": "Papua New Guinea"
+        },
+        {
+          "id": 177,
+          "code": "PH",
+          "name": "Philippines"
+        },
+        {
+          "id": 218,
+          "code": "TH",
+          "name": "Thailand"
+        },
+        {
+          "id": 228,
+          "code": "TW",
+          "name": "Taiwan, Province of China"
+        },
+        {
+          "id": 241,
+          "code": "VN",
+          "name": "Viet Nam"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 83,
+      "plant_name": "Mint",
+      "scientific_name": "Mentha arvensis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/30026217-2",
+        "https://powo.science.kew.org/taxon/30016176-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The images illustrate multiple Mentha species.",
+      "current_countries": [],
+      "add": [
+        "DE",
+        "FR",
+        "GB",
+        "IN",
+        "NP"
+      ]
+    },
+    {
+      "plant_id": 84,
+      "plant_name": "Rosemary",
+      "scientific_name": "Salvia rosmarinus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/457138-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Rosmarinus_officinalis_0001.JPG",
+        "https://commons.wikimedia.org/wiki/File:Rosmarinus_officinalis_001.jpg"
+      ],
+      "coverage_note": "NW Balkan Peninsula is unresolved at country level.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 62,
+          "code": "DZ",
+          "name": "Algeria"
+        },
+        {
+          "id": 65,
+          "code": "EG",
+          "name": "Egypt"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 136,
+          "code": "LY",
+          "name": "Libya"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        },
+        {
+          "id": 184,
+          "code": "PT",
+          "name": "Portugal"
+        },
+        {
+          "id": 223,
+          "code": "TN",
+          "name": "Tunisia"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 85,
+      "plant_name": "Thyme",
+      "scientific_name": "Thymus vulgaris",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/461765-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Thymus_vulgaris_001.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 86,
+      "plant_name": "Oregano",
+      "scientific_name": "Origanum vulgare",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/453395-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Origanum_vulgare_-_harilik_pune.jpg",
+        "https://commons.wikimedia.org/wiki/File:P1000277_Origanum_vulgare_(Wild_Marjoram)_(Labiatae)_Plant.JPG"
+      ],
+      "coverage_note": "Mixed Baltic, Central European, Balkan, Caucasian and Himalayan regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 20,
+          "code": "BE",
+          "name": "Belgium"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 36,
+          "code": "BY",
+          "name": "Belarus"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 59,
+          "code": "DK",
+          "name": "Denmark"
+        },
+        {
+          "id": 62,
+          "code": "DZ",
+          "name": "Algeria"
+        },
+        {
+          "id": 65,
+          "code": "EG",
+          "name": "Egypt"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 70,
+          "code": "FI",
+          "name": "Finland"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 77,
+          "code": "GB",
+          "name": "United Kingdom"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 100,
+          "code": "HU",
+          "name": "Hungary"
+        },
+        {
+          "id": 102,
+          "code": "IE",
+          "name": "Ireland"
+        },
+        {
+          "id": 105,
+          "code": "IN",
+          "name": "India"
+        },
+        {
+          "id": 107,
+          "code": "IQ",
+          "name": "Iraq"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 116,
+          "code": "KG",
+          "name": "Kyrgyzstan"
+        },
+        {
+          "id": 125,
+          "code": "KZ",
+          "name": "Kazakhstan"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        },
+        {
+          "id": 146,
+          "code": "MM",
+          "name": "Myanmar"
+        },
+        {
+          "id": 166,
+          "code": "NL",
+          "name": "Netherlands"
+        },
+        {
+          "id": 167,
+          "code": "NO",
+          "name": "Norway"
+        },
+        {
+          "id": 168,
+          "code": "NP",
+          "name": "Nepal"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 179,
+          "code": "PL",
+          "name": "Poland"
+        },
+        {
+          "id": 184,
+          "code": "PT",
+          "name": "Portugal"
+        },
+        {
+          "id": 189,
+          "code": "RO",
+          "name": "Romania"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 197,
+          "code": "SE",
+          "name": "Sweden"
+        },
+        {
+          "id": 201,
+          "code": "SJ",
+          "name": "Svalbard and Jan Mayen"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 223,
+          "code": "TN",
+          "name": "Tunisia"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 228,
+          "code": "TW",
+          "name": "Taiwan, Province of China"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        },
+        {
+          "id": 235,
+          "code": "UZ",
+          "name": "Uzbekistan"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 87,
+      "plant_name": "Parsley",
+      "scientific_name": "Petroselinum crispum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/60442790-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_070308-5408_Petroselinum_crispum.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080103-1295_Petroselinum_crispum.jpg"
+      ],
+      "coverage_note": "The NW Balkan Peninsula grouping needs finer evidence for additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 62,
+          "code": "DZ",
+          "name": "Algeria"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 88,
+      "plant_name": "Cilantro",
+      "scientific_name": "Coriandrum sativum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/840760-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Coriandrum_sativum_003.JPG"
+      ],
+      "coverage_note": "The Levant and Transcaucasus need finer geographic evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 65,
+          "code": "EG",
+          "name": "Egypt"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 193,
+          "code": "SA",
+          "name": "Saudi Arabia"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 89,
+      "plant_name": "Dill",
+      "scientific_name": "Anethum graveolens",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/837530-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Anethum_graveolens_Ven.JPG",
+        "https://commons.wikimedia.org/wiki/File:Anethum_graveolens_Ab-05.jpg"
+      ],
+      "coverage_note": "The Gulf States and Lebanon-Syria groupings need finer geographic evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 62,
+          "code": "DZ",
+          "name": "Algeria"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 136,
+          "code": "LY",
+          "name": "Libya"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        },
+        {
+          "id": 172,
+          "code": "OM",
+          "name": "Oman"
+        },
+        {
+          "id": 193,
+          "code": "SA",
+          "name": "Saudi Arabia"
+        },
+        {
+          "id": 215,
+          "code": "TD",
+          "name": "Chad"
+        },
+        {
+          "id": 223,
+          "code": "TN",
+          "name": "Tunisia"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 90,
+      "plant_name": "Sage",
+      "scientific_name": "Salvia officinalis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/456833-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Salvia_officinalis_001.JPG",
+        "https://commons.wikimedia.org/wiki/File:Salvia_officinalis_Sza%C5%82wia_lekarska_2007-08-11_04.jpg"
+      ],
+      "coverage_note": "The NW Balkan Peninsula grouping needs finer evidence for additional countries.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 91,
+      "plant_name": "Chives",
+      "scientific_name": "Allium schoenoprasum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/528823-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum_001.JPG",
+        "https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum_J1.JPG"
+      ],
+      "coverage_note": "Only individually supported country codes are retained. Mixed botanical regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 36,
+          "code": "BY",
+          "name": "Belarus"
+        },
+        {
+          "id": 38,
+          "code": "CA",
+          "name": "Canada"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 59,
+          "code": "DK",
+          "name": "Denmark"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 70,
+          "code": "FI",
+          "name": "Finland"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 77,
+          "code": "GB",
+          "name": "United Kingdom"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 107,
+          "code": "IQ",
+          "name": "Iraq"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 114,
+          "code": "JP",
+          "name": "Japan"
+        },
+        {
+          "id": 125,
+          "code": "KZ",
+          "name": "Kazakhstan"
+        },
+        {
+          "id": 147,
+          "code": "MN",
+          "name": "Mongolia"
+        },
+        {
+          "id": 166,
+          "code": "NL",
+          "name": "Netherlands"
+        },
+        {
+          "id": 167,
+          "code": "NO",
+          "name": "Norway"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 179,
+          "code": "PL",
+          "name": "Poland"
+        },
+        {
+          "id": 184,
+          "code": "PT",
+          "name": "Portugal"
+        },
+        {
+          "id": 189,
+          "code": "RO",
+          "name": "Romania"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 197,
+          "code": "SE",
+          "name": "Sweden"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        },
+        {
+          "id": 233,
+          "code": "US",
+          "name": "United States"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 92,
+      "plant_name": "Lemongrass",
+      "scientific_name": "Cymbopogon citratus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/396896-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_070112-3416_Cymbopogon_citratus.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080531-4967_Cymbopogon_citratus.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 105,
+          "code": "IN",
+          "name": "India"
+        },
+        {
+          "id": 130,
+          "code": "LK",
+          "name": "Sri Lanka"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 93,
+      "plant_name": "Bay Laurel",
+      "scientific_name": "Laurus nobilis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/465049-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Laurus_nobilis_001.JPG"
+      ],
+      "coverage_note": "Balkan and Levantine groups need finer geographic evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 62,
+          "code": "DZ",
+          "name": "Algeria"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 136,
+          "code": "LY",
+          "name": "Libya"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        },
+        {
+          "id": 184,
+          "code": "PT",
+          "name": "Portugal"
+        },
+        {
+          "id": 223,
+          "code": "TN",
+          "name": "Tunisia"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 94,
+      "plant_name": "Tarragon",
+      "scientific_name": "Artemisia dracunculus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/307848-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Artemisia_dracunculus_Bylica_estragon_2021-04-27_02.jpg",
+        "https://commons.wikimedia.org/wiki/File:Artemisia_dracunculus_15zz.jpg"
+      ],
+      "coverage_note": "Composite areas in the Baltics, Gulf, Levant, Himalayan and Caucasian regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 38,
+          "code": "CA",
+          "name": "Canada"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 101,
+          "code": "ID",
+          "name": "Indonesia"
+        },
+        {
+          "id": 107,
+          "code": "IQ",
+          "name": "Iraq"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 114,
+          "code": "JP",
+          "name": "Japan"
+        },
+        {
+          "id": 116,
+          "code": "KG",
+          "name": "Kyrgyzstan"
+        },
+        {
+          "id": 123,
+          "code": "KW",
+          "name": "Kuwait"
+        },
+        {
+          "id": 125,
+          "code": "KZ",
+          "name": "Kazakhstan"
+        },
+        {
+          "id": 146,
+          "code": "MM",
+          "name": "Myanmar"
+        },
+        {
+          "id": 147,
+          "code": "MN",
+          "name": "Mongolia"
+        },
+        {
+          "id": 157,
+          "code": "MX",
+          "name": "Mexico"
+        },
+        {
+          "id": 158,
+          "code": "MY",
+          "name": "Malaysia"
+        },
+        {
+          "id": 166,
+          "code": "NL",
+          "name": "Netherlands"
+        },
+        {
+          "id": 168,
+          "code": "NP",
+          "name": "Nepal"
+        },
+        {
+          "id": 172,
+          "code": "OM",
+          "name": "Oman"
+        },
+        {
+          "id": 177,
+          "code": "PH",
+          "name": "Philippines"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 184,
+          "code": "PT",
+          "name": "Portugal"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 193,
+          "code": "SA",
+          "name": "Saudi Arabia"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 228,
+          "code": "TW",
+          "name": "Taiwan, Province of China"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        },
+        {
+          "id": 233,
+          "code": "US",
+          "name": "United States"
+        },
+        {
+          "id": 235,
+          "code": "UZ",
+          "name": "Uzbekistan"
+        },
+        {
+          "id": 241,
+          "code": "VN",
+          "name": "Viet Nam"
+        },
+        {
+          "id": 245,
+          "code": "YE",
+          "name": "Yemen"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 95,
+      "plant_name": "Marjoram",
+      "scientific_name": "Origanum majorana",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/453303-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Origanum_majorana_001.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 96,
+      "plant_name": "Spearmint",
+      "scientific_name": "Mentha spicata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/451162-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Mentha_spicata_var._crispa_002.JPG",
+        "https://commons.wikimedia.org/wiki/File:Mentha_spicata_var._crispa_003.JPG"
+      ],
+      "coverage_note": "Central European, Balkan, Levantine, Caucasian and Himalayan regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 20,
+          "code": "BE",
+          "name": "Belgium"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 59,
+          "code": "DK",
+          "name": "Denmark"
+        },
+        {
+          "id": 65,
+          "code": "EG",
+          "name": "Egypt"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 100,
+          "code": "HU",
+          "name": "Hungary"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 166,
+          "code": "NL",
+          "name": "Netherlands"
+        },
+        {
+          "id": 167,
+          "code": "NO",
+          "name": "Norway"
+        },
+        {
+          "id": 168,
+          "code": "NP",
+          "name": "Nepal"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 179,
+          "code": "PL",
+          "name": "Poland"
+        },
+        {
+          "id": 189,
+          "code": "RO",
+          "name": "Romania"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 197,
+          "code": "SE",
+          "name": "Sweden"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 97,
+      "plant_name": "Peppermint",
+      "scientific_name": "Mentha × piperita",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/450969-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "Kew treats this as a hybrid with a native range. Mixed Central European, Levantine and Balkan regions need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 20,
+          "code": "BE",
+          "name": "Belgium"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 59,
+          "code": "DK",
+          "name": "Denmark"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 100,
+          "code": "HU",
+          "name": "Hungary"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 116,
+          "code": "KG",
+          "name": "Kyrgyzstan"
+        },
+        {
+          "id": 166,
+          "code": "NL",
+          "name": "Netherlands"
+        },
+        {
+          "id": 179,
+          "code": "PL",
+          "name": "Poland"
+        },
+        {
+          "id": 189,
+          "code": "RO",
+          "name": "Romania"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 98,
+      "plant_name": "Lemon Balm",
+      "scientific_name": "Melissa officinalis",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/450084-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_081031-0415_Melissa_officinalis.jpg",
+        "https://commons.wikimedia.org/wiki/File:Melissa_officinalis_001.JPG"
+      ],
+      "coverage_note": "The Levant, NW Balkans and Transcaucasus need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 62,
+          "code": "DZ",
+          "name": "Algeria"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 107,
+          "code": "IQ",
+          "name": "Iraq"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 116,
+          "code": "KG",
+          "name": "Kyrgyzstan"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        },
+        {
+          "id": 184,
+          "code": "PT",
+          "name": "Portugal"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 223,
+          "code": "TN",
+          "name": "Tunisia"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 235,
+          "code": "UZ",
+          "name": "Uzbekistan"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 99,
+      "plant_name": "Fennel",
+      "scientific_name": "Foeniculum vulgare",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/842680-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_070908-9242_Foeniculum_vulgare.jpg",
+        "https://commons.wikimedia.org/wiki/File:Foeniculum_vulgare_sl2.jpg"
+      ],
+      "coverage_note": "Gulf, Levantine, Balkan, Caucasian and Himalayan composite regions are unresolved.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 62,
+          "code": "DZ",
+          "name": "Algeria"
+        },
+        {
+          "id": 65,
+          "code": "EG",
+          "name": "Egypt"
+        },
+        {
+          "id": 67,
+          "code": "ER",
+          "name": "Eritrea"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 69,
+          "code": "ET",
+          "name": "Ethiopia"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 107,
+          "code": "IQ",
+          "name": "Iraq"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 136,
+          "code": "LY",
+          "name": "Libya"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        },
+        {
+          "id": 168,
+          "code": "NP",
+          "name": "Nepal"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 184,
+          "code": "PT",
+          "name": "Portugal"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 193,
+          "code": "SA",
+          "name": "Saudi Arabia"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 222,
+          "code": "TM",
+          "name": "Turkmenistan"
+        },
+        {
+          "id": 223,
+          "code": "TN",
+          "name": "Tunisia"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 235,
+          "code": "UZ",
+          "name": "Uzbekistan"
+        },
+        {
+          "id": 245,
+          "code": "YE",
+          "name": "Yemen"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 100,
+      "plant_name": "Chamomile",
+      "scientific_name": "Matricaria chamomilla",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/154715-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Matricaria_chamomilla_plant_(01).jpg",
+        "https://commons.wikimedia.org/wiki/File:Matricaria_chamomilla_flower_(09).jpg"
+      ],
+      "coverage_note": "The images identify German chamomile. Multi-country areas in Central Europe, the Balkans, Levant, Caucasus, Korea and Himalaya need finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 3,
+          "code": "AF",
+          "name": "Afghanistan"
+        },
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 20,
+          "code": "BE",
+          "name": "Belgium"
+        },
+        {
+          "id": 22,
+          "code": "BG",
+          "name": "Bulgaria"
+        },
+        {
+          "id": 36,
+          "code": "BY",
+          "name": "Belarus"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 48,
+          "code": "CN",
+          "name": "China"
+        },
+        {
+          "id": 55,
+          "code": "CY",
+          "name": "Cyprus"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 59,
+          "code": "DK",
+          "name": "Denmark"
+        },
+        {
+          "id": 62,
+          "code": "DZ",
+          "name": "Algeria"
+        },
+        {
+          "id": 65,
+          "code": "EG",
+          "name": "Egypt"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 70,
+          "code": "FI",
+          "name": "Finland"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 89,
+          "code": "GR",
+          "name": "Greece"
+        },
+        {
+          "id": 100,
+          "code": "HU",
+          "name": "Hungary"
+        },
+        {
+          "id": 107,
+          "code": "IQ",
+          "name": "Iraq"
+        },
+        {
+          "id": 108,
+          "code": "IR",
+          "name": "Iran, Islamic Republic of"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        },
+        {
+          "id": 116,
+          "code": "KG",
+          "name": "Kyrgyzstan"
+        },
+        {
+          "id": 125,
+          "code": "KZ",
+          "name": "Kazakhstan"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        },
+        {
+          "id": 146,
+          "code": "MM",
+          "name": "Myanmar"
+        },
+        {
+          "id": 147,
+          "code": "MN",
+          "name": "Mongolia"
+        },
+        {
+          "id": 166,
+          "code": "NL",
+          "name": "Netherlands"
+        },
+        {
+          "id": 167,
+          "code": "NO",
+          "name": "Norway"
+        },
+        {
+          "id": 178,
+          "code": "PK",
+          "name": "Pakistan"
+        },
+        {
+          "id": 179,
+          "code": "PL",
+          "name": "Poland"
+        },
+        {
+          "id": 184,
+          "code": "PT",
+          "name": "Portugal"
+        },
+        {
+          "id": 189,
+          "code": "RO",
+          "name": "Romania"
+        },
+        {
+          "id": 191,
+          "code": "RU",
+          "name": "Russian Federation"
+        },
+        {
+          "id": 197,
+          "code": "SE",
+          "name": "Sweden"
+        },
+        {
+          "id": 219,
+          "code": "TJ",
+          "name": "Tajikistan"
+        },
+        {
+          "id": 225,
+          "code": "TR",
+          "name": "Türkiye"
+        },
+        {
+          "id": 230,
+          "code": "UA",
+          "name": "Ukraine"
+        },
+        {
+          "id": 235,
+          "code": "UZ",
+          "name": "Uzbekistan"
+        },
+        {
+          "id": 241,
+          "code": "VN",
+          "name": "Viet Nam"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 101,
+      "plant_name": "Culinary Lavender",
+      "scientific_name": "Lavandula angustifolia",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/449008-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Lavandula_angustifolia_in_Sedovo_1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starr_080117-1591_Lavandula_angustifolia.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 102,
+      "plant_name": "Aloe Vera",
+      "scientific_name": "Aloe vera",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/530017-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Starr_011104-0040_Aloe_vera.jpg",
+        "https://commons.wikimedia.org/wiki/File:Aloe_vera_Lanzarote.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 172,
+          "code": "OM",
+          "name": "Oman"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 103,
+      "plant_name": "Echeveria",
+      "scientific_name": "Echeveria elegans",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/86934-2",
+        "https://powo.science.kew.org/taxon/30004414-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The photos illustrate different Echeveria species and a named hybrid.",
+      "current_countries": [],
+      "add": [
+        "MX"
+      ]
+    },
+    {
+      "plant_id": 104,
+      "plant_name": "Jade Plant",
+      "scientific_name": "Crassula ovata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/273350-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Crassula_ovata_fleurs_FR_2013.jpg",
+        "https://commons.wikimedia.org/wiki/File:Crassula_ovata_2012.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 159,
+          "code": "MZ",
+          "name": "Mozambique"
+        },
+        {
+          "id": 247,
+          "code": "ZA",
+          "name": "South Africa"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 105,
+      "plant_name": "Zebra Haworthia",
+      "scientific_name": "Haworthiopsis attenuata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/77138002-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Haworthia_attenuata_-_Ab_plant_01.jpg",
+        "https://commons.wikimedia.org/wiki/File:Winterbourne_-_Haworthia_attenuata_(6120983526).jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 247,
+          "code": "ZA",
+          "name": "South Africa"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 106,
+      "plant_name": "Snake Plant",
+      "scientific_name": "Dracaena trifasciata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/77164235-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Dracaena_trifasciata_177940020.jpg",
+        "https://commons.wikimedia.org/wiki/File:Sansevieria_trifasciata_11zz.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 40,
+          "code": "CD",
+          "name": "Congo, The Democratic Republic of the"
+        },
+        {
+          "id": 41,
+          "code": "CF",
+          "name": "Central African Republic"
+        },
+        {
+          "id": 42,
+          "code": "CG",
+          "name": "Congo"
+        },
+        {
+          "id": 47,
+          "code": "CM",
+          "name": "Cameroon"
+        },
+        {
+          "id": 76,
+          "code": "GA",
+          "name": "Gabon"
+        },
+        {
+          "id": 88,
+          "code": "GQ",
+          "name": "Equatorial Guinea"
+        },
+        {
+          "id": 164,
+          "code": "NG",
+          "name": "Nigeria"
+        },
+        {
+          "id": 229,
+          "code": "TZ",
+          "name": "Tanzania, United Republic of"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 107,
+      "plant_name": "Burro's Tail",
+      "scientific_name": "Sedum morganianum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/231789-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sedum_morganianum_OB10.jpg",
+        "https://commons.wikimedia.org/wiki/File:Sedum_morganianum_(2).jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 157,
+          "code": "MX",
+          "name": "Mexico"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 108,
+      "plant_name": "String of Pearls",
+      "scientific_name": "Curio rowleyanus",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/1011412-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Senecio_rowleyanus_containers.jpg",
+        "https://commons.wikimedia.org/wiki/File:Senecio_rowleyanus.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 247,
+          "code": "ZA",
+          "name": "South Africa"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 109,
+      "plant_name": "Panda Plant",
+      "scientific_name": "Kalanchoe tomentosa",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274502-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Kalanchoe_tomentosa_01.jpg",
+        "https://commons.wikimedia.org/wiki/File:Kalanchoe_tomentosa_Panda_Plant_(fabooj).jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 142,
+          "code": "MG",
+          "name": "Madagascar"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 110,
+      "plant_name": "Ponytail Palm",
+      "scientific_name": "Beaucarnea recurvata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/531735-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Beaucarnea_recurvata_-_kew_1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Beaucarnea_recurvata_-_kew_3.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 157,
+          "code": "MX",
+          "name": "Mexico"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 111,
+      "plant_name": "Christmas Cactus",
+      "scientific_name": "Schlumbergera truncata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/229597-2",
+        "https://powo.science.kew.org/taxon/5529-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses the Brazilian range of a wild relative sold as Christmas cactus.",
+      "review_reason": "Christmas cactus can refer to multiple Schlumbergera taxa. A stored image names the cultivated S. ? buckleyi hybrid.",
+      "current_countries": [],
+      "add": [
+        "BR"
+      ]
+    },
+    {
+      "plant_id": 112,
+      "plant_name": "Prickly Pear Cactus",
+      "scientific_name": "Opuntia ficus-indica",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/1151735-2",
+        "https://powo.science.kew.org/taxon/30002080-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The image credits show different Opuntia species.",
+      "current_countries": [],
+      "add": [
+        "MX"
+      ]
+    },
+    {
+      "plant_id": 113,
+      "plant_name": "Barrel Cactus",
+      "scientific_name": "Kroenleinia grusonii",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/77164085-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Asiento_de_suegra_(Echinocactus_grusonii),_jard%C3%ADn_bot%C3%A1nico_de_Tallinn,_Estonia,_2012-08-13,_DD_01.JPG",
+        "https://commons.wikimedia.org/wiki/File:Asiento_de_suegra_(Echinocactus_grusonii),_Jard%C3%ADn_Bot%C3%A1nico,_M%C3%BAnich,_Alemania,_2013-09-08,_DD_03.JPG"
+      ],
+      "coverage_note": "The common name is broad. The stored image credits repeatedly identify golden barrel cactus under Echinocactus grusonii.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 157,
+          "code": "MX",
+          "name": "Mexico"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 114,
+      "plant_name": "Moon Cactus",
+      "scientific_name": "Gymnocalycium mihanovichii",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/115434-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Uses the wild scion species as the reference for the grafted ornamental.",
+      "review_reason": "Moon cactus commonly denotes a grafted ornamental. The stock and scion need to be distinguished before assigning wild ranges.",
+      "current_countries": [],
+      "add": [
+        "AR",
+        "PY"
+      ]
+    },
+    {
+      "plant_id": 115,
+      "plant_name": "Golden Sedum",
+      "scientific_name": "Sedum adolphi",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/231637-2"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sedum_adolphii-xavier_cottage-yercaud-salem-India.JPG",
+        "https://commons.wikimedia.org/wiki/File:Sedum_adolphii_RBGK.JPG"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 157,
+          "code": "MX",
+          "name": "Mexico"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 116,
+      "plant_name": "Lithops",
+      "scientific_name": "Lithops bromfieldii",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/362415-1",
+        "https://powo.science.kew.org/taxon/16237-1"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The images represent several Lithops species.",
+      "current_countries": [],
+      "add": [
+        "ZA"
+      ]
+    },
+    {
+      "plant_id": 117,
+      "plant_name": "Aeonium",
+      "scientific_name": "Aeonium arboreum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/272194-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Aeonium_arboreum_on_flowers_exibition.jpg",
+        "https://commons.wikimedia.org/wiki/File:Aeonium_arboreum_01.jpg"
+      ],
+      "coverage_note": "The existing image credits identify this species. The Spanish occurrence refers to the Canary Islands.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 137,
+          "code": "MA",
+          "name": "Morocco"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 118,
+      "plant_name": "Agave",
+      "scientific_name": "Agave americana",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/319063-2",
+        "https://powo.science.kew.org/taxon/325900-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "Selected a representative species. Uses countries recorded in part of its documented native range.",
+      "review_reason": "The images represent several Agave species.",
+      "current_countries": [],
+      "add": [
+        "MX",
+        "US"
+      ]
+    },
+    {
+      "plant_id": 119,
+      "plant_name": "Kalanchoe",
+      "scientific_name": "Kalanchoe pinnata",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/274438-1",
+        "https://powo.science.kew.org/taxon/30060186-2"
+      ],
+      "identification_urls": [],
+      "coverage_note": "",
+      "confidence": "approximate",
+      "assignment_basis": "The cover depicts this species. Uses Madagascar, the range given in the Kew summary.",
+      "review_reason": "The image credits identify Kalanchoe pinnata and Kalanchoe delagoensis.",
+      "current_countries": [],
+      "add": [
+        "MG"
+      ]
+    },
+    {
+      "plant_id": 120,
+      "plant_name": "Hens and Chicks",
+      "scientific_name": "Sempervivum tectorum",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/276682-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Sempervivum_tectorum_arvernense-1.JPG",
+        "https://commons.wikimedia.org/wiki/File:Sempervivum_tectorum_boutignyanum-2.JPG"
+      ],
+      "coverage_note": "The image credits identify this species. The NW Balkan Peninsula grouping needs finer evidence.",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 6,
+          "code": "AL",
+          "name": "Albania"
+        },
+        {
+          "id": 12,
+          "code": "AT",
+          "name": "Austria"
+        },
+        {
+          "id": 43,
+          "code": "CH",
+          "name": "Switzerland"
+        },
+        {
+          "id": 57,
+          "code": "DE",
+          "name": "Germany"
+        },
+        {
+          "id": 68,
+          "code": "ES",
+          "name": "Spain"
+        },
+        {
+          "id": 75,
+          "code": "FR",
+          "name": "France"
+        },
+        {
+          "id": 100,
+          "code": "HU",
+          "name": "Hungary"
+        },
+        {
+          "id": 110,
+          "code": "IT",
+          "name": "Italy"
+        }
+      ],
+      "add": []
+    },
+    {
+      "plant_id": 121,
+      "plant_name": "String of Hearts",
+      "scientific_name": "Ceropegia woodii",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:95848-1"
+      ],
+      "identification_urls": [
+        "https://commons.wikimedia.org/wiki/File:Ceropegia_woodii_IB.jpg",
+        "https://commons.wikimedia.org/wiki/File:Ceropegia_woodii_flower_IB.jpg"
+      ],
+      "coverage_note": "",
+      "confidence": "high",
+      "review_reason": "",
+      "current_countries": [
+        {
+          "id": 159,
+          "code": "MZ",
+          "name": "Mozambique"
+        },
+        {
+          "id": 213,
+          "code": "SZ",
+          "name": "Eswatini"
+        },
+        {
+          "id": 247,
+          "code": "ZA",
+          "name": "South Africa"
+        },
+        {
+          "id": 249,
+          "code": "ZW",
+          "name": "Zimbabwe"
+        }
+      ],
+      "add": []
+    }
+  ],
+  "preview_sha256": "356fdd85d1f2dcd0ebf0b1f6638d76c93df40591249bf8780590551e13de984d",
+  "assigned_relationships": 173
+}

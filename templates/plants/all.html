@@ -8,85 +8,148 @@
 {% endblock %}
 
 {% block content %}
+
 <section class="container plants-page">
 
-    <h1>All Plants</h1>
+    <h1>
+        {% if country %}
+            Plants linked to {{ country.name }}
+        {% else %}
+            All Plants
+        {% endif %}
+    </h1>
 
-    <form method="get" class="plant-filters">
-        <select name="category">
-            <option value="">All Categories</option>
-            {% for value, label in categories %}
-                <option value="{{ value }}"
-                    {% if selected_category == value %}selected{% endif %}>
-                    {{ label }}
+    {% if country and country.flag %}
+        <img class="country-flag"
+             src="{{ country.flag.url }}"
+             alt="{{ country.name }} flag">
+    {% endif %}
+
+    <form method="get"
+          action="{% url 'plant_list' %}"
+          class="plant-filters">
+
+        <select name="country" aria-label="Country of origin">
+
+            <option value="">All Countries</option>
+
+            {% for item in countries %}
+                <option value="{{ item.pk }}"
+                    {% if selected_country == item.pk|stringformat:"s" %}
+                        selected
+                    {% endif %}>
+
+                    {{ item.name }}
+
                 </option>
             {% endfor %}
+
+        </select>
+
+        <select name="category">
+
+            <option value="">All Categories</option>
+
+            {% for value, label in categories %}
+                <option value="{{ value }}"
+                    {% if selected_category == value %}
+                        selected
+                    {% endif %}>
+
+                    {{ label }}
+
+                </option>
+            {% endfor %}
+
         </select>
 
         <select name="edible">
+
             <option value="">All Plants</option>
+
             <option value="yes"
-                {% if selected_edible == "yes" %}selected{% endif %}>
+                {% if selected_edible == "yes" %}
+                    selected
+                {% endif %}>
                 Edible
             </option>
+
             <option value="no"
-                {% if selected_edible == "no" %}selected{% endif %}>
+                {% if selected_edible == "no" %}
+                    selected
+                {% endif %}>
                 Not Edible
             </option>
+
         </select>
 
-        <button type="submit" class="primary-button">Filter</button>
-        <a href="{% url 'plant_list' %}" class="filter-reset">Clear</a>
+        <button type="submit" class="primary-button">
+            Filter
+        </button>
+
+        <a href="{% url 'plant_list' %}"
+           class="filter-reset">
+            Clear
+        </a>
+
     </form>
 
     <div class="plants-grid">
-        {% for plant in plants %}
-            <article class="plant-card">
-                <a href="{% url 'plant_detail' plant.pk %}">
-                    {% if plant.image %}
-                        <img src="{{ plant.image.url }}"
-                             alt="{{ plant.name }}"
-                             class="plant-card-image"
-                             loading="lazy">
-                    {% endif %}
 
-                    <h2>{{ plant.name }}</h2>
-                    <p>{{ plant.about|truncatewords:12 }}</p>
-                    <span>{{ plant.get_category_display }}</span>
-                </a>
-            </article>
+        {% for plant in plants %}
+
+            {% include "components/plant_card.html" with plant=plant only %}
+
         {% empty %}
+
             <p>No plants found.</p>
+
         {% endfor %}
+
     </div>
 
-{% if page_obj.has_other_pages %}
-<nav class="pagination" aria-label="Plant pages">
+    {% if page_obj.has_other_pages %}
 
-    {% if page_obj.has_previous %}
-        <a href="?page={{ page_obj.previous_page_number }}&category={{ selected_category|urlencode }}&edible={{ selected_edible|urlencode }}">
-            Previous
-        </a>
+        <nav class="pagination" aria-label="Plant pages">
+
+            {% if page_obj.has_previous %}
+
+                <a href="?page={{ page_obj.previous_page_number }}&category={{ selected_category|urlencode }}&edible={{ selected_edible|urlencode }}&country={{ selected_country|urlencode }}">
+                    Previous
+                </a>
+
+            {% endif %}
+
+            {% for number in page_obj.paginator.page_range %}
+
+                {% if number == page_obj.number %}
+
+                    <span class="current-page">
+                        {{ number }}
+                    </span>
+
+                {% else %}
+
+                    <a href="?page={{ number }}&category={{ selected_category|urlencode }}&edible={{ selected_edible|urlencode }}&country={{ selected_country|urlencode }}">
+                        {{ number }}
+                    </a>
+
+                {% endif %}
+
+            {% endfor %}
+
+            {% if page_obj.has_next %}
+
+                <a href="?page={{ page_obj.next_page_number }}&category={{ selected_category|urlencode }}&edible={{ selected_edible|urlencode }}&country={{ selected_country|urlencode }}">
+                    Next
+                </a>
+
+            {% endif %}
+
+        </nav>
+
     {% endif %}
-
-    {% for number in page_obj.paginator.page_range %}
-        {% if number == page_obj.number %}
-            <span class="current-page">{{ number }}</span>
-        {% else %}
-            <a href="?page={{ number }}&category={{ selected_category|urlencode }}&edible={{ selected_edible|urlencode }}">
-                {{ number }}
-            </a>
-        {% endif %}
-    {% endfor %}
-
-    {% if page_obj.has_next %}
-        <a href="?page={{ page_obj.next_page_number }}&category={{ selected_category|urlencode }}&edible={{ selected_edible|urlencode }}">
-            Next
-        </a>
-    {% endif %}
-
-</nav>
-{% endif %}
 
 </section>
+
 {% endblock %}

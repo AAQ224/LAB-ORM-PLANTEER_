@@ -1,12 +1,13 @@
-
 {% extends "base.html" %}
 {% load static %}
 
 {% block title %}{{ plant.name }} | Planteer{% endblock %}
 
 {% block extra_css %}
+
 <link rel="stylesheet" href="{% static 'css/plants.css' %}">
 <link rel="stylesheet" href="{% static 'css/plant-detail.css' %}">
+
 {% endblock %}
 
 {% block content %}
@@ -14,52 +15,67 @@
 <section class="container plant-detail-page">
 
     <!-- Main Plant Details -->
+
     <div class="plant-detail-top">
 
         <!-- Left: Plant Images -->
+
         <div class="plant-photo-section">
 
             <div class="plant-cover">
+
                 {% if plant.image %}
-                    <img
-                        src="{{ plant.image.url }}"
-                        alt="{{ plant.name }}"
-                        id="mainPlantImage"
-                        class="plant-main-image">
+
+                    <img src="{{ plant.image.url }}"
+                         alt="{{ plant.name }}"
+                         id="mainPlantImage"
+                         class="plant-main-image">
+
                 {% endif %}
+
             </div>
 
             {% if images %}
+
                 <div class="plant-gallery">
 
                     {% if plant.image %}
+
                         <button type="button"
                                 class="gallery-thumb active"
                                 data-image="{{ plant.image.url }}"
                                 aria-label="View cover image">
+
                             <img src="{{ plant.image.url }}"
                                  alt="{{ plant.name }}">
+
                         </button>
+
                     {% endif %}
 
                     {% for photo in images %}
+
                         <button type="button"
                                 class="gallery-thumb"
                                 data-image="{{ photo.image.url }}"
                                 aria-label="View gallery image">
-                            <img
-                                src="{{ photo.image.url }}"
-                                alt="{{ photo.alt_text|default:plant.name }}"
-                                loading="lazy">
+
+                            <img src="{{ photo.image.url }}"
+                                 alt="{{ photo.alt_text|default:plant.name }}"
+                                 loading="lazy">
+
                         </button>
+
                     {% endfor %}
 
                 </div>
+
             {% endif %}
 
         </div>
 
         <!-- Right: Plant Information -->
+
         <div class="plant-information">
 
             <h1>{{ plant.name }}</h1>
@@ -74,43 +90,103 @@
 
             <div class="plant-facts">
 
+                <!-- Native Countries -->
+
+                <div class="plant-fact used-for">
+
+                    <strong>Countries of Origin:</strong>
+
+                    <div class="country-list">
+
+                        {% for country in plant.countries.all %}
+
+                            <a class="country-chip"
+                               href="{% url 'country_plants' country.pk %}">
+
+                                {% if country.flag %}
+
+                                    <img class="country-flag"
+                                         src="{{ country.flag.url }}"
+                                         alt="">
+
+                                {% endif %}
+
+                                {{ country.name }}
+
+                            </a>
+
+                        {% empty %}
+
+                            <span>Not specified yet.</span>
+
+                        {% endfor %}
+
+                    </div>
+
+                </div>
+
                 <div class="plant-fact">
+
                     <strong>Is Edible:</strong>
+
                     <span>
+
                         {% if plant.is_edible %}
                             Yes
                         {% else %}
                             No
                         {% endif %}
+
                     </span>
+
                 </div>
 
                 <div class="plant-fact used-for">
+
                     <strong>Used For:</strong>
+
                     <div>{{ plant.used_for|linebreaks }}</div>
+
                 </div>
 
                 <div class="plant-fact">
+
                     <strong>Added By:</strong>
+
                     <span>
+
                         {% if plant.created_by %}
+
                             {{ plant.created_by.get_full_name|default:plant.created_by.username }}
+
                         {% else %}
+
                             Unknown
+
                         {% endif %}
+
                     </span>
+
                 </div>
 
                 <div class="plant-fact">
+
                     <strong>Added On:</strong>
-                    <span>{{ plant.created_at|date:"M d, Y" }}</span>
+
+                    <span>
+                        {{ plant.created_at|date:"M d, Y" }}
+                    </span>
+
                 </div>
 
             </div>
 
             {% if user.is_authenticated %}
+
                 {% if user.is_staff or user == plant.created_by %}
+
                     <div class="plant-owner-actions">
+
                         <a href="{% url 'plant_update' plant.pk %}"
                            class="plant-edit-button">
                             Edit Plant
@@ -120,8 +196,11 @@
                            class="plant-delete-button">
                             Delete Plant
                         </a>
+
                     </div>
+
                 {% endif %}
+
             {% endif %}
 
         </div>
@@ -129,23 +208,31 @@
     </div>
 
     <!-- Comments -->
+
     <section class="plant-comments-section">
 
         <div class="section-heading">
+
             <h2>Comments</h2>
+
             <span>{{ comments|length }} comments</span>
+
         </div>
 
         <div class="comments-list">
+
             {% for comment in comments %}
 
                 <article class="comment-card">
+
                     <div class="comment-avatar">
                         {{ comment.user.username|first|upper }}
                     </div>
 
                     <div class="comment-content">
+
                         <div class="comment-header">
+
                             <strong>
                                 {{ comment.user.get_full_name|default:comment.user.username }}
                             </strong>
@@ -153,26 +240,34 @@
                             <time datetime="{{ comment.created_at|date:'c' }}">
                                 {{ comment.created_at|date:"M d, Y" }}
                             </time>
+
                         </div>
 
                         <p>{{ comment.content|linebreaksbr }}</p>
+
                     </div>
+
                 </article>
 
             {% empty %}
+
                 <p class="empty-message">
                     No comments yet. Be the first to comment.
                 </p>
+
             {% endfor %}
+
         </div>
 
         {% if user.is_authenticated %}
 
             <div class="comment-form">
+
                 <h3>Leave a Comment</h3>
 
                 <form method="post"
                       action="{% url 'add_comment' plant.pk %}">
+
                     {% csrf_token %}
 
                     <label for="{{ comment_form.content.id_for_label }}">
@@ -182,23 +277,31 @@
                     {{ comment_form.content }}
 
                     {% for error in comment_form.content.errors %}
+
                         <p class="field-error">{{ error }}</p>
+
                     {% endfor %}
 
                     <button type="submit" class="comment-submit">
                         Post Comment
                     </button>
+
                 </form>
+
             </div>
 
         {% else %}
 
             <p class="login-notice">
+
                 Please
+
                 <a href="{% url 'login' %}?next={{ request.path|urlencode }}">
                     login
                 </a>
+
                 to leave a comment.
+
             </p>
 
         {% endif %}
@@ -206,45 +309,33 @@
     </section>
 
     <!-- Related Plants -->
+
     <section class="related-section">
 
         <div class="section-heading">
+
             <h2>Related Plants</h2>
-            <a href="{% url 'plant_list' %}">View All →</a>
+
+            <a href="{% url 'plant_list' %}">
+                View All →
+            </a>
+
         </div>
 
         <div class="plants-grid">
+
             {% for related in related_plants %}
 
-                <article class="plant-card">
-                    <a href="{% url 'plant_detail' related.pk %}">
-
-                        {% if related.image %}
-                            <img
-                                src="{{ related.image.url }}"
-                                alt="{{ related.name }}"
-                                class="plant-card-image"
-                                loading="lazy">
-                        {% endif %}
-
-                        <h3>{{ related.name }}</h3>
-
-                        <p>
-                            {{ related.about|truncatewords:12 }}
-                        </p>
-
-                        <span>
-                            {{ related.get_category_display }}
-                        </span>
-
-                    </a>
-                </article>
+                {% include "components/plant_card.html" with plant=related only %}
 
             {% empty %}
+
                 <p class="empty-message">
                     No related plants found.
                 </p>
+
             {% endfor %}
+
         </div>
 
     </section>
@@ -254,5 +345,7 @@
 {% endblock %}
 
 {% block extra_js %}
+
 <script src="{% static 'js/plant-detail.js' %}" defer></script>
+
 {% endblock %}
